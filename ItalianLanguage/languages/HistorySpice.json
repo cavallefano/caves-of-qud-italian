@@ -2164,7 +2164,7 @@
         "ascese al trono",
         "prese la corona",
         "salì al potere",
-        "si proclamò sultano",
+        "si proclamò regnante",
         "prese le redini del potere",
         "si impadronì della corona",
         "si impadronì dello scettro dorato"
@@ -2681,10 +2681,10 @@
         "parenti"
       ],
       "grave=": [
-        "profondo",
-        "solenne",
-        "gioioso",
-        "sentito"
+        "di grande profondità",
+        "di grande solennità",
+        "di grande gioia",
+        "di grande sentimento"
       ],
       "reverence=": [
         "venerazione",
@@ -3225,9 +3225,9 @@
         "notevole"
       ],
       "savior=": [
-        "salvatore",
-        "liberatore",
-        "difensore"
+        "artefice della salvezza",
+        "artefice della libertà",
+        "baluardo"
       ],
       "celebration=": [
         "celebrazione",
