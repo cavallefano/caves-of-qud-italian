@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 
-Caves of Qud - Generated Localizable XML 2.0.212.22
+Caves of Qud - Generated Localizable XML 2.0.212.24
 
 Conversations strings export.
 
@@ -366,10 +366,10 @@ Starshiib!
 ▶Le mie scuse, Barathrum.
   </string>
   <string Context="Conversation Barathrum.Recame.Text" ID="Is that you, nestling =name=? Are you returned from gate and Tomb? Come closer, I say.">
-▶Sei tu, piccolo =name=? Sei tornato dal portale e dalla Tomba? Avvicinati, dico.
+▶Sei tu, piccolo =name=? Di ritorno dal portale e dalla Tomba? Avvicinati, dico.
   </string>
   <string Context="Conversation Barathrum.Recame.RecameMeChoice.Text" ID="It is, Barathrum. I've returned.">
-▶Sì, sono io, Barathrum. Sono tornato.
+▶Sì, sono io, Barathrum. Sono di ritorno.
   </string>
   <string Context="Conversation Barathrum.RecameMe.Text" ID="You appear... refreshed. My old eyes spy the swim lines of the waking world and to you they cede precedence. A newness obtains.">
 ▶Sembri... rinnovato. I miei vecchi occhi scorgono le linee del mondo vigile e a te cedono la precedenza. Si instaura una novità.
@@ -513,7 +513,7 @@ Questo è il nostro ultimo compito prima di fare la nostra storica scalata, =nam
   <string Context="Conversation Barathrum.GolemAcquaint.Text" ID="Now, our operators at Omonporch confirm that a clash with the Templar is inevitable.&#xA;&#xA;This is a grim fact, but it does give space for your bond to flower. Go, become familiar with leading and piloting your creature. Return when you are ready, and we will finally go starward.">
 ▶Ora, i nostri operatori a Omonporch confermano che uno scontro con i Templar è inevitabile.
 
-Questo è un fatto cupo, ma dà spazio al tuo legame per fiorire. Vai, familiarizza con il guidare e pilotare la tua creatura. Torna quando sei pronto, e andremo finalmente verso le stelle.
+Questo è un fatto cupo, ma dà spazio al tuo legame per fiorire. Vai, familiarizza con il guidare e pilotare la tua creatura. Torna quando te la senti, e andremo finalmente verso le stelle.
   </string>
   <string Context="Conversation Barathrum.GolemAcquaint.EndChoice.Text" ID="I will, Barathrum. Live and drink.">
 ▶Lo farò, Barathrum. Vivi e bevi.
@@ -581,7 +581,7 @@ Non importa. Anche la volontà può spezzare la ruota. Andiamo. Speriamo, la per
 ▶Parlami ancora di come funziona la creatura gigante.
   </string>
   <string Context="Conversation Barathrum.Welcome.AscendChoice.Text" ID="I am ready to ascend the Spindle, Barathrum.">
-▶Sono pronto ad ascendere lo Stelo, Barathrum.
+▶Voglio ascendere lo Stelo, Barathrum.
   </string>
   <string Context="Conversation Barathrum.Welcome.EndChoice.Text" ID="Live and drink, eldest Barathrum.">
 ▶Vivi e bevi, anzianissimo Barathrum.
@@ -602,7 +602,7 @@ Non importa. Anche la volontà può spezzare la ruota. Andiamo. Speriamo, la per
 ▶Grazie.
   </string>
   <string Context="Conversation Barathrum.TombIntro.Text" ID="The flywheel of our scheme is spinning, but we must keep our paws on the treadle. Are you ready to learn what comes next?">
-▶Il volano del nostro schema sta girando, ma dobbiamo tenere le zampe sul pedale. Sei pronto a scoprire cosa viene dopo?
+▶Il volano del nostro schema sta girando, ma dobbiamo tenere le zampe sul pedale. Vuoi scoprire cosa viene dopo?
   </string>
   <string Context="Conversation Barathrum.TombIntro.TombBody1Choice.Text" ID="Yes.">
 ▶Sì.
@@ -667,7 +667,7 @@ Devi recuperare il Marchio della Morte, =name=, entrare nella Tomba e attraversa
   <string Context="Conversation Barathrum.Quest.Text" ID="I do. Your service to the guild has been laudable, =factionaddress:Barathrumites=. You braved the vaporous depths of Bethesda Susa and decoded the signal, you secured the Spindlegrounds and handled the self-appointed Earl, and perhaps most materially, you defended our enclave from the Putus Templar.&#xA;&#xA;Since you returned from Bethesda, you've no doubt wondered at the signal's contents. Verily, I hid them to shield you from the weight of the truth. Only Otho, Q Girl, and I bear that burden, but circumstances have changed. The river of Time powers the gear train of our schemes and devices, and it rushes forth. From here, I must share the burden. You must know.">
 ▶Sì. Il tuo servizio alla gilda è stato lodevole, =factionaddress:Barathrumites=. Hai affrontato le profondità vaporose di Bethesda Susa e decodificato il segnale, hai messo in sicurezza i Fondistelo e gestito l'autoproclamato Conte, e forse soprattutto, hai difeso il nostro enclave dai Putus Templar.
 
-Da quando sei tornato da Bethesda, hai senz'altro riflettuto sul contenuto del segnale. In verità, lo ho nascosto per schermarti dal peso della verità. Solo Otho, Q Girl e io portiamo quel fardello, ma le circostanze sono cambiate. Il fiume del Tempo alimenta il treno di ingranaggi dei nostri schemi e dispositivi, e si precipita avanti. Da qui, devo condividere il fardello. Devi sapere.
+Da quando sei di ritorno da Bethesda, hai senz'altro riflettuto sul contenuto del segnale. In verità, lo ho nascosto per schermarti dal peso della verità. Solo Otho, Q Girl e io portiamo quel fardello, ma le circostanze sono cambiate. Il fiume del Tempo alimenta il treno di ingranaggi dei nostri schemi e dispositivi, e si precipita avanti. Da qui, devo condividere il fardello. Devi sapere.
   </string>
   <string Context="Conversation Barathrum.Quest.SignalChoice.Text" ID="What is it? Where does the signal come from, and what does it say?">
 ▶Cos'è? Da dove viene il segnale e cosa dice?
@@ -833,13 +833,13 @@ MA ORA, LA CORONA SULL'ALBERO DELLA VITA DEVE ESSERE POTATA.
 ▶SÌ, IL RADUNO DEI TERRENI-SAGGI CRESCE, I NEPHILIM SI SVEGLIANO. AUGURO ANCORA QUALCHE SECOLO PRIMA DELL'ARATURA COMPLETA DELLA NOOSFERA. LE IDEE ADERISCONO COME MUSCHIO ALLA ROCCIA, E DEVONO ESSERE ASPIRATE DAL PETTINE.
   </string>
   <string Context="Conversation Resheph.Gyre.DecisionResignedChoice.Text" ID="I am ready to speak on the final fate of Qud.">
-▶Sono pronto a parlare del destino finale di Qud.
+▶Voglio parlare del destino finale di Qud.
   </string>
   <string Context="Conversation Resheph.Gyre.DecisionChoice.Text" ID="I am ready to speak on the final fate of Qud.">
-▶Sono pronto a parlare del destino finale di Qud.
+▶Voglio parlare del destino finale di Qud.
   </string>
   <string Context="Conversation Resheph.Gyre.DecisionChoice2.Text" ID="I am ready to speak on the final fate of Qud.">
-▶Sono pronto a parlare del destino finale di Qud.
+▶Voglio parlare del destino finale di Qud.
   </string>
   <string Context="Conversation Resheph.Gyre.ReshephUltraChoice.Text" ID="Resheph, I have annulled the nephilim, the greatest of the Gyre's plagues. Your plan is broken.">
 ▶Resheph, ho annullato i nephilim, la più grande delle pestilenze del Giro. Il tuo piano è spezzato.
@@ -2530,7 +2530,7 @@ Dopo un attimo o un'eternità, ti risvegli conoscendo =mutation.name=.
 ▶Come posso chiamarti, =pronouns.formalAddressTerm=?
   </string>
   <string Context="Conversation BaseConversation.AskName.Text4" ID="What are you called, =pronouns.formalAddressTerm=?">
-▶Come sei chiamato, =pronouns.formalAddressTerm=?
+▶Come ti chiamano, =pronouns.formalAddressTerm=?
   </string>
   <string Context="Conversation BaseConversation.AskName.Text5" ID="I am =name=, =pronouns.formalAddressTerm=. What is your name?">
 ▶Sono =name=, =pronouns.formalAddressTerm=. Come ti chiami?
@@ -2628,7 +2628,7 @@ Dopo un attimo o un'eternità, ti risvegli conoscendo =mutation.name=.
   <string Context="Conversation JoppaFarmerConvert.Stilted.Text" ID="Ah!&#xA;&#xA;Tell me, =pronouns.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?">
 ▶Ah!
 
-Dimmi, =pronouns.formalAddressTerm=, era la meraviglia stessa come la vedo nell'occhio della mente? Ne sei stato rapito dalla bellezza e dalla verità?
+Dimmi, =pronouns.formalAddressTerm=, era la meraviglia stessa come la vedo nell'occhio della mente? Ti ha travolto la sua bellezza e verità?
   </string>
   <string Context="Conversation JoppaFarmerConvert.Stilted.OhhChoice.Text" ID="Truly breathtaking. How the glass glittered in the sun!">
 ▶Davvero mozzafiato. Come scintillava il vetro al sole!
@@ -2881,7 +2881,7 @@ Vivi e bevi. Entra- siediti all'ombra fresca, su un cuscino là. E benvenuto a J
 Puoi bere anche della nostra acqua dolce, e dissetarti.
   </string>
   <string Context="Conversation Irudad.Welcome.FinishedRedrockChoice.Text" ID="I'm back from Red Rock with the corpse of a pale spiderling. Elder, would you examine it?">
-▶Sono tornato da Roccia Rossa con la carcassa di un palido ragnino. Anziano, potreste esaminarlo?
+▶Sono di ritorno da Roccia Rossa con la carcassa di un palido ragnino. Anziano, potreste esaminarlo?
   </string>
   <string Context="Conversation Irudad.Welcome.JoppaChoice.Text" ID="What is this place, Joppa?">
 ▶Che posto è questo, Joppa?
@@ -4196,7 +4196,7 @@ Entra e pronuncia una preghiera, se lo desideri.
 ▶Il miglior cibo per parasanghe! Il miglior cibo di Qud! Ricette e assaggi!
   </string>
   <string Context="Conversation chef.Start.Text.Text3" ID="I will share my food-secrets with you, =player.formalAddressTerm=, if you're willing to make it worth my while.">
-▶Condividerò i miei segreti culinari con te, =player.formalAddressTerm=, se sei disposto a rendere valsa la pena.
+▶Condividerò i miei segreti culinari con te, =player.formalAddressTerm=, se vuoi rendere valsa la pena.
   </string>
   <string Context="Conversation chef.Start.Text.Text4" ID="Do you cook, =player.formalAddressTerm=? So long as you aren't the type to throw whatever local debris you find in the pot, I have wares for you.">
 ▶Cucini, =player.formalAddressTerm=? Finché non sei il tipo che butta nella pentola qualsiasi detrito locale trovi, ho merci per te.
@@ -4791,7 +4791,7 @@ No, no, sono troppo assorto per soddisfare la tua curiosità. Sono sicuro che i 
 
 Dimostri un potenziale straordinario nell'essere tornato da Golgotha con così poca esperienza. Prendi questa arma da fuoco come ricompensa. Porta il marchio del nostro migliore armaiolo, Sparafucile. Prendi anche questo braccialetto.
 
-Torna quando sei pronto per discutere del segnale.
+Torna quando vuoi discutere del segnale.
   </string>
   <string Context="Conversation Otho.Start.EndChoice2.Text" ID="Thank you. I will return.">
 ▶Grazie. Tornerò.
@@ -4801,7 +4801,7 @@ Torna quando sei pronto per discutere del segnale.
 
 Sono lieto di vederti tornare con il waydroid, anche se ancora sai poco dei pericoli che porti con te. Prendi questa arma da fuoco come ricompensa. Porta il marchio del nostro migliore armaiolo, Sparafucile.
 
-Torna quando sei pronto per discutere del segnale.
+Torna quando vuoi discutere del segnale.
   </string>
   <string Context="Conversation Otho.Start2.EndChoice.Text" ID="Thank you. I will return.">
 ▶Grazie. Tornerò.
@@ -4811,7 +4811,7 @@ Torna quando sei pronto per discutere del segnale.
 
 Sei degno di studiare con noi. Prendi questi.
 
-Torna quando sei pronto per discutere del segnale.
+Torna quando vuoi discutere del segnale.
   </string>
   <string Context="Conversation Otho.Start3.EndChoice.Text" ID="Thank you. I will return.">
 ▶Grazie. Tornerò.
@@ -4822,7 +4822,7 @@ Torna quando sei pronto per discutere del segnale.
 Dimostra il tuo valore e portaci un waydroid, e avremo altro di cui parlare.
   </string>
   <string Context="Conversation Otho.Start5.Text" ID="Are you ready to discuss the signal?">
-▶Sei pronto per discutere del segnale?
+▶Vuoi discutere del segnale?
   </string>
   <string Context="Conversation Otho.Start5.SignalChoice.Text" ID="Yes.">
 ▶Sì.
@@ -4868,7 +4868,7 @@ I bottini dei Mechanimisti sono tuoi da tenere. Ricorda, =factionaddress:Barathr
 ▶Tornerò con i dati, Sovrintendente.
   </string>
   <string Context="Conversation Otho.Start7.Text" ID="You return. Have you succeeded in decoding the signal?">
-▶Sei tornato. Sei riuscito a decodificare il segnale?
+▶Sei di ritorno. Sei riuscito a decodificare il segnale?
   </string>
   <string Context="Conversation Otho.Start7.PresentTheDiskChoice.Text" ID="Yes.">
 ▶Sì.
@@ -4892,7 +4892,7 @@ I bottini dei Mechanimisti sono tuoi da tenere. Ricorda, =factionaddress:Barathr
 ▶Come dici, Sovrintendente.
   </string>
   <string Context="Conversation Otho.Start9.Text" ID="=name=, I've brought the decoded signal to Barathrum, and he's finished musing on it. We have fresh instructions for you, =factionaddress:Barathrumites=. Are you ready to hear them?">
-▶=name=, ho portato il segnale decodificato a Barathrum, e lui ha finito di meditarci. Abbiamo nuove istruzioni per te, =factionaddress:Barathrumites=. Sei pronto ad ascoltarle?
+▶=name=, ho portato il segnale decodificato a Barathrum, e lui ha finito di meditarci. Abbiamo nuove istruzioni per te, =factionaddress:Barathrumites=. Vuoi ascoltarle?
   </string>
   <string Context="Conversation Otho.Start9.OverripeChoice.Text" ID="Yes.">
 ▶Sì.
@@ -5084,7 +5084,7 @@ Ora, dammi il tempo di valutare le nostre perdite e consultarmi con Barathrum. T
 ▶Sii diretto, discepolo. Vuoi chiedermi se li ospiteremo.
   </string>
   <string Context="Conversation Otho.SlynthRequestAccept.Text" ID="I am uncertain that you know the enormity of what you ask me, =name=. Nonetheless, I cannot deny what you have done for our order. These slynth must be tested as you were, but should they show the mettle and drive set by your example, we will accept them as apprentices.">
-▶Non sono sicuro che tu conosca l'enormità di ciò che mi chiedi, =name=. Ciononostante, non posso negare ciò che hai fatto per il nostro ordine. Questi slynth devono essere messi alla prova come lo sei stato tu, ma se dimostrassero il coraggio e la determinazione dati dal tuo esempio, li accetteremo come apprendisti.
+▶Non sono sicuro che tu conosca l'enormità di ciò che mi chiedi, =name=. Ciononostante, non posso negare ciò che hai fatto per il nostro ordine. Questi slynth devono essere messi alla prova come è stato fatto con te, ma se dimostrassero il coraggio e la determinazione dati dal tuo esempio, li accetteremo come apprendisti.
   </string>
   <string Context="Conversation Otho.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, Otho.">
 ▶Ti ringrazio, Otho.
@@ -5404,7 +5404,7 @@ Non mi dispiace che tu sia qui, ma non mi aspettavo nessuno.
 ▶Non oggi.
   </string>
   <string Context="Conversation Iseppa.Recame.Text" ID="You're back, I see.&#xA;&#xA;Brightsheol must not have been that interesting, I suppose? Or perhaps you missed me.&#xA;&#xA;{{emote|*Iseppa winks*}}">
-▶Sei tornato, vedo.
+▶Di ritorno, vedo.
 
 Brightsheol non deve essere stato così interessante, suppongo? O forse mi sei mancato.
 
@@ -5928,7 +5928,7 @@ Sento che lei e io ci capiamo.
 ▶Vivi e bevi, Hortensa.
   </string>
   <string Context="Conversation Hortensa.Recame.Text" ID="=name=, you are back! I feared we would lose you in the Tomb, but you look better than well. Perhaps I should have had greater faith, or at least less worry.&#xA;&#xA;Have you visited Barathrum's workshop, by the by? Klanq and Q Girl await you there.">
-▶=name=, sei tornato! Temevo di perderti nella Tomba, ma sembri meglio che mai. Forse avrei dovuto avere più fede, o almeno meno preoccupazione.
+▶=name=, sei di ritorno! Temevo di perderti nella Tomba, ma sembri meglio che mai. Forse avrei dovuto avere più fede, o almeno meno preoccupazione.
 
 Hai visitato il laboratorio di Barathrum, tra l'altro? Klanq e Q Girl ti aspettano lì.
   </string>
@@ -7813,7 +7813,7 @@ Klanq soffia su di te, poi Klanq costruisce il rottame.
 ▶La Creatura è pronta?
   </string>
   <string Context="Conversation PaxKlanq2.Welcome.BuildGolemChoice.Text" ID="I am ready for the Creature to be moulded and catalyzed.">
-▶Sono pronto per la modellazione e catalizzazione della Creatura.
+▶Voglio procedere con la modellazione e catalizzazione della Creatura.
   </string>
   <string Context="Conversation PaxKlanq2.Welcome.DieChoice.Text" ID="Didn't you die?">
 ▶Non eri morto?
@@ -8613,7 +8613,7 @@ Accetta questo come ringraziamento, e... beh. Suppongo tu abbia guadagnato il di
 ▶Vivi e bevi, Hindriarca.
   </string>
   <string Context="Conversation Keh.Start2.Text" ID="You're back. Have you found the exile and retrieved our treasure?">
-▶Sei tornato. Hai trovato l'esiliata e recuperato il nostro tesoro?
+▶Sei di ritorno. Hai trovato l'esiliata e recuperato il nostro tesoro?
   </string>
   <string Context="Conversation Keh.Start2.KindrishReturnBeforeChoice.Text" ID="I have found Kindrish, but not Eskhind.">
 ▶Ho trovato Kindrish, ma non Eskhind.
@@ -8811,7 +8811,7 @@ Come ci proteggeremo?
 ▶Troverete un modo. Vivi e bevi.
   </string>
   <string Context="Conversation Keh.Start12.Text" ID="Ah, welcome back to the village, =name=. You won't be staying long, will you?">
-▶Ah, ben tornato nel villaggio, =name=. Non ti fermerai a lungo, vero?
+▶Ah, di ritorno nel villaggio, =name=. Non ti fermerai a lungo, vero?
   </string>
   <string Context="Conversation Keh.Start12.EndChoice.Text" ID="No. Live and drink.">
 ▶No. Vivi e bevi.
@@ -9027,7 +9027,7 @@ L'indagine ha raggiunto una conclusione? Il nostro destino è nelle tue mani.
 ▶Guardia, ho trovato Kindrish.
   </string>
   <string Context="Conversation Neelahind.Fate.KithAndKinCircumstanceChoice.Text" ID="Yes, I am ready to accuse the thief.">
-▶Sì, sono pronto ad accusare il ladro.
+▶Sì, voglio accusare il ladro.
   </string>
   <string Context="Conversation Neelahind.Fate.Questioning NeelahindChoice.Text" ID="Not yet. May I ask you some questions?">
 ▶Non ancora. Posso farti alcune domande?
@@ -9064,7 +9064,7 @@ Forse avrei dovuto accettare le lezioni di Angohind, dopotutto.
 ▶Credo che questa poesia fosse destinata a te.
   </string>
   <string Context="Conversation Neelahind.Start4.KithAndKinCircumstanceChoice.Text" ID="Yes, I am ready to accuse the thief.">
-▶Sì, sono pronto ad accusare il ladro.
+▶Sì, voglio accusare il ladro.
   </string>
   <string Context="Conversation Neelahind.Start4.Questioning NeelahindChoice.Text" ID="Not yet. May I ask you some questions?">
 ▶Non ancora. Posso farti alcune domande?
@@ -10844,14 +10844,14 @@ nessun miele sarà mai abbastanza.
 ▶Basta così. Vivi e bevi, faundren.
   </string>
   <string Context="Conversation Angohind.Start2.Text" ID="Welcome back, Detective =name=.&#xA;&#xA;Everything's in order here, more or less.">
-▶Bentornato, Detective =name=.
+▶Di nuovo tra noi, Detective =name=.
 
 Qui va tutto bene, più o meno.
   </string>
   <string Context="Conversation Angohind.Start3.Text" ID="You should be proud, Detective =name=.&#xA;&#xA;The hand of justice can be harsh, but it is fair. You have been its agent here.">
 ▶Dovresti essere fiero, Detective =name=.
 
-La mano della giustizia può essere dura, ma è giusta. Ne sei stato il suo agente qui.
+La mano della giustizia può essere dura, ma è giusta. Qui hai agito come suo strumento.
   </string>
   <string Context="Conversation Angohind.Start4.Text" ID="So much change! I've been investigating the 'Democracy' that Hindriarch Esk has been espousing, and it strikes me as rife with vulnerabilities to malicious actors. Perhaps it can be refined.">
 ▶Quanti cambiamenti! Sto investigando la 'Democrazia' che l'Hindriarca Esk ha cominciato a propagandare, e mi sembra piena di vulnerabilità ai malintenzionati. Forse può essere raffinata.
@@ -11450,7 +11450,7 @@ AH AH AH. Sì che lo sono. Spacco la pietra e dondolo le mie dita verso il cielo
 ▶Quanti anni hai?
   </string>
   <string Context="Conversation Haddas.Tree.MayorChoice.Text" ID="How did you become mayor of this village?">
-▶Come sei diventato sindaco di questo villaggio?
+▶Come hai ottenuto il ruolo di sindaco in questo villaggio?
   </string>
   <string Context="Conversation Haddas.Tree.HaddasQuestionsChoice.Text" ID="I'd like to ask you something else.">
 ▶Vorrei chiederti qualcos'altro.
@@ -11593,7 +11593,7 @@ Com'è che dicono gli umani? "Vivere il dreen?" Sì, sto vivendo il dreen.
 ▶Oh. Hm?
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text2" ID="An =ifplayerplural:ye are:thou'rt= ready.">
-▶Se =ifplayerplural:siete:sei= pronto.
+▶Se =ifplayerplural:siete:sei= d'accordo.
   </string>
   <string Context="Conversation MopangoStranger.Start.Text.Text3" ID="An =ifplayerplural:ye will:thou wilt=.">
 ▶Se =ifplayerplural:volete:vuoi=.
@@ -12719,7 +12719,7 @@ La =ifplayerplural:vostra:tua= volontà ha grande peso, errante. =ifplayerplural
 ▶Tieni. Prendilo.
   </string>
   <string Context="Conversation Nacham.ConfirmRepairNacham.EndChoice.Text" ID="I am not yet ready. I may return.">
-▶Non sono ancora pronto. Potrei tornare.
+▶Non ancora. Potrei tornare.
   </string>
   <string Context="Conversation Nacham.RepairNacham.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Nacham's shell, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Nacham reacts with a violent spasm, cable-limbs flailing as the entity staggers back.*}}&#xA;&#xA;{{emote|*For a time, Nacham is still, but then it speaks, a chorus of voices finally speaking in unison:*}}&#xA;&#xA;It ceases. At last it ceases.">
 ▶{{emote|*Offrite il repulsivo dispositivo. Man mano che si avvicina alla brillante, scura superficie del guscio di Nacham, un improvviso fervore si impossessa del dispositivo, e si torce libero, agganciandosi all'entità con i denti uncinati del suo appendice simile a una bocca. Nacham reagisce con uno spasmo violento, gli arti-cavo che si agitano mentre l'entità barcolla indietro.*}}
@@ -12772,7 +12772,7 @@ A =ifplayerplural:voi:te=, nuovo amico, offro un pezzo di questa ex prigione che
 ▶Tieni. Prendilo.
   </string>
   <string Context="Conversation Dagasha.ConfirmRepairDagasha.EndChoice.Text" ID="I am not yet ready. I may return.">
-▶Non sono ancora pronto. Potrei tornare.
+▶Non ancora. Potrei tornare.
   </string>
   <string Context="Conversation Dagasha.RepairDagasha.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Dagasha's serpentine body, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Dagasha rears back at once, its serpentine body twisting into thorny knots.*}}&#xA;&#xA;{{emote|*For a time, it is still. Then it uncoils, slowly, and whispers:*}}&#xA;&#xA;I... am mine. Once again I am mine.">
 ▶{{emote|*Offrite il dispositivo repellente. Mentre si avvicina alla superficie scintillante e scura del corpo serpentino di Dagasha, un improvviso fervore si impossessa del dispositivo, che si libera attorcigliandosi, agganciandosi all'entità con i denti adunchi della sua appendice simile a una bocca. Dagasha si tira indietro di scatto, il suo corpo serpentino si attorce in nodi spinosi.*}}
@@ -12827,7 +12827,7 @@ Ma per =ifplayerplural:voi:te=, devo pareggiare il nostro conto. Prendete questo
 ▶Tieni. Prendilo.
   </string>
   <string Context="Conversation Vaam.ConfirmRepairVaam.EndChoice.Text" ID="I am not yet ready. I may return.">
-▶Non sono ancora pronto. Potrei tornare.
+▶Non ancora. Potrei tornare.
   </string>
   <string Context="Conversation Vaam.RepairVaam.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Va'am's thick carapace, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Va'am shudders with such violence that its plates rattle against one another, and the light behind its faceplate dims.*}}&#xA;&#xA;{{emote|*For a time, it is still, its eye dark. Then a quiet but clear voice vibrates through the armored body:*}}&#xA;&#xA;Ah.">
 ▶{{emote|*Offrite il dispositivo repellente. Mentre si avvicina alla superficie scintillante e scura del pesante carapace di Va'am, un improvviso fervore si impossessa del dispositivo, che si libera attorcigliandosi, agganciandosi all'entità con i denti adunchi della sua appendice simile a una bocca. Va'am trasale con tale violenza che le sue placche tintinnano l'una contro l'altra, e la luce dietro la sua visiera si affievolisce.*}}
@@ -12882,7 +12882,7 @@ Un pezzo, tuttavia, mi tormenta ancora. =ifplayerplural:Lo prendereste:Lo prende
 ▶Tieni. Prendilo.
   </string>
   <string Context="Conversation Kah.ConfirmRepairKah.EndChoice.Text" ID="I am not yet ready. I may return.">
-▶Non sono ancora pronto. Potrei tornare.
+▶Non ancora. Potrei tornare.
   </string>
   <string Context="Conversation Kah.RepairKah.Text" ID="{{emote|*You offer the repulsive device. As it nears the shining, dark surface of Kah's hide, a sudden fervor seizes the device, and it twists itself free, latching onto the entity with the hooked teeth of its mouthlike appendage. Kah scrabbles to escape again, but its limbs twist and collapse, rubbery and useless. Kah flails for a few moments before going completely limp*}}&#xA;&#xA;{{emote|*For a time, it is still. When it once again moves to clamber to the points of its shaky legs, Kah speaks in a smooth, buzzing voice:*}}&#xA;&#xA;I feel... calm.">
 ▶{{emote|*Offrite il dispositivo repellente. Mentre si avvicina alla superficie scintillante e scura della pelle di Kah, un improvviso fervore si impossessa del dispositivo, che si libera attorcigliandosi, agganciandosi all'entità con i denti adunchi della sua appendice simile a una bocca. Kah tenta di scappare di nuovo, ma le sue membra si attorcigliano e cedono, gommose e inutili. Kah si dibatte per qualche momento prima di diventare completamente flaccido*}}
@@ -13080,7 +13080,7 @@ Saad, vuoi tornare a Salum o varcare la soglia di Brightsheol?
 ▶Saad, ora-dunque ritorna.
   </string>
   <string Context="Conversation Shomer.Return.EndChoice.Text" ID="I am ready.">
-▶Sono pronto.
+▶Sì, procediamo.
   </string>
   <string Context="Conversation Shomer.Return.EndChoice2.Text" ID="I need time to reconsider.">
 ▶Ho bisogno di tempo per riconsiderare.
@@ -13089,7 +13089,7 @@ Saad, vuoi tornare a Salum o varcare la soglia di Brightsheol?
 ▶Saad, ora-dunque varca la soglia di Brightsheol.
   </string>
   <string Context="Conversation Shomer.Cross.EndChoice.Text" ID="I am ready.">
-▶Sono pronto.
+▶Sì, procediamo.
   </string>
   <string Context="Conversation Shomer.Cross.EndChoice2.Text" ID="I need time to reconsider.">
 ▶Ho bisogno di tempo per riconsiderare.
@@ -13889,7 +13889,7 @@ Non sono molto per i grandi esperimenti, devo solo vivere. Capito?
 ▶Non Moloch?
   </string>
   <string Context="Conversation ManyEyes.Start.Brightsheol.Text" ID="Yes, I've returned from Brightsheol.">
-▶Sì, sono tornato da Brightsheol.
+▶Sì, sono di ritorno da Brightsheol.
   </string>
   <string Context="Conversation ManyEyes.Start2.Text" ID="*READOUT*">
 ▶*LETTURA*
