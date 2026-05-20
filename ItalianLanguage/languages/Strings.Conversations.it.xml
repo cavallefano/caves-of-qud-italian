@@ -4013,7 +4013,7 @@ Entra e pronuncia una preghiera, se lo desideri.
 ▶Ti assicuro, l'odore svanisce una volta che la colla è asciutta.
   </string>
   <string Context="Conversation bookbinder.Start.Text.Text7" ID="I've books for trade, if you're interested.">
-▶Ho libri da scambiare, se sei interessato.
+▶Ho libri da scambiare, se hai interesse.
   </string>
   <string Context="Conversation scribe.Start.Text.Text" ID="Everything I sell is the product of many hours of toil.">
 ▶Tutto ciò che vendo è il frutto di molte ore di fatica.
@@ -5090,7 +5090,7 @@ Ora, dammi il tempo di valutare le nostre perdite e consultarmi con Barathrum. T
 ▶Ti ringrazio, Otho.
   </string>
   <string Context="Conversation Otho.SlynthRequestReject.Text" ID="You have grown bold beyond your station. What you have asked of us you have not earned. If you must ask again, become worthier first.">
-▶Sei diventato audace oltre la tua condizione. Ciò che ci hai chiesto non lo hai guadagnato. Se devi chiedere di nuovo, diventa prima più degno.
+▶L'audacia ti ha travolto oltre la tua condizione. Ciò che ci hai chiesto non lo hai guadagnato. Se devi chiedere di nuovo, acquista prima più valore.
   </string>
   <string Context="Conversation Otho.SlynthAbout.Text" ID="Has this slynth situation been settled yet?">
 ▶Questa faccenda degli slynth è già risolta?
@@ -7993,7 +7993,7 @@ Klanq soffia su di te, poi Klanq costruisce il rottame.
 ▶Vivi e bevi, guardiano.
   </string>
   <string Context="Conversation Indrix.PariahA.Text" ID="Speak nothing of that name to me. You are warned.">
-▶Non pronunciare quel nome in mia presenza. Sei avvisato.
+▶Non pronunciare quel nome in mia presenza. Questa è un'avvertenza.
   </string>
   <string Context="Conversation Indrix.PariahA.Pariah2Choice.Text" ID="I must insist; why are you called &quot;pariah&quot;?">
 ▶Devo insistere; perché ti chiamano "paria"?
@@ -8005,7 +8005,7 @@ Klanq soffia su di te, poi Klanq costruisce il rottame.
 ▶Vivi e bevi, guardiano.
   </string>
   <string Context="Conversation Indrix.PariahB.Text" ID="Speak nothing of that name to me. You are warned.">
-▶Non pronunciare quel nome in mia presenza. Sei avvisato.
+▶Non pronunciare quel nome in mia presenza. Questa è un'avvertenza.
   </string>
   <string Context="Conversation Indrix.PariahB.Pariah2Choice.Text" ID="I must insist; why are you called &quot;pariah&quot;?">
 ▶Devo insistere; perché ti chiamano "paria"?
@@ -13213,7 +13213,7 @@ Ag... Agnello Avvolto? Sei davvero tu? Sei mor.... sei morto?
 Oh, perdonatemi per la mia insolenza, Moloch!
   </string>
   <string Context="Conversation ImperialBiographer.EntombMeReshephDisguise.EntombMeReshephChoice.Text" ID="You are forgiven. Now entomb me.">
-▶Sei perdonato. Ora seppelliscimi.
+▶Il perdono è concesso. Ora seppelliscimi.
   </string>
   <string Context="Conversation ImperialBiographer.EntombMeReshephDisguise.StartChoice.Text" ID="I've misled you, biographer. I have another question.">
 ▶Ti ho ingannato, biografo. Ho un'altra domanda.
@@ -14658,7 +14658,7 @@ Benché non abbia un unico sentimento da esprimere, ci avviciniamo comunque al -
 ▶I miei ringraziamenti, dyvvrach.
   </string>
   <string Context="Conversation ChavvahPrime.SlynthSettled.Text" ID="You are well-found, =name=. Though several have chosen their -else, the first of the slynth have joined to us like our Sant, mobile and apart but shared and together. This is a strange -then, but what branches may spill forth from it? I anticipate the witnessing.">
-▶Sei ben trovato, =name=. Sebbene diversi abbiano scelto il loro -altrimenti, i primi degli slynth si sono uniti a noi come le nostre Sant, mobili e distanti ma condivisi e insieme. Questo è uno strano -allora, ma quali rami potranno germogliarvi? Attendo con curiosità di testimoniarlo.
+▶È una gioia vederti, =name=. Sebbene diversi abbiano scelto il loro -altrimenti, i primi degli slynth si sono uniti a noi come le nostre Sant, mobili e distanti ma condivisi e insieme. Questo è uno strano -allora, ma quali rami potranno germogliarvi? Attendo con curiosità di testimoniarlo.
   </string>
   <string Context="Conversation ChavvahPrime.SlynthSettled.StartChoice.Text" ID="Live and drink together, Chavvah.">
 ▶Vivete e bevete insieme, Chavvah.
@@ -14919,7 +14919,7 @@ Ignora questa digressione. Chiedi, se chiedi.
 ▶Amavi un altro carillon?
   </string>
   <string Context="Conversation Tzedech.What2.Text" ID="You are encysted as Tikva, just as they! Milky white keratinous thoughts melt to a sick mass, wrapped in a protective membrane. I tremble. So it is.&#xA;&#xA;Ask, if asking.">
-▶Sei incistato come Tikva, proprio come loro! Pensieri cheratinosi bianco-lattiginosi si fondono in una massa malsana, avvolti in una membrana protettiva. Tremo. Così è.
+▶Hai la mente incistata come Tikva, proprio come loro! Pensieri cheratinosi bianco-lattiginosi si fondono in una massa malsana, avvolti in una membrana protettiva. Tremo. Così è.
 
 Chiedi, se chiedi.
   </string>
