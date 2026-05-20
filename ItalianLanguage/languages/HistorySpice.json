@@ -2215,9 +2215,9 @@
         "sotto strati molteplici"
       ],
       "crowned=": [
-        "con la corona in testa",
-        "sotto il segno del potere",
-        "di nomina ufficiale"
+        "incoronarono",
+        "consacrarono",
+        "proclamarono"
       ],
       "ravaged=": [
         "devastò",
@@ -3125,19 +3125,19 @@
         "di raffinata eleganza"
       ],
       "bludgeoned=": [
-        "bastonato",
-        "fracassato",
-        "colpito con una mazza",
-        "tramortito",
-        "pestato",
-        "picchiato",
-        "sfondato il cranio"
+        "prese le botte",
+        "subì una fracassata",
+        "ricevette un colpo di mazza",
+        "perse i sensi tra i colpi",
+        "prese una pestata",
+        "ricevette una serie di colpi",
+        "si ritrovò con il cranio sfondato"
       ],
       "stabbed=": [
-        "pugnalato",
-        "accoltellato",
-        "trapassato",
-        "impalato"
+        "ricevette una pugnalata",
+        "ricevette una coltellata",
+        "subì una lama da parte a parte",
+        "trovò la morte su un palo"
       ],
       "honoring=": [
         "onorando",
@@ -3168,7 +3168,7 @@
         "di buona accoglienza",
         "in favore presso molti",
         "nell'uso comune",
-        "caduto nell'oblio"
+        "ai confini dell'oblio"
       ],
       "settle=": [
         "insediarsi",
@@ -3755,35 +3755,35 @@
         "cedere il potere"
       ],
       "murderedVerb=": [
-        "pugnalato a morte",
-        "accoltellato",
-        "abbattuto a colpi di arma da fuoco",
-        "avvelenato",
-        "spinto da una rupe",
-        "ingannato a saltare in una pozza di =^:deadlyLiquids.!random=",
-        "annegato in un lago di =^:deadlyLiquids.!random=",
-        "gettato in una pozza di =^:deadlyLiquids.!random=",
-        "divorato vivo",
-        "assassinato",
-        "cucinato come sostentamento",
-        "fatto a pezzi",
-        "cosparso di =^:deadlyLiquids.!random="
+        "pugnalò a morte",
+        "accoltellò",
+        "abbatté a colpi di arma da fuoco",
+        "avvelenò",
+        "spinse da una rupe",
+        "fece saltare in una pozza di =^:deadlyLiquids.!random=",
+        "annegò in un lago di =^:deadlyLiquids.!random=",
+        "gettò in una pozza di =^:deadlyLiquids.!random=",
+        "divorò vivo",
+        "assassinò",
+        "cucinò come sostentamento",
+        "fece a pezzi",
+        "cosparse di =^:deadlyLiquids.!random="
       ],
       "murdered=": [
-        "pugnalato a morte",
-        "accoltellato",
-        "abbattuto a colpi d'arma da fuoco",
-        "avvelenato",
-        "spinto da una rupe",
-        "ingannato a saltare in una pozza di =^:deadlyLiquids.!random=",
-        "annegato in un lago di =liquid=",
-        "gettato in una pozza di =^:deadlyLiquids.!random=",
-        "ucciso in circostanze misteriose",
-        "divorato vivo",
-        "assassinato dopo aver diffamato",
-        "cucinato come sostentamento",
-        "fatto a pezzi",
-        "cosparso di =^:deadlyLiquids.!random="
+        "trovò la morte per il pugnale",
+        "perì per il coltello",
+        "cadde sotto i colpi d'arma da fuoco",
+        "soccombette al veleno",
+        "precipitò da una rupe",
+        "finì in una pozza di =^:deadlyLiquids.!random= per inganno",
+        "annegò in un lago di =liquid=",
+        "finì in una pozza di =^:deadlyLiquids.!random=",
+        "perì in circostanze misteriose",
+        "finì in pasto alle bestie",
+        "perì dopo aver diffamato",
+        "finì in pentola come nutrimento",
+        "finì a pezzi",
+        "perì tra =^:deadlyLiquids.!random="
       ],
       "groupMurdered=": [
         "=^:groupMurdered_By.!random= da",
@@ -3800,7 +3800,7 @@
       ],
       "groupMurdered_NotBy=": [
         "trovò la morte dopo aver cucinato un pasto rancido per",
-        "=^:murderedSimple.!random= per ritorsione al furto commesso a danno di"
+        "=^:murderedSimple.!random= per ritorsione dopo un furto a danno di"
       ],
       "deadlyLiquids=": [
         "lava",
@@ -3819,7 +3819,7 @@
       "murderedSimple=": [
         "=spice:commonPhrases.bludgeoned.!random=",
         "=spice:commonPhrases.stabbed.!random=",
-        "fucilato"
+        "cadde a colpi d'arma da fuoco"
       ],
       "overTime=": [
         "col tempo",
@@ -4675,55 +4675,55 @@
         "=spice:instancesOf.groupMurdered_By.!random= per =sacredThing="
       ],
       "generallyMurdered=": [
-        "Accoltellato a morte da =dude.a.name:withTitles|strip=",
-        "Pugnalato da =dude.a.name:withTitles|strip=",
-        "Abbattuto da =dude.a.name:withTitles|strip=",
-        "Avvelenato da =dude.a.name:withTitles|strip=",
-        "Gettato da una scogliera da =dude.a.name:withTitles|strip=",
-        "Ingannato e fatto saltare in una pozza di lava da =dude.a.name:withTitles|strip=",
-        "Annegato in un lago da =dude.a.name:withTitles|strip=",
-        "Gettato in una pozza d'acido da =dude.a.name:withTitles|strip="
+        "Perì per il coltello di =dude.a.name:withTitles|strip=",
+        "Cadde sotto il pugnale di =dude.a.name:withTitles|strip=",
+        "Cadde per mano di =dude.a.name:withTitles|strip=",
+        "Soccombette al veleno di =dude.a.name:withTitles|strip=",
+        "Precipitò da una scogliera per mano di =dude.a.name:withTitles|strip=",
+        "Finì nella lava per inganno di =dude.a.name:withTitles|strip=",
+        "Annegò in un lago per mano di =dude.a.name:withTitles|strip=",
+        "Perì nell'acido per mano di =dude.a.name:withTitles|strip="
       ],
       "itemDeath1=": [
-        "Ucciso in un duello per =item.a.name|strip=",
-        "[x3]Ucciso in un duello per =item.a.name:asIfKnown|strip=",
-        "Sopraffatto dalla disperazione dopo aver perso =item.a.name|strip=",
-        "[x3]Sopraffatto dalla disperazione dopo aver perso =item.a.name:asIfKnown|strip="
+        "Perì in duello per =item.a.name|strip=",
+        "[x3]Perì in duello per =item.a.name:asIfKnown|strip=",
+        "Soccombette alla disperazione dopo aver perso =item.a.name|strip=",
+        "[x3]Soccombette alla disperazione dopo aver perso =item.a.name:asIfKnown|strip="
       ],
       "itemDeath2=": [
-        "Schiacciato da =item.name|strip= in caduta",
-        "[x3]Schiacciato da =item.name:asIfKnown|strip= in caduta",
-        "Caduto da una scogliera nel tentativo di recuperare =item.name|strip=",
-        "[x3]Caduto da una scogliera nel tentativo di recuperare =item.name:asIfKnown|strip="
+        "Perì sotto =item.name|strip= in caduta",
+        "[x3]Perì sotto =item.name:asIfKnown|strip= in caduta",
+        "Precipitò da una scogliera nel tentativo di recuperare =item.name|strip=",
+        "[x3]Precipitò da una scogliera nel tentativo di recuperare =item.name:asIfKnown|strip="
       ],
       "factionDeath=": [
-        "Assassinato in circostanze misteriose da =faction.the.name=",
-        "Divorato vivo da =faction.the.name=",
-        "Sacrificato da =faction.the.name=",
-        "Assassinato dopo aver insultato =faction.the.name=",
-        "Ucciso dopo aver cucinato un pasto rancido per =faction.the.name=",
-        "Arso sul rogo da =faction.the.name=",
-        "Gettato da una scogliera da =faction.the.name=",
-        "Sepolto vivo da =faction.the.name=",
-        "Scervellato per rappresaglia dopo aver rubato da =faction.the.name=",
-        "Pugnalato per rappresaglia dopo aver rubato da =faction.the.name=",
-        "Fucilato per rappresaglia dopo aver rubato da =faction.the.name=",
-        "Cucinato come nutrimento da =faction.the.name=",
-        "Mummificato da =faction.the.name=",
-        "Fatto a pezzi da =faction.the.name=",
-        "Ricoperto di cera fusa da =faction.the.name=",
-        "Squartato da =faction.the.name="
+        "Perì in circostanze misteriose, a opera di =faction.the.name=",
+        "Finì in pasto a =faction.the.name=",
+        "Cadde in sacrificio per =faction.the.name=",
+        "Perì dopo aver insultato =faction.the.name=",
+        "Perì dopo aver cucinato un pasto rancido per =faction.the.name=",
+        "Trovò la morte sul rogo, a opera di =faction.the.name=",
+        "Precipitò da una scogliera per mano di =faction.the.name=",
+        "Scomparve sotto terra per mano di =faction.the.name=",
+        "Cadde per rappresaglia dopo aver rubato da =faction.the.name=",
+        "Perì trafitto per rappresaglia dopo aver rubato da =faction.the.name=",
+        "Cadde a colpi d'arma per rappresaglia dopo aver rubato da =faction.the.name=",
+        "Finì in pentola, a cura di =faction.the.name=",
+        "Finì come una mummia, a opera di =faction.the.name=",
+        "Finì a pezzi per mano di =faction.the.name=",
+        "Scomparve sotto la cera di =faction.the.name=",
+        "Perì sotto i ferri di =faction.the.name="
       ],
       "foodDeath=": [
-        "Soffocato da =food.a.name|strip=",
+        "Trovò la morte soffocando su =food.a.name|strip=",
         "Mangiò troppo =food.shortname|strip=",
         "Morì di denutrizione mangiando solo =food.shortname|strip="
       ],
       "tonicDeath1=": [
         "Ingerì =tonic.a.name|strip=",
         "[x3]Ingerì =tonic.a.name:asIfKnown|strip=",
-        "Sovradosato con =tonic.a.name|strip=",
-        "[x3]Sovradosato con =tonic.a.name:asIfKnown|strip=",
+        "Morì per overdose di =tonic.a.name|strip=",
+        "[x3]Morì per overdose di =tonic.a.name:asIfKnown|strip=",
         "Ingerì accidentalmente =tonic.a.name|strip=",
         "[x3]Ingerì accidentalmente =tonic.a.name:asIfKnown|strip="
       ],
@@ -4732,10 +4732,10 @@
         "[x3]Si iniettò una dose di =tonic.name:asIfKnown|strip= di troppo"
       ],
       "gasDeath=": [
-        "Soffocato da =gas.a.name|strip=",
-        "[x3]Soffocato da =gas.a.name:asIfKnown|strip=",
-        "Asfissiato in =gas.name:includeAdjunctNoun|strip=",
-        "[x3]Asfissiato in =gas.name:includeAdjunctNoun:asIfKnown|strip=",
+        "Soffocò per via di =gas.a.name|strip=",
+        "[x3]Soffocò per via di =gas.a.name:asIfKnown|strip=",
+        "Asfissiò in =gas.name:includeAdjunctNoun|strip=",
+        "[x3]Asfissiò in =gas.name:includeAdjunctNoun:asIfKnown|strip=",
         "Respirò troppo =gas.name:includeAdjunctNoun|strip=",
         "[x3]Respirò troppo =gas.name:includeAdjunctNoun:asIfKnown|strip=",
         "Aprì una bombola di =gas.name:includeAdjunctNoun|strip=",
@@ -4752,19 +4752,19 @@
         "[x3]Rovesciò =grenade.a.name:asIfKnown|strip="
       ],
       "bookDeath1=": [
-        "Colpito in testa con una copia di =book.name:asIfKnown|strip=",
-        "Arso sul rogo per aver diffuso =book.name:asIfKnown|strip="
+        "Una copia di =book.name:asIfKnown|strip= pose fine alla sua vita",
+        "Trovò la morte sul rogo per aver diffuso =book.name:asIfKnown|strip="
       ],
       "bookDeath2=": [
         "Divenne ossessionato da =book.name:asIfKnown|strip= e dimenticò di mangiare"
       ],
       "lightDeath=": [
-        "Bruciato vivo da =light.a.name|strip=",
-        "[x3]Bruciato vivo da =light.a.name:asIfKnown|strip=",
-        "Immolato in =light.a.name|strip=",
-        "[x3]Immolato in =light.a.name:asIfKnown|strip=",
-        "Avvolto dalle fiamme di =light.a.name|strip=",
-        "[x3]Avvolto dalle fiamme di =light.a.name:asIfKnown|strip=",
+        "Finì tra le fiamme di =light.a.name|strip=",
+        "[x3]Finì tra le fiamme di =light.a.name:asIfKnown|strip=",
+        "Si immolò in =light.a.name|strip=",
+        "[x3]Si immolò in =light.a.name:asIfKnown|strip=",
+        "Perì tra le fiamme di =light.a.name|strip=",
+        "[x3]Perì tra le fiamme di =light.a.name:asIfKnown|strip=",
         "Si addormentò su =light.a.name|strip=",
         "[x3]Si addormentò su =light.a.name:asIfKnown|strip="
       ],
