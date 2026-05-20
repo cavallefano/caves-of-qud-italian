@@ -796,7 +796,7 @@
           "dividendo per zero"
         ],
         "inspirationsVerbPhrase=": [
-          "incontrò una versione computerizzata di =spice.entity:objectPronoun=stesso",
+          "incontrò una versione computerizzata di =spice.entity:name=",
           "fece un sogno in cui si ritrovava a =^:practices.!random="
         ],
         "quality=": [
@@ -3636,7 +3636,7 @@
         "onore a",
         "rendo lode a",
         "lode a",
-        "sono grato a",
+        "sono riconoscente verso",
         "mi inchino a",
         "sorrido a",
         "grazie a",
@@ -5224,7 +5224,7 @@
           },
           "path": {
             "intro=": [
-              "ci dicono che lo si trova seguendo =path= che passa per =landmark.text= =direction.expandedDirection="
+              "ci dicono che si trova seguendo =path= che passa per =landmark.text= =direction.expandedDirection="
             ]
           }
         }
@@ -8300,10 +8300,10 @@
         },
         "CrashedVehicle": {
           "EarlySultanate=": [
-            "lo schiantò contro =spice:history.gospels.EarlySultanate.location.!random="
+            "finì per schiantarsi contro =spice:history.gospels.EarlySultanate.location.!random="
           ],
           "LateSultanate=": [
-            "lo schiantò contro =spice:history.gospels.LateSultanate.location.!random="
+            "finì per schiantarsi contro =spice:history.gospels.LateSultanate.location.!random="
           ]
         },
         "MarriageAllianceResult": {
@@ -8757,7 +8757,7 @@
               "democrazia",
               "teocrazia"
             ],
-            "nameArticle": "il",
+            "nameArticle": "",
             "of": "di"
           },
           "precincts": {
@@ -8999,7 +8999,7 @@
                 "ghetto",
                 "barrio"
               ],
-              "titleArticle": "il",
+              "titleArticle": "",
               "thingsTheyDid=": [
                 "i poveri si accalcavano e sognavan",
                 "lamiere venivano conficcate su pali per riparare i poveri"

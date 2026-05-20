@@ -220,7 +220,7 @@ alone if no match found.
   <string Context="MainMenu Language Select Popup" ID="Select Language">▶Seleziona Lingua</string>
   <string Context="MainMenu Language Select Popup Intro" ID="Note: Playing a saved game in a language other than that game's original language will result in partial and incomplete translations.&#10;&#10;Changing language requires restart." Value="▶Nota: Giocare un salvataggio in una lingua diversa da quella originale del gioco produrrà traduzioni parziali e incomplete.&#10;&#10;Cambiare lingua richiede un riavvio."/>
   <string Context="MainMenu Continue Menu Popup older save" ID="That save file looks like it's from an older save format revision (=gameVersion=). Sorry!&#10;&#10;You can probably change to a previous branch in your game client and get it to load if you want to finish it off." Value="▶Quel file di salvataggio sembra essere di una revisione del formato precedente (=gameVersion=). Ci dispiace!&#10;&#10;Probabilmente puoi passare a un ramo precedente nel client di gioco per caricarlo, se vuoi finirlo."/>
-  <string Context="MainMenu Quit Popup" ID="Are you sure you want to quit?">▶Sei sicuro di voler uscire?</string>
+  <string Context="MainMenu Quit Popup" ID="Are you sure you want to quit?">▶Confermi di voler uscire?</string>
   <string Context="PickGameObjectLine categoryExpandOptions Expand" ID="Expand">▶Espandi</string>
   <string Context="PickGameObjectLine categoryCollapseOptions Collapse" ID="Collapse">▶Comprimi</string>
   <string Context="PickGameObjectLine itemOptions Select" ID="Select">▶Seleziona</string>
@@ -849,8 +849,8 @@ alone if no match found.
   <string Context="Core Abandon Text" ID="Abandon Character">▶Abbandona Personaggio</string>
   <string Context="Core Quit Prompt" ID="QUIT">▶ESCI</string>
   <string Context="Core Abandon Prompt" ID="ABANDON">▶ABBANDONA</string>
-  <string Context="Quit Without Saving No Checkpoint" ID="If you quit without saving, you will lose all your progress and your character will be lost. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="▶Se esci senza salvare, perderai tutti i progressi e il personaggio andrà perso. Sei sicuro di voler USCIRE e PERDERE I TUOI PROGRESSI?&#10;&#10;Digita '=abandonConfirm=' per confermare."/>
-  <string Context="Quit Without Saving With Checkpoint" ID="If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="▶Se esci senza salvare, perderai tutti i progressi non salvati. Sei sicuro di voler USCIRE e PERDERE I TUOI PROGRESSI?&#10;&#10;Digita '=abandonConfirm=' per confermare."/>
+  <string Context="Quit Without Saving No Checkpoint" ID="If you quit without saving, you will lose all your progress and your character will be lost. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="▶Se esci senza salvare, perderai tutti i progressi e il personaggio andrà perso. Confermi di voler USCIRE e PERDERE I TUOI PROGRESSI?&#10;&#10;Digita '=abandonConfirm=' per confermare."/>
+  <string Context="Quit Without Saving With Checkpoint" ID="If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type '=abandonConfirm=' to confirm." Value="▶Se esci senza salvare, perderai tutti i progressi non salvati. Confermi di voler USCIRE e PERDERE I TUOI PROGRESSI?&#10;&#10;Digita '=abandonConfirm=' per confermare."/>
   <string Context="Core Abandon Death" ID="You abandoned all hope.">▶Hai abbandonato ogni speranza.</string>
   <string Context="Journal Accomplishment Abandon Hope" ID="On the =day= of =month=, you abandoned all hope.">▶Il =day= di =month=, hai abbandonato ogni speranza.</string>
   <string Context="Core Saved Notify" ID="Game saved!">▶Partita salvata!</string>
@@ -859,7 +859,7 @@ alone if no match found.
   <string Context="Wait Turns - Bottom Status Bar" ID="Waiting for =turns.things:turn=...">▶In attesa per =turns= turni...</string>
   <string Context="Wait Turns - Invalid Number (negative)" ID="=turns= is not a valid number of turns to wait.">▶=turns= non è un numero valido di turni.</string>
   <string Context="Rest until morning - Bottom bar" ID="Resting until morning... (=turns.things:turn=)">▶Riposo fino al mattino... (=turns= turni)</string>
-  <string Context="Core Abandon Confirm" ID="If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type 'ABANDON' to confirm." Value="▶Se esci senza salvare, perderai tutti i progressi non salvati. Sei sicuro di voler USCIRE e PERDERE I TUOI PROGRESSI?&#10;&#10;Digita 'ABBANDONA' per confermare."/>
+  <string Context="Core Abandon Confirm" ID="If you quit without saving, you will lose all your unsaved progress. Are you sure you want to QUIT and LOSE YOUR PROGRESS?&#10;&#10;Type 'ABANDON' to confirm." Value="▶Se esci senza salvare, perderai tutti i progressi non salvati. Confermi di voler USCIRE e PERDERE I TUOI PROGRESSI?&#10;&#10;Digita 'ABBANDONA' per confermare."/>
   <string Context="Core DeathReason Abandoned Hope" ID="You abandoned all hope.">▶Hai abbandonato ogni speranza.</string>
   <string Context="Core Abandon Mural" ID="On the =day= of =month=, you abandoned all hope.">▶Il =day= di =month=, hai abbandonato ogni speranza.</string>
   <string Context="Core Quick Save" ID="Quick save the game?">▶Salvataggio rapido?</string>
@@ -896,7 +896,7 @@ alone if no match found.
   <string Context="Core Gameend FinalMessages Title" ID="&#10;&#10;{{C|=ind=}} Final Messages for {{W|=player.name=}} {{C|=ind=}}&#10;&#10;" Value="▶{{C|=ind=}} Messaggi finali di {{W|=player.name=}} {{C|=ind=}}"/>
   <string Context="Core SavedGame Index" ID="Indexing saved games...">▶Indicizzazione dei salvataggi...</string>
   <string Context="Core No SavedGame" ID="You have no existing saved games.">▶Non hai salvataggi esistenti.</string>
-  <string Context="Delete Save" ID="Are you sure you want to delete this saved game?">▶Sei sicuro di voler eliminare questo salvataggio?</string>
+  <string Context="Delete Save" ID="Are you sure you want to delete this saved game?">▶Confermi di voler eliminare questo salvataggio?</string>
   <string Context="Embark Builder - Default No Selection Error Message" ID="You must make a selection before advancing.">▶Seleziona un'opzione prima di procedere.</string>
   <string Context="EmbarkBuilder CodeCompressor - Missing Mod Decoding" ID="Error decoding build code - Required Mod '=requiredMod=' not found.">▶Errore di decodifica - Mod necessaria '=requiredMod=' non trovata.</string>
   <string Context="Chargen EmbarkBuilder Error Popup Title" ID="{{r|Error!}}">▶{{r|Errore!}}</string>
@@ -1232,7 +1232,7 @@ alone if no match found.
   <string Context="Skill UI Already Have Skill Popup" ID="You already have that =thing=.">▶Possiedi già quel =thing=.</string>
   <string Context="Skill UI Not Enough SP Popup" ID="You don't have enough skill points to buy that =thing=!">▶Non hai abbastanza punti abilità per acquistare quel =thing=!</string>
   <string Context="Skill UI Modding Error No Implementation Popup" ID="No implementation for =classname=">▶Nessuna implementazione per =classname=</string>
-  <string Context="Skill UI Confirm Purchase Popup" ID="Are you sure you want to buy =name= for {{C|=cost=}} sp?">▶Sei sicuro di voler acquistare =name= per {{C|=cost=}} pa?</string>
+  <string Context="Skill UI Confirm Purchase Popup" ID="Are you sure you want to buy =name= for {{C|=cost=}} sp?">▶Confermi di voler acquistare =name= per {{C|=cost=}} pa?</string>
   <string Context="Skill UI Console Title" ID="[ {{W|Buy Skills}} - {{C|=sp=}}sp remaining ]">▶[ {{W|Acquista Abilità}} - {{C|=sp=}}pa rimanenti ]</string>
   <string Context="Skill UI Console Commands" ID=" {{W|=commandKeyConsole:Cancel=}} to exit " Value="▶{{W|=commandKeyConsole:Cancel=}} per uscire"/>
   <string Context="Skill UI Console Expanded" ID="[-] " Value="▶[-]"/>
@@ -2250,8 +2250,8 @@ alone if no match found.
   <string Context="OpeningStory Mural Text" ID="On the auspicious =day= of =month=, =player.name= arrived in =villageName= and began =player.their= prodigious odyssey through Qud.">▶L'auspicioso =day= di =month=, =player.name= arrivò a =villageName= e iniziò la sua prodigiosa odissea attraverso Qud.</string>
   <string Context="OpeningStory Gospel" ID="At =spice:time.partsOfDay.!random= under =spice:commonPhrases.strange.!random|article= and =color= sky, the people of =villageName= saw an image on the horizon that looked like =elementNoun|article= bathed in =color=. It was =player.name=, and after =player.subjective= came and left, the people of =villageName= built a monument to =name= and thenceforth called =player.objective= =elementNoun|title=-in-=color|title=.">▶A =spice:time.partsOfDay.!random= sotto cielo =color= e =spice:commonPhrases.strange.!random=, il popolo di =villageName= vide un'immagine all'orizzonte che sembrava =elementNoun= nel =color=. Era =player.name=, e dopo che =player.subjective= venne e andò, il popolo di =villageName= eresse un monumento a =name= e da allora chiamò =player.objective= =elementNoun|title=-in-=color|title=.</string>
   <string Context="Examiner already broken" ID="Whatever =object.they= =object.is=, =object.it.is= broken...">▶Qualunque cosa =object.they= =object.is=, =object.it.is= rotto...</string>
-  <string Context="Examiner damage risk warning" ID="=object.Does:are= not owned by you, and examining =object.them= risks damaging =object.them=. Are you sure you want to do so?">▶=object.Does:non è= di tua proprietà, ed esaminare =object.them= rischia di danneggiarla. Sei sicuro di volerlo fare?</string>
-  <string Context="Examiner damage contained risk warning" ID="=container.Does:are= not owned by you, and examining =object.a.name:single= inside =container.them= risks causing damage. Are you sure you want to do so?">▶=container.Does:non è= di tua proprietà, ed esaminare =object.a.name:single= al suo interno rischia di causare danni. Sei sicuro di volerlo fare?</string>
+  <string Context="Examiner damage risk warning" ID="=object.Does:are= not owned by you, and examining =object.them= risks damaging =object.them=. Are you sure you want to do so?">▶=object.Does:non è= di tua proprietà, ed esaminare =object.them= rischia di danneggiarla. Confermi di volerlo fare?</string>
+  <string Context="Examiner damage contained risk warning" ID="=container.Does:are= not owned by you, and examining =object.a.name:single= inside =container.them= risks causing damage. Are you sure you want to do so?">▶=container.Does:non è= di tua proprietà, ed esaminare =object.a.name:single= al suo interno rischia di causare danni. Confermi di volerlo fare?</string>
   <string Context="Examiner Identify Snapshot Name" ID="=item.the.name:single=">▶=item.the.name:single=</string>
   <string Context="Examiner Identify Message - Snapshot Matched" ID="You commit the distinguishing characteristics of =snapshot= to memory.">▶Impegni le caratteristiche distintive di =snapshot= alla memoria.</string>
   <string Context="Examiner Identify Message" ID="You identify =snapshot= as =object.a.name:single=.">▶Identifichi =snapshot= come =object.a.name:single=.</string>
@@ -2355,13 +2355,13 @@ alone if no match found.
   <string Context="Inventory Nothing To Interact" ID="There's nothing you can interact with.">▶Non c'è niente con cui puoi interagire.</string>
   <string Context="Inventory Nothing To Take" ID="There's nothing to take.">▶Non c'è niente da prendere.</string>
   <string Context="Inventory Equip" ID="=subject.Does:equip= =object.indefiniteForOthers#subject=.">▶=subject.The.name= equipaggia =object.indefiniteForOthers#subject=.</string>
-  <string Context="Inventory Container Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">▶Non è di tua proprietà. Sei sicuro di volerlo prendere?</string>
+  <string Context="Inventory Container Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">▶Non è di tua proprietà. Confermi di volerlo prendere?</string>
   <string Context="Inventory take from container" ID="=subject.Does:take= =object.the.name= from =container.the.name==subject.to.its.direction#container|spaceBefore=.">▶=subject.The.name= prende =object.the.name= da =container.the.name= =subject.to.its.direction#container=.</string>
   <string Context="Inventory take from direction" ID="=subject.Does:take= =object.the.name==subject.from.its.direction#direction|spaceBefore=.">▶=subject.The.name= prende =object.the.name==subject.from.its.direction#direction|spaceBefore=.</string>
   <string Context="Inventory take" ID="=subject.Does:take= =object.the.name=.">▶=subject.The.name= prende =object.the.name=.</string>
   <string Context="Inventory drop" ID="=subject.Does:drop= =object.the.name=.">▶=subject.The.name= lascia cadere =object.the.name=.</string>
   <string Context="Inventory Equip Fail Stuck" ID="You cannot equip items while stuck!">▶Non puoi equipaggiare oggetti mentre sei in stato di blocco!</string>
-  <string Context="Inventory Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">▶Non è di tua proprietà. Sei sicuro di volerlo prendere?</string>
+  <string Context="Inventory Not Owned Confirm Popup" ID="That is not owned by you. Are you sure you want to take it?">▶Non è di tua proprietà. Confermi di volerlo prendere?</string>
   <string Context="Inventory Equip Fail" ID="You cannot equip =object.the.name=.">▶Non puoi equipaggiare =object.the.name=.</string>
   <string Context="Inventory Cannot Equip On Part" ID="You cannot equip =object.the.name= on your =part.ordinalName=.">▶Non puoi equipaggiare =object.the.name= sul tuo =part.ordinalName=.</string>
   <string Context="Inventory CommandEquipObject Error" ID="Error dropping object, removing to graveyard zone! (Inventory.cs:CommandEquipObject)">▶Errore nel rilascio oggetto, rimozione nella zona cimitero! (Inventory.cs:CommandEquipObject)</string>
@@ -2369,13 +2369,13 @@ alone if no match found.
   <string Context="Inventory Remove Fail Stuck" ID="You cannot remove items while stuck!">▶Non puoi rimuovere oggetti mentre sei in stato di blocco!</string>
   <string Context="Inventory Remove Fail Frozen" ID="You are frozen solid!">▶Sei congelato!</string>
   <string ID="You cannot budge =object.the.name=.">▶Non riesci a spostare =object.the.name=.</string>
-  <string Context="Inventory Unowned Container Confirm" ID="You don't own =container.the.name:withIndicativeProximal=. Are you sure you want to take =object.the.name=?">▶=container.the.name:withIndicativeProximal= non ti appartiene. Sei sicuro di voler prendere =object.the.name=?</string>
+  <string Context="Inventory Unowned Container Confirm" ID="You don't own =container.the.name:withIndicativeProximal=. Are you sure you want to take =object.the.name=?">▶=container.the.name:withIndicativeProximal= non ti appartiene. Confermi di voler prendere =object.the.name=?</string>
   <string Context="Inventory Drop Count" ID="How many do you want to drop?">▶Quanti ne vuoi lasciare cadere?</string>
   <string Context="CriticalThreshold Description" ID="=bonus.signed=% chance to score critical hits">▶=bonus.signed=% probabilità di colpi critici</string>
   <string Context="FactionDeed Description Tag" ID="[=faction.name= chapter]" OrderAdjust="-60">▶[capitolo =faction.name=]</string>
   <string Context="FactionDeed Description Tag" ID="[chapter unspecified]" OrderAdjust="-60">▶[capitolo non specificato]</string>
-  <string Context="FactionDeed Owner Confirm" ID="=object.Does:are= not owned by you, and using =object.them= will consume =object.them=. Are you sure you want to do so?">▶=object.Does:non è= di tua proprietà, e usare =object.them= la consumerà. Sei sicuro di volerlo fare?</string>
-  <string Context="FactionDeed Owner Confirm From Container" ID="=container.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?">▶=container.Does:non è= di tua proprietà, e usare =object.the.name= la consumerà. Sei sicuro di volerlo fare?</string>
+  <string Context="FactionDeed Owner Confirm" ID="=object.Does:are= not owned by you, and using =object.them= will consume =object.them=. Are you sure you want to do so?">▶=object.Does:non è= di tua proprietà, e usare =object.them= la consumerà. Confermi di volerlo fare?</string>
+  <string Context="FactionDeed Owner Confirm From Container" ID="=container.Does:are= not owned by you, and using =object.the.name= will consume =object.them=. Are you sure you want to do so?">▶=container.Does:non è= di tua proprietà, e usare =object.the.name= la consumerà. Confermi di volerlo fare?</string>
   <string Context="FactionDeed Temporary message" ID="=object.Does:seem= to be behaving as nothing more than an ordinary piece of paper.">▶=object.Does:sembra= comportarsi come nient'altro che un ordinario pezzo di carta.</string>
   <string Context="FactionDeed Pick Faction Option" ID="=faction.name=">▶=faction.name=</string>
   <string Context="FactionDeed Pick Faction Title" ID="Choose a faction's chapter to insert your good deed.">▶Scegli il capitolo di una fazione per inserire la tua buona azione.</string>
@@ -2448,18 +2448,18 @@ alone if no match found.
   <string Context="Liquid Volume - drink failure message" ID="You are unable to drink that.">▶Non riesci a bere quello.</string>
   <string Context="Liquid Volume - drink failure message" ID="You are unable to drink liquids.">▶Non riesci a bere liquidi.</string>
   <string Context="Liquid Volume - drink failure message" ID="You cannot seem to interact with =object.the.name= in any way.">▶Non riesci a interagire con =object.the.name= in alcun modo.</string>
-  <string Context="Liquid Volume - confirm drink dangerous" ID="Are you sure you want to drink that?">▶Sei sicuro di voler bere quello?</string>
+  <string Context="Liquid Volume - confirm drink dangerous" ID="Are you sure you want to drink that?">▶Confermi di voler bere quello?</string>
   <string Context="Liquid Volume - Drinking temporary liquid" ID="It's fizzy.">▶È frizzante.</string>
-  <string Context="Liquid Volume - Warn drink unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drink from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Sei sicuro di voler bere da =subject.them=?</string>
-  <string Context="Liquid Volume - drinking message, update on stomach" ID="You are now =updates.andList=.">▶Ora sei =updates.andList=.</string>
+  <string Context="Liquid Volume - Warn drink unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drink from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Confermi di voler bere da =subject.them=?</string>
+  <string Context="Liquid Volume - drinking message, update on stomach" ID="You are now =updates.andList=.">▶Condizione attuale: =updates.andList=.</string>
   <string Context="Liquid Volume - Empty error message" ID="It's empty, there's nothing left to drink!">▶È vuoto, non c'è più niente da bere!</string>
   <string Context="Liquid Volume - has no drain error" ID="=object.Does:have= no drain.">▶=object.Does:non ha= uno scarico.</string>
   <string Context="Liquid Volume - sealed error" ID="=object.Does:are= sealed.">▶=object.Does:è= sigillato.</string>
   <string Context="Liquid Volume - statis error" ID="You cannot seem to interact with =object.the.name= in any way.">▶Non riesci a interagire con =object.the.name= in alcun modo.</string>
   <string Context="Liquid Volume - empty error" ID="=object.Does:are= empty.">▶=object.Does:è= vuoto.</string>
-  <string Context="Liquid Volume - Warn drain unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drain =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Sei sicuro di voler svuotare =subject.them=?</string>
-  <string Context="Liquid Volume - Warn drain" ID="Are you sure you want to drain =subject.the.name=?">▶Sei sicuro di voler svuotare =subject.the.name=?</string>
-  <string Context="Liquid Volume - Warn fill unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to fill =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Sei sicuro di voler riempire =subject.them=?</string>
+  <string Context="Liquid Volume - Warn drain unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to drain =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Confermi di voler svuotare =subject.them=?</string>
+  <string Context="Liquid Volume - Warn drain" ID="Are you sure you want to drain =subject.the.name=?">▶Confermi di voler svuotare =subject.the.name=?</string>
+  <string Context="Liquid Volume - Warn fill unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to fill =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Confermi di voler riempire =subject.them=?</string>
   <string Context="Liquid Volume - Fail to fill from container" ID="You have no containers to pour from.">▶Non hai contenitori da cui versare.</string>
   <string Context="Liquid Volume - Fill from container menu title" ID="[Select a container to fill from]">▶[Seleziona un contenitore da cui riempire]</string>
   <string Context="Liquid Volume - pour error" ID="You can't pour from a container into =object.itself=.">▶Non puoi versare da un contenitore in =object.itself=.</string>
@@ -2467,11 +2467,11 @@ alone if no match found.
   <string Context="Liquid Volume - pour ask empty target container" ID="Do you want to empty =object.the.name= first?">▶Vuoi svuotare prima =object.the.name=?</string>
   <string Context="Liquid Volume - pour popup dialog title" ID="How many drams? (max=equals==pourableVolume=)">▶Quanti sorsi? (max=equals==pourableVolume=)</string>
   <string Context="Liquid Volume - Collect error" ID="You have nowhere available to collect that.">▶Non hai nessun posto disponibile per raccoglierlo.</string>
-  <string Context="Liquid Volume - Warn collect unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to collect from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Sei sicuro di voler raccogliere da =subject.them=?</string>
-  <string Context="Liquid Volume - Warn collect a lot" ID="You are able to collect =transfer.things:dram= of =volume.liquid.name=. Are you sure you want to?">▶Puoi raccogliere =transfer.things:sorso= di =volume.liquid.name=. Sei sicuro di volerlo fare?</string>
+  <string Context="Liquid Volume - Warn collect unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to collect from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Confermi di voler raccogliere da =subject.them=?</string>
+  <string Context="Liquid Volume - Warn collect a lot" ID="You are able to collect =transfer.things:dram= of =volume.liquid.name=. Are you sure you want to?">▶Puoi raccogliere =transfer.things:sorso= di =volume.liquid.name=. Confermi di volerlo fare?</string>
   <string Context="LiquidVolume Collect - =snapshotLiquidName= - before collection" ID="=volume.liquid.name=">▶=volume.liquid.name=</string>
   <string Context="LiquidVolume Collect" ID="=subject.Does:collect= =transfer.things:dram= of =snapshotLiquidName= =subject.from.container.direction#volume==containers.ifAny: in ==containers.properAndList=.">▶=subject.Does:collect= =transfer.things:dram= di =snapshotLiquidName= =subject.from.container.direction#volume==containers.ifAny: in ==containers.properAndList=.</string>
-  <string Context="Liquid Volume - Warn clean unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to use =subject.liquid.name= from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Sei sicuro di voler usare =subject.liquid.name= da =subject.them=?</string>
+  <string Context="Liquid Volume - Warn clean unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to use =subject.liquid.name= from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Confermi di voler usare =subject.liquid.name= da =subject.them=?</string>
   <string Context="LiquidVolume - Cleaning failure" ID="You cannot do that for some reason.">▶Non puoi farlo per qualche motivo.</string>
   <string Context="LiquidVolume - autocollect failure" ID="Auto collection only works on unsealed containers with pure liquids.">▶La raccolta automatica funziona solo su contenitori non sigillati con liquidi puri.</string>
   <string Context="LiquidVolume - autocollect no liquid to choose" ID="It isn't clear what kind of liquid would be appropriate for =object.the.name= to collect. Pour a pure liquid into it, and then enable auto-collect.">▶Non è chiaro che tipo di liquido sarebbe appropriato per =object.the.name= raccogliere. Versaci un liquido puro, poi abilita la raccolta automatica.</string>
@@ -2483,7 +2483,7 @@ alone if no match found.
   <string Context="Liquid Volume - clean message (with volume)" ID="=subject.Does:clean= the =messTerms.andList= from =items.andList= with a dram of =volume.liquid.name= =subject.from.container.direction#volume=.">▶=subject.The.name= pulisce =messTerms.andList= da =items.andList= con un sorso di =volume.liquid.name= =subject.from.container.direction#volume=.</string>
   <string Context="Liquid Volume - clean message (with object)" ID="=subject.Does:clean= the =messTerms.andList= from =items.andList= with =object.a.name:asPossessed:secondPerson=.">▶=subject.The.name= pulisce =messTerms.andList= da =items.andList= con =object.a.name:asPossessed:secondPerson=.</string>
   <string Context="Liquid Volume - clean message no known source" ID="=subject.Does:clean= the =messTerms.andList= from =items.andList=.">▶=subject.The.name= pulisce =messTerms.andList= da =items.andList=.</string>
-  <string Context="Liquid Volume - Warn clean unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to pour from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Sei sicuro di voler versare da =subject.them=?</string>
+  <string Context="Liquid Volume - Warn clean unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to pour from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Confermi di voler versare da =subject.them=?</string>
   <string Context="Liquid Volume - pour menu title" ID="Where do you want to pour =object.the.name=?">▶Dove vuoi versare =object.the.name=?</string>
   <string Context="Liquid Volume - pour menu option" ID="Pour it into another container.">▶Versalo in un altro contenitore.</string>
   <string Context="Liquid Volume - pour menu option" ID="Pour it nearby.">▶Versalo nelle vicinanze.</string>
@@ -2493,7 +2493,7 @@ alone if no match found.
   <string Context="Liquid Volume - poured out over" ID="=amount.things:dram= of =volume.liquid.name= pours out all over =subject.the.name=!">▶=amount.things:sorso= di =volume.liquid.name= si riversa tutto su =subject.the.name=!</string>
   <string Context="Liquid Volume - poured out message" ID="=subject.Does:pour= =amount.things:dram= of =volume.liquid.name= out.">▶=subject.The.name= versa =amount.things:sorso= di =volume.liquid.name=.</string>
   <string Context="Liquid Volume - pour but empty error" ID="There's nothing in =object.the.name= to pour.">▶Non c'è niente in =object.the.name= da versare.</string>
-  <string Context="Liquid Volume - Warn fill unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to take from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Sei sicuro di voler prendere da =subject.them=?</string>
+  <string Context="Liquid Volume - Warn fill unowned" ID="=subject.IndicativeDistal= =subject.is= not owned by you. Are you sure you want to take from =subject.them=?">▶=subject.IndicativeDistal= non è di tua proprietà. Confermi di voler prendere da =subject.them=?</string>
   <string Context="Liquid Volume - no containers to fill" ID="You have no containers to fill.">▶Non hai contenitori da riempire.</string>
   <string Context="Liquid Volume - container to fill menu title" ID="[Select a container to fill]">▶[Seleziona un contenitore da riempire]</string>
   <string Context="Liquid Volume - can't pour on itself error" ID="You can't pour from a container into =object.itself=.">▶Non puoi versare da un contenitore in =object.itself=.</string>
@@ -2784,7 +2784,7 @@ alone if no match found.
   <string Context="Psychometry reverse engineer" ID="You abide the memory of =object.a.or.the==object.shortsingle's= creation. You learn to build =sample.pluralize=.">▶Assorbi il ricordo della creazione di =object.a.or.the==object.shortsingle's=. Impari a costruire =sample=.</string>
   <string Context="Psychometry Ability Placeholder Text" ID="To use Psychometry, interact with an artifact and then choose 'read history with Psychometry.">▶Per usare la Psicometria, interagisci con un artefatto e scegli 'leggi la storia con la Psicometria.</string>
   <string Context="Psychometry Activated Ability Name" ID="Psychometry">▶Psicometria</string>
-  <string Context="Psychometry Activate Fail Confused" ID="You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but you are too confused.">▶Ti sforzi di sollevare il velo del tempo per usare la psicometria su =object.the.name:single=, ma sei troppo confuso.</string>
+  <string Context="Psychometry Activate Fail Confused" ID="You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but you are too confused.">▶Ti sforzi di sollevare il velo del tempo per usare la psicometria su =object.the.name:single=, ma la concentrazione viene meno.</string>
   <string Context="Psychometry Activate Fail Cooldown" ID="You strain to part the veil of time in order to use psychometry on =object.the.name:single=, but your psyche is too exhausted.">▶Ti sforzi di sollevare il velo del tempo per usare la psicometria su =object.the.name:single=, ma la tua psiche è troppo esausta.</string>
   <string Context="Psychometry InitiateRealityDistortionTransit Purpose" ID="use psychometry on =object.the.name:single=">▶usa la psicometria su =object.the.name:single=</string>
   <string Context="Pyrokinesis TargetPicker Label" ID="Toast">▶Tosta</string>
@@ -2818,13 +2818,13 @@ alone if no match found.
   <string Context="SunderMind Nosebleed death source (for robot)" ID="processor leak">▶perdita di processore</string>
   <string Context="SunderMind Nosebleed start (brain)" ID="=subject.The.name's:withTitles= brain begins to hemorrhage.">▶Il cervello di =subject.The.name's:withTitles= comincia a emorragizzare.</string>
   <string Context="SunderMind Nosebleed death source" ID="hemorrhage">▶emorragia</string>
-  <string Context="SunderMind Nosebleed death reason" ID="You died from =source|article=.">▶Sei morto a causa di =source=.</string>
+  <string Context="SunderMind Nosebleed death reason" ID="You died from =source|article=.">▶Hai perso la vita a causa di =source=.</string>
   <string Context="SunderMind damage message" ID="from =source|article=.">▶a causa di =source=.</string>
   <string Context="SunderMind PenetrationFailure" ID="Your attack fails to penetrate =object.the.name's:withTitles= mental defenses.">▶Il tuo attacco non riesce a penetrare le difese mentali di =object.the.name's:withTitles=.</string>
   <string Context="SunderMind Blast Damage Message" ID="=subject.Does:sunder= =object.the.name's:withTitles= mind=pens.pens= for %d damage!">▶=subject.The.name= lacera la mente di =object.the.name's:withTitles==pens.pens= per %d danni!</string>
   <string Context="SunderMind Blast attempt but 0" ID="=subject.Does:attempt= to burrow a channel through the psychic aether and sunder =object.the.name's= mind, but the attack has no effect.">▶=subject.The.name= tenta di scavare un canale attraverso l'etere psichico e lacerare la mente di =object.the.name's=, ma l'attacco non ha effetto.</string>
   <string Context="SunderMind Target Picker Title" ID="Sunder Mind">▶Squarcia Mente</string>
-  <string Context="SunderMind Confirm Self Target" ID="Are you sure you want to sunder your own mind?">▶Sei sicuro di voler squarciare la tua stessa mente?</string>
+  <string Context="SunderMind Confirm Self Target" ID="Are you sure you want to sunder your own mind?">▶Confermi di voler squarciare la tua stessa mente?</string>
   <string Context="SunderMind target slipped" ID="You cannot sufficiently grasp the mind there to sunder it.">▶Non riesci ad afferrare abbastanza la mente lì per squarciarla.</string>
   <string Context="SunderMind no target" ID="There's no target with a mind there.">▶Non c'è un bersaglio con una mente lì.</string>
   <string Context="SunderMind already being sundered" ID="That target is already locked in psychic battle!">▶Quel bersaglio è già bloccato in battaglia psichica!</string>
@@ -2882,7 +2882,7 @@ alone if no match found.
   <string Context="Elec Gen Damage Recharge Unknown" ID="=subject.Does:seem= to have absorbed some of the electrical charge.">▶=subject.The.name= sembra aver assorbito parte della carica elettrica.</string>
   <string Context="Elec Gen Discharge Target Picker Label" ID="Discharge">▶Scarica</string>
   <string Context="Elec Gen Discharge Fail No Target" ID="There is nothing there that your electrical discharge can ground into.">▶Non c'è niente lì in cui la tua scarica elettrica possa scaricarsi.</string>
-  <string Context="Elec Gen Discharge Target Confirm Self" ID="Are you sure you want to target yourself?">▶Sei sicuro di voler prendere di mira te stesso?</string>
+  <string Context="Elec Gen Discharge Target Confirm Self" ID="Are you sure you want to target yourself?">▶Confermi di voler prendere di mira te stesso?</string>
   <string Context="Elec Gen ActivatedAbilityName Discharge" ID="Discharge">▶Scarica</string>
   <string ID="You need at least =amount= charge to generate a discharge.">▶Hai bisogno di almeno =amount= carica per generare una scarica.</string>
   <string Context="Elec Gen ActivatedAbilityName Power" ID="Power Devices">▶Alimenta Dispositivi</string>
@@ -2961,7 +2961,7 @@ alone if no match found.
   <string Context="Stinger VenomType" ID="paralyzing">▶paralizzante</string>
   <string Context="ThickFur Extra Physical Feature" ID="thick fur">▶pelo folto</string>
   <string Context="TwoHeaded shake off effect message log" ID="=subject.Poss#head= =head.isPlural:help:helps= =subject.them= shake off =effect.being.effected#definite=!">▶=subject.Poss#head= =head.isPlural:aiuta:aiutano= =subject.them= a scrollarsi =effect.being.effected#definite=!</string>
-  <string Context="Wings Confirm long fall" ID="It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?">▶Sembra molto lontano in basso. Sei sicuro di voler smettere di volare?</string>
+  <string Context="Wings Confirm long fall" ID="It looks like a long way down =object.the.name= you're above. Are you sure you want to stop flying?">▶Sembra molto lontano in basso. Confermi di voler smettere di volare?</string>
   <string Context="Wings Failure (EMPed robot wings)" ID="=subject.Poss#wingsBlueprint|strip= will not move!">▶=subject.Poss#wingsBlueprint|strip= non si muove!</string>
   <string Context="Wings body part description default" ID="Worn around Wings">▶Indossato intorno alle Ali</string>
   <string ID="=subject.Does:are= shamed by =subject.possessive= reflection!">▶Il riflesso umilia =subject.The.name=!</string>
@@ -3028,7 +3028,7 @@ alone if no match found.
   <string Context="EnergyCellSocket Cell Short Description" ID="&#10;{{rules|=cell.name|strip=: =chargeStatus=}}" Value="▶{{rules|=cell.name|strip=: =chargeStatus=}}"/>
   <string Context="EnergyCellSocket Remove Failure" ID="You can't remove =cell.the.name=!">▶Non puoi rimuovere =cell.the.name=!</string>
   <string Context="EnergyCellSocket Remove Cell From Device" ID="=subject.Does:pop= =object.the.name:notAsPossessed= out of =device.the.name:itsSubjectPossessor=.">▶=subject.Does:pop= =object.the.name:notAsPossessed= da =device.the.name:itsSubjectPossessor=.</string>
-  <string Context="EnergyCellSocket Attempt Replacing Cell, Not Owned" ID="=object.IndicativeDistal= =object.is= not owned by you. Are you sure you want to access =object.its= energy cell?">▶=object.IndicativeDistal= =object.is= non è di tua proprietà. Sei sicuro di voler accedere alla sua cella energetica?</string>
+  <string Context="EnergyCellSocket Attempt Replacing Cell, Not Owned" ID="=object.IndicativeDistal= =object.is= not owned by you. Are you sure you want to access =object.its= energy cell?">▶=object.IndicativeDistal= =object.is= non è di tua proprietà. Confermi di voler accedere alla sua cella energetica?</string>
   <string Context="EnergyCellSocket Remove Cell Option" ID="remove cell: =cell.long.name=">▶rimuovi cella: =cell.long.name=</string>
   <string Context="EnergyCellSocket Disassemble Cell Option" ID="disassemble cell">▶smonta cella</string>
   <string Context="EnergyCellSocket No Fitting Cells" ID="You have no cells that fit.">▶Non hai celle compatibili.</string>
@@ -3047,7 +3047,7 @@ alone if no match found.
   <string Context="Dismember By Self" ID="=subject.Does:chop= off =subject.their= own =limb.ordinalName=!">▶=subject.The.name= mozza il proprio =limb.ordinalName=!</string>
   <string Context="Dismember By Attacker" ID="=subject.Does:chop= off =object.the.name's= =limb.ordinalName=!">▶=subject.The.name= mozza =object.the.name's= =limb.ordinalName=!</string>
   <string Context="Dismember ParticleText" ID="*dismembered!*">▶*smembrato!*</string>
-  <string Context="Dismember Confirm Self" ID="Are you sure you want to dismember =subject.itself=?">▶Sei sicuro di voler smembrare =subject.itself=?</string>
+  <string Context="Dismember Confirm Self" ID="Are you sure you want to dismember =subject.itself=?">▶Confermi di voler smembrare =subject.itself=?</string>
   <string Context="Dismember Fail Cannot" ID="There's nothing there you can dismember.">▶Non c'è niente lì che puoi smembrare.</string>
   <string Context="Dismember Fail Nothing" ID="There's nothing there to dismember.">▶Non c'è niente lì da smembrare.</string>
   <string Context="Dismember Fail No Primary Axe" ID="You must have an axe equipped in your primary hand to dismember.">▶Devi avere un'ascia equipaggiata nella mano primaria per smembrare.</string>
@@ -3097,7 +3097,7 @@ alone if no match found.
   <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Cook">▶Cucina</string>
   <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Forget">▶Dimentica</string>
   <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Back">▶Indietro</string>
-  <string Context="Campfire CookFromRecipe Confirm Forget" ID="Are you sure you want to forget this recipe?">▶Sei sicuro di voler dimenticare questa ricetta?</string>
+  <string Context="Campfire CookFromRecipe Confirm Forget" ID="Are you sure you want to forget this recipe?">▶Confermi di voler dimenticare questa ricetta?</string>
   <string Context="Campfire Cook Error" ID="You can't cook with hostile creatures nearby.">▶Non puoi cucinare con creature ostili nelle vicinanze.</string>
   <string Context="Campfire Cook Error" ID="=subject.Does:are= turned off.">▶=subject.The.name= è spento.</string>
   <string Context="Campfire Cook Error" ID="=subject.Does:do= not have enough charge to operate.">▶=subject.The.name= non ha abbastanza carica per funzionare.</string>
@@ -3224,7 +3224,7 @@ alone if no match found.
   <string Context="Tinker Recharge pick item title" ID="Select an item to charge.">▶Seleziona un oggetto da caricare.</string>
   <string Context="Tinker Recharge Ability Name" ID="Recharge">▶Ricarica</string>
   <string Context="Container Cannot Trade" ID="You cannot trade with =object.the.name=.">▶Non puoi commerciare con =object.the.name=.</string>
-  <string Context="Container Not Owned" ID="That is not owned by you. Are you sure you want to open it?">▶Non ti appartiene. Sei sicuro di volerlo aprire?</string>
+  <string Context="Container Not Owned" ID="That is not owned by you. Are you sure you want to open it?">▶Non ti appartiene. Confermi di volerlo aprire?</string>
   <string Context="Container Nothing Preposition That" ID="There's nothing =preposition= that. Would you like to store an item?">▶Non c'è nulla =preposition= quello. Vuoi riporre un oggetto?</string>
   <string Context="Opening Container UI" ID="{{W|=isIn.if:Opening:Examining= =object.a.name|strip=}}">▶{{W|=isIn.if:Apertura:Esame= =object.a.name|strip=}}</string>
   <string Context="DoubleContainer BeforeDeath" ID="You broke apart.">▶Il corpo si è spezzato in due.</string>
@@ -3301,7 +3301,7 @@ alone if no match found.
   <string Context="Unit Gain Level" ID="=amount.signed= =amount.pluralize:level=">▶=amount.signed= livelli</string>
   <string Context="Unit Gain Experience" ID="=amount.signed= experience">▶=amount.signed= esperienza</string>
   <string Context="Generic out of range error popup message" ID="That is out of range! (=range.things:square=)">▶Fuori portata! (=range.things:casella=)</string>
-  <string Context="TargetSelfConfirm" ID="Are you sure you want to target =subject.itself=?">▶Sei sicuro di voler bersagliare =subject.itself=?</string>
+  <string Context="TargetSelfConfirm" ID="Are you sure you want to target =subject.itself=?">▶Confermi di voler bersagliare =subject.itself=?</string>
   <string Context="PopulationManager - Loading Status Bar" ID="Loading PopulationTables.xml">▶Caricamento PopulationTables.xml</string>
   <string Context="Golem Quest Armament" ID="armament">▶armamento</string>
   <string Context="Golem Quest Atzmus" ID="atzmus">▶atzmus</string>
@@ -3529,8 +3529,8 @@ alone if no match found.
   <string Context="Village merchant conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">▶Vivi e bevi, =pronouns.formalAddressTerm=.</string>
   <string Context="Village apothecary conversation intro low tier" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.">▶Ho la cura per ciò che ti affligge.~Non sembri in forma. Hai bisogno di più yuckwheat e miele nella tua dieta.~Cucina i pasti con yuckwheat se ti senti male. Se prendi una malattia in tempo, puoi stroncarla.~&quot;Calma il dolore, ottunda il cervello.&quot; Fai attenzione quando mastica la corteccia di witchwood.</string>
   <string Context="Village apothecary conversation prompt" ID="Live and drink.">▶Vivi e bevi.</string>
-  <string Context="Village apothecary conversation intro" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?">▶Ho la cura per ciò che ti affligge.~Non sembri in forma. Hai bisogno di più yuckwheat e miele nella tua dieta.~Cucina i pasti con yuckwheat se ti senti male. Se prendi una malattia in tempo, puoi stroncarla.~&quot;Calma il dolore, ottunda il cervello.&quot; Fai attenzione quando mastichi la corteccia di witchwood.~Sei in cerca di un tonico, =player.formalAddressTerm=? Spendi acqua adesso o sangue dopo, la scelta è tua.~Prickly-boon e yuckwheat in vendita.~Se sei venuto per la torta di umiltà, spera di non aver portato cacciatori della mente qui.~Hai abbastanza tonici?</string>
-  <string Context="Village tinker conversation intro" ID="Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?">▶Hai bisogno di riparare o identificare un aggeggio, =player.formalAddressTerm=? O se sei un artigiano =player.reflexive=, forse vorresti sfogliare i miei schemi?</string>
+  <string Context="Village apothecary conversation intro" ID="I've the cure for what ails you.~You don't look so good. You need more yuckwheat and honey in your diet.~Cook your meals with yuckwheat if you feel sick. Catch a disease early enough and you can kill it.~&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.~In the market for a tonic, =player.formalAddressTerm=? Spend water now or blood later, your choice.~Prickly-boons and yuckwheat for trade.~If you came for the humble pie, you had best not have led any mind-hunters here.~Have you got enough tonics?">▶Ho la cura per ciò che ti affligge.~Non sembri in forma. Hai bisogno di più yuckwheat e miele nella tua dieta.~Cucina i pasti con yuckwheat se ti senti male. Se prendi una malattia in tempo, puoi stroncarla.~&quot;Calma il dolore, ottunda il cervello.&quot; Fai attenzione quando mastichi la corteccia di witchwood.~Sei in cerca di un tonico, =player.formalAddressTerm=? Spendi acqua adesso o sangue dopo, la scelta è tua.~Prickly-boon e yuckwheat in vendita.~Se sei qui per la torta di umiltà, spera di non aver portato cacciatori della mente qui.~Hai abbastanza tonici?</string>
+  <string Context="Village tinker conversation intro" ID="Need a gadget repaired or identified, =player.formalAddressTerm=? Or if you're a tinker =player.reflexive=, perhaps you'd like to peruse my schematics?">▶Hai bisogno di riparare o identificare un aggeggio, =player.formalAddressTerm=? O se pratichi l'artigianato di persona, forse vorresti sfogliare i miei schemi?</string>
   <string Context="Village tinker conversation prompt" ID="Live and drink, tinker.">▶Vivi e bevi, artigiano.</string>
   <string Context="Village immigrant conversation intro" ID="Moon and Sun. Wisdom and will.~May the earth yield for us this season.~Peace, =player.formalAddressTerm=.">▶Luna e Sole. Saggezza e volontà.~Possa la terra darci frutti questa stagione.~Pace, =player.formalAddressTerm=.</string>
   <string Context="Village pet conversation intro" ID="*does not react*">▶*non reagisce*</string>
