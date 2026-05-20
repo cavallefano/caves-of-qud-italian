@@ -2011,7 +2011,7 @@ alone if no match found.
   <string Context="RandomAltarBaetyl Mod Demand Suffix Name" ID="=number.cardinal= =number.pluralize:item= =mod.name=">▶=number.cardinal= oggetti =mod.name=</string>
   <string Context="RandomAltarBaetyl Object Demand (more than 1)" ID="=number.cardinal= =object.countable.name:asIfKnown:stripped:plural=">▶=number.cardinal= =object.countable.name:asIfKnown:stripped:plural=</string>
   <string Context="RandomAltarBaetyl Object Demand (only 1)" ID="=object.a:asIfKnown|spaceAfter==object.countable.name:asIfKnown:stripped=">▶=object.a:asIfKnown|spaceAfter==object.countable.name:asIfKnown:stripped=</string>
-  <string Context="RandomAltarBaetyl Bestowal Item Name (namedRuin)" ID="the =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random= of =ruins.text=">▶il =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random= di =ruins.text=</string>
+  <string Context="RandomAltarBaetyl Bestowal Item Name (namedRuin)" ID="the =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random= of =ruins.text=">▶=spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random= di =ruins.text=</string>
   <string Context="RandomAltarBaetyl Bestowal Item Name (creature/person)" ID="=spice:history.relics.names.!random=">▶=spice:history.relics.names.!random=</string>
   <string Context="RandomAltaryBaetyl Bestowal Item Name Finalizer" ID="=name|title|ansify=">▶=name|title|ansify=</string>
   <string Context="RandomAltarBaetyl" ID="I AM SATED, MORTAL. BEGONE.">▶SONO SAZIO, MORTALE. VATTENE.</string>
