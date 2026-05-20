@@ -4286,7 +4286,7 @@ Entra e pronuncia una preghiera, se lo desideri.
 ▶Se scorre, lo desidero. Dovresti farlo anche tu, =player.formalAddressTerm=.
   </string>
   <string Context="Conversation ichormerchant.Start.Text.Text7" ID="Do you ever stop and think about fluids? Are they not divine?">
-▶Ti sei mai fermato a pensare ai fluidi? Non sono forse divini?
+▶Hai mai pensato ai fluidi? Non sono forse divini?
   </string>
   <string Context="Conversation ichormerchant.Start.Text.Text8" ID="Someday I will plumb the depths of Bethesda Susa, that I may meet the Alchemist.">
 ▶Un giorno scandirò le profondità di Bethesda Susa, per incontrare l'Alchimista.
@@ -5334,7 +5334,7 @@ Agisci velocemente, =name=! Il Templar si avvicina anche mentre parliamo.
 ▶La tua condizione è il risultato del tuo lavoro?
   </string>
   <string Context="Conversation Sparafucile.Disabearlity.PatronizeSpara.Text" ID="Yet you are an expert in your field? How inspiring!">
-▶Eppure sei un esperto nel tuo campo? Che ispirazione!
+▶Eppure hai esperienza nel tuo campo? Che ispirazione!
   </string>
   <string Context="Conversation Sparafucile.Miscongenitality.Text" ID="{{emote|*Sparafucile shakes =pronouns.possessive= head.*}}">
 ▶{{emote|*Sparafucile scuote la testa.*}}
@@ -6787,7 +6787,7 @@ Sembra una campana che risuona nel vuoto all'indietro nel tempo.
 ▶Cosa puoi dirmi di Grit Gate?
   </string>
   <string Context="Conversation Jacobo.Bethesda.Text" ID="The Temple of the Rock is cut off from the wider world, and I hear the Mechanimist colonists no longer recognize High Priest Eschelstadt. That said, if you are favored by the Mechanimists, if you are welcome in their holy places, then I've no doubt that Phinae Hoshaiah will grant you peaceful entry.">
-▶Il Tempio della Roccia è isolato dal mondo più vasto, e ho sentito che i coloni Mechanimisti non riconoscono più l'Alto Sacerdote Eschelstadt. Detto ciò, se sei ben visto dai Mechanimisti, se sei benvenuto nei loro luoghi sacri, non ho dubbi che Phinae Hoshaiah ti concederà un ingresso pacifico.
+▶Il Tempio della Roccia è isolato dal mondo più vasto, e ho sentito che i coloni Mechanimisti non riconoscono più l'Alto Sacerdote Eschelstadt. Detto ciò, se hai la stima dei Mechanimisti, se hai accesso ai loro luoghi sacri, non ho dubbi che Phinae Hoshaiah ti concederà un ingresso pacifico.
   </string>
   <string Context="Conversation Jacobo.Bethesda.MusicChoice.Text" ID="Is that... music... coming from your loudspeaker?&#xA;It sounds like a bell echoing in the void backward through time.">
 ▶È quella... musica... che proviene dal tuo altoparlante?
@@ -9428,7 +9428,7 @@ Per favore prendi questa ricompensa, l'avevamo messa da parte proprio per questo
   <string Context="Conversation Neelahind.Start6.Text" ID="Kendren! I mean, =name=! My heart sings to see you.&#xA;&#xA;Thank you for clearing Esk's name. Thank you for bringing us together. You are always welcome here.">
 ▶Kendren! Voglio dire, =name=! Il mio cuore canta nel vederti.
 
-Grazie per aver scagionato il nome di Esk. Grazie per averci unito. Sei sempre benvenuto qui.
+Grazie per aver scagionato il nome di Esk. Grazie per averci unito. Hai sempre il benvenuto qui.
   </string>
   <string Context="Conversation Neelahind.Start6.EndChoice.Text" ID="You're welcome. Live and drink.">
 ▶Prego. Vivi e bevi.
@@ -9480,7 +9480,7 @@ Faccio fatica a sorridere per il mio dolore, la mia perdita. Ciononostante, Eskh
 Ho tanta rabbia per ciò che è stato fatto, ma tu mi hai aperto gli occhi. Grazie.
   </string>
   <string Context="Conversation Neelahind.Start12.Text" ID="Ah, =name=. The sight of you is yet a bitter leaf, but you are welcome here.">
-▶Ah, =name=. La tua vista è ancora una foglia amara, ma sei benvenuto qui.
+▶Ah, =name=. La tua vista è ancora una foglia amara, ma puoi entrare qui.
   </string>
   <string Context="Conversation Neelahind.Start12.LateSonnetChoice.Text" ID="Does this poem belong to you?">
 ▶Questa poesia è tua?
@@ -10098,7 +10098,7 @@ Vivi e bevi amaro.
   <string Context="Conversation Eskhind.KindrishReturn.Text" ID="Oh, so you have! Amazing work, kendren. We owe you more than we can give, but here is what we can give nonetheless.&#xA;&#xA;You are more than welcome here in Bey Lah any time.">
 ▶Oh, davvero! Lavoro straordinario, kendren. Ti dobbiamo più di quanto possiamo dare, ma ecco ciò che possiamo dare.
 
-Sei più che benvenuto qui a Bey Lah in qualsiasi momento.
+Hai più che il benvenuto qui a Bey Lah in qualsiasi momento.
   </string>
   <string Context="Conversation Eskhind.KindrishReturn.EndChoice.Text" ID="Live and drink, Hindriarch.">
 ▶Vivi e bevi, Hindriarca.
@@ -11385,7 +11385,7 @@ Credo che la sua vicinanza mi aiuterà a trovare il mio credo.
 ▶Vivi e bevi, Penitente.
   </string>
   <string Context="Conversation Haddas.Start.Text" ID="You are welcome in the village of Ezra, seedling. Sit with me and watch the sun breathe shadows over the day.">
-▶Sei benvenuto nel villaggio di Ezra, germoglio. Siediti con me e guarda il sole respirare ombre sul giorno.
+▶Hai il benvenuto nel villaggio di Ezra, germoglio. Siediti con me e guarda il sole respirare ombre sul giorno.
   </string>
   <string Context="Conversation Haddas.Start.TreeChoice.Text" ID="You're a tree.">
 ▶Sei un albero.
@@ -11627,7 +11627,7 @@ Com'è che dicono gli umani? "Vivere il dreen?" Sì, sto vivendo il dreen.
 
 Per la Sua Luce, =player.formalAddressTerm=.
 
-Se =ifplayerplural:volete:vuoi= riposare in pace, =ifplayerplural:siete:sei= benvenuto qui.
+Se =ifplayerplural:volete:vuoi= riposare in pace, =ifplayerplural:avete:hai= il benvenuto qui.
   </string>
   <string Context="Conversation Vivira.Start.ViviQuestChoice.Text" ID="Are you Vivira? Zothom sent me.">
 ▶Sei Vivira? Zothom mi ha mandato.
@@ -11644,7 +11644,7 @@ Se =ifplayerplural:volete:vuoi= riposare in pace, =ifplayerplural:siete:sei= ben
   <string Context="Conversation Vivira.ViviQuest.Text" ID="{{emote|*crackle, crackle*}}-othom? My sympathies.&#xA;&#xA;=ifplayerplural:Ye are:Thou art= of course welcome here, wayfarer. Speak to Agyra an =ifplayerplural:ye need:thou needest= aught, as ey delighteth in hospitality.">
 ▶{{emote|*crepitio, crepitio*}}-othom? Le mie condoglianze.
 
-=ifplayerplural:Siete:Sei= naturalmente benvenuto qui, viandante. Parla con Agyra se =ifplayerplural:avete bisogno:hai bisogno= di qualcosa, poiché ey si diletta nell'ospitalità.
+=ifplayerplural:Avete:Hai= naturalmente il benvenuto qui, viandante. Parla con Agyra se =ifplayerplural:avete bisogno:hai bisogno= di qualcosa, poiché ey si diletta nell'ospitalità.
   </string>
   <string Context="Conversation Vivira.ViviQuest.ViviZothomChoice.Text" ID="Why are you offering me sympathies?">
 ▶Perché mi stai porgendo le condoglianze?
@@ -11795,7 +11795,7 @@ Mi diverte il 'riposo' di Kah, che appare più attivo che mai -- ben più di me,
 ▶Grazie, Agyra. Vivi e bevi.
   </string>
   <string Context="Conversation Agyra.Start5.Text" ID="Greetings, =player.formalAddressTerm=. =ifplayerplural:Ye are:Thou art= welcome here.&#xA;&#xA;An =ifplayerplural:ye have:thou hast= any questions, I would fain answer them.">
-▶Saluti, =player.formalAddressTerm=. =ifplayerplural:Siete:Sei= benvenuto qui.
+▶Saluti, =player.formalAddressTerm=. =ifplayerplural:Avete:Hai= il benvenuto qui.
 
 Se =ifplayerplural:avete:hai= domande, sarò lieta di rispondere.
   </string>
@@ -11903,7 +11903,7 @@ Per favore sii prudente. k-Goninon
   <string Context="Conversation Agyra.AgyraWelcome.Text" ID="I hope it is not overly crowded for =ifplayerplural:ye:thee=. We mopango are most comfortable in close quarters, but I acknowledge that not all creatures adore the close embrace of the depths as we do.&#xA;&#xA;Regardless, =ifplayerplural:ye are:thou'rt= welcome to stay and sup, and ask of me any questions =ifplayerplural:ye may:thou mayest= have.">
 ▶Spero non sia troppo affollato per =ifplayerplural:voi:te=. Noi mopango siamo più a nostro agio in spazi ristretti, ma riconosco che non tutte le creature adorano l'abbraccio stretto delle profondità come noi.
 
-Comunque, =ifplayerplural:siete:sei= benvenuto a restare e rifocillarti, e a pormi qualsiasi domanda =ifplayerplural:vogliate:voglia=.
+Comunque, =ifplayerplural:avete:hai= il benvenuto a restare e rifocillarti, e a pormi qualsiasi domanda =ifplayerplural:vogliate:voglia=.
   </string>
   <string Context="Conversation Agyra.AgyraWelcome.AgyraGreetChoice.Text" ID="I am =name=. Who are you?">
 ▶Sono =name=. Chi siete?
@@ -12309,7 +12309,7 @@ Mille grazie per aver liberato Nacham, =factionaddress:Mopango=. Credo che la su
 ▶Prego. Vivi e bevi.
   </string>
   <string Context="Conversation Doyoba.Start2.Text" ID="=factionaddress:Mopango|capitalize=, I hear that =ifplayerplural:ye have:thou hast= freed one of the children! I cannot wait to speak to it, but for now I must observe Nacham to see if this event hath affected it. =ifplayerplural:Ye are:Thou art= welcome to watch too.">
-▶=factionaddress:Mopango|capitalize=, ho sentito che =ifplayerplural:avete:hai= liberato uno dei figli! Non vedo l'ora di parlargli, ma per ora devo osservare Nacham per vedere se questo evento lo abbia influenzato. =ifplayerplural:Siete:Sei= benvenuto a guardare anche.
+▶=factionaddress:Mopango|capitalize=, ho sentito che =ifplayerplural:avete:hai= liberato uno dei figli! Non vedo l'ora di parlargli, ma per ora devo osservare Nacham per vedere se questo evento lo abbia influenzato. =ifplayerplural:Avete:Hai= il benvenuto a guardare anche.
   </string>
   <string Context="Conversation Doyoba.Start2.EndChoice.Text" ID="Live and drink, Doyoba.">
 ▶Vivi e bevi, Doyoba.
@@ -12607,7 +12607,7 @@ Sento l'energia immagazzinata della Sua Luce. Dagasha ci guiderà al nostro elev
   <string Context="Conversation Yona.Start2.Text" ID="Ah, =factionaddress:Mopango=, =ifplayerplural:ye are:thou'rt= a bittersweet sight. Would fain =ifplayerplural:ye had:thou hadst= chosen Dagasha, but my Light shineth elsewhere.&#xA;&#xA;Still, I hope to see more of =ifplayerplural:ye:thee= in my future. =ifplayerplural:Ye are:Thou'rt= welcome back, an =ifplayerplural:ye survive:thou surviveth=.">
 ▶Ah, =factionaddress:Mopango=, =ifplayerplural:siete:sei= una vista agrodolce. Avrei voluto che =ifplayerplural:aveste:avessi= scelto Dagasha, ma la mia Luce splende altrove.
 
-Ciononostante, spero di vedere ancora =ifplayerplural:voi:te= in futuro. =ifplayerplural:Siete:Sei= il benvenuto, se =ifplayerplural:sopravvivete:sopravvivi=.
+Ciononostante, spero di vedere ancora =ifplayerplural:voi:te= in futuro. =ifplayerplural:Avete:Hai= il benvenuto, se =ifplayerplural:sopravvivete:sopravvivi=.
   </string>
   <string Context="Conversation Yona.Start2.EndChoice.Text" ID="Live and drink, Yona.">
 ▶Vivi e bevi, Yona.
@@ -13794,7 +13794,7 @@ Ad ogni modo, considerati perdonato se vuoi. Siedi e ascolta il mio hurdy-gurdy 
 Siedi, sciocco. Ascolta la musica e calmati.
   </string>
   <string Context="Conversation Une.Listen.Text" ID="Then you are welcome. Make comfort as you need and I will play.">
-▶Allora sei benvenuto. Mettiti a tuo agio come hai bisogno e io suonerò.
+▶Allora hai il benvenuto. Mettiti a tuo agio come hai bisogno e io suonerò.
   </string>
   <string Context="Conversation Tillifergaewicz.Start.Text" ID="{{emote|*aloud, in a high-pitched buzzing voice*}}&#xA;&#xA;A customer? A customer! Enter, =player.formalAddressTerm=, browse, buy. The Consortium's finest, stocked and sold by Tillifergaewicz! Tilli will do, but what will Tilli do... for you?">
 ▶{{emote|*ad alta voce, con una voce ronzante e acuta*}}
@@ -14232,59 +14232,59 @@ Torna all'idropono dopo che i miei avranno raggiunto in sicurezza la loro nuova 
   <string Context="Conversation Thah.SlynthLeave" ID="Yes, I've decided to stay. It's not that, ah, it's not that I wouldn't enjoy a life of farming. But the thought of leaving the cradle after decades of watching it... I couldn't.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, ho deciso di restare. Non è che, ah, non è che non apprezzerei una vita di agricoltura. Ma l'idea di lasciare la culla dopo decenni di vigilanza... non potrei.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.2" ID="Yes, I've stayed. I don't, ah, resent that my kin have found succor in the embrace of faith, but I don't know how to walk that path myself. Someone needs to watch over the hydropon, besides.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, sono rimasto. Non, ah, non mi risento che i miei abbiano trovato conforto nell'abbraccio della fede, ma non so come percorrere quel cammino io stesso. Qualcuno deve badare all'idropono, del resto.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.3" ID="Yes, I've stayed. I'd love to see the vaunted halls and, ah, bathe in the light of brilliant minds, but when I think about the journey my roots lock up. I feel, ah, unready. Someone must watch over the cradle, besides.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, sono rimasto. Mi piacerebbe vedere le celebri sale e, ah, bagnarmi nella luce di menti brillanti, ma quando penso al viaggio le mie radici si bloccano. Mi sento, ah, impreparato. Qualcuno deve badare alla culla, del resto.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.4" ID="Yes, I've decided to stay. It's not that, ah, it's not that I wouldn't enjoy sharing knowledge with the mayor of our new home. But the thought of leaving the cradle after decades of watching it... I couldn't.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, ho deciso di restare. Non è che, ah, non è che non apprezzerei condividere la conoscenza con il sindaco della nostra nuova casa. Ma l'idea di lasciare la culla dopo decenni di vigilanza... non potrei.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.5" ID="Yes, I've stayed. As fascinated as I would be to examine the statuary and bas-reliefs, my favorite mode of, ah, interaction with history is through the written word. Someone must watch over the cradle, besides.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, sono rimasto. Per quanto sarei affascinato dall'esaminare le statue e i bassorilievi, il mio modo preferito di, ah, interagire con la storia è attraverso la parola scritta. Qualcuno deve badare alla culla, del resto.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.6" ID="Yes, I've decided to stay. The Tomb sounds, ah, cozy, but I cannot fathom making such a macabre place my home. Someone must look over the cradle, besides.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, ho deciso di restare. La Tomba suona, ah, accogliente, ma non riesco a immaginare di fare di un luogo così macabro la mia casa. Qualcuno deve badare alla culla, del resto.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.7" ID="Yes, I've stayed. If I am entirely honest, the idea of a life on the road sounds, ah... unpleasant. To me, personally. I have grown accustomed to a life of collection, curation, and study that I don't care to abandon for adventure. Someone must stay to watch over the cradle, besides.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, sono rimasto. Se devo essere del tutto onesto, l'idea di una vita on the road suona, ah... spiacevole. Per me, personalmente. Mi sono abituato a una vita di raccolta, cura e studio che non voglio abbandonare per l'avventura. Qualcuno deve restare a badare alla culla, del resto.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.8" ID="Yes, I've decided to stay. I don't disbelieve that the Yd Freehold is as safe as you say, but the fears instilled in me when I first learned to read as a fresh sprout haunt me even now. Perhaps in time I will visit, but in the meantime I can look after the cradle, as someone ought to do.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, ho deciso di restare. Non dubito che lo Yd Freehold sia sicuro come dici, ma le paure instillate in me quando ho imparato a leggere da giovane germoglio mi perseguitano ancora. Forse col tempo lo visiterò, ma nel frattempo posso badare alla culla, come qualcuno dovrebbe fare.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.9" ID="Yes, I've decided to stay. The flower fields sound beautiful, and no doubt there is much to learn from the hindren. But the thought of leaving the cradle after decades of watching it... I couldn't.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, ho deciso di restare. I campi di fiori suonano bellissimi, e senza dubbio c'è molto da imparare dagli hindren. Ma l'idea di lasciare la culla dopo decenni di vigilanza... non potrei.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.10" ID="Yes, I, ah, I remain.&#xA;&#xA;I badly wish to taste of Chavvah's secrets, but the wonder I feel for such an entity is eclipsed only by the terror of such an experience. I cling to an excuse that the hydropon must be watched and wait. Perhaps someday I will shed that excuse's film and step free.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, io, ah, rimango.
 
 Vorrei tanto assaporare i segreti di Chavvah, ma la meraviglia che provo per tale entità è eclissata solo dal terrore di tale esperienza. Mi aggrappo alla scusa che l'idropono deve essere sorvegliato e aspetto. Forse un giorno scrollerò via la patina di questa scusa e mi muoverò libero.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.11" ID="Yes, I've decided to stay. I'm sure =village.name= is a good home for my kin, but I have no particular loathing for =village.profane= and even less reverence for =village.sacred=. Someone must look over the cradle, besides.&#xA;&#xA;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
 ▶Sì, ho deciso di restare. Sono sicuro che =village.name= sia una buona casa per i miei, ma non ho una particolare avversione per =village.profane= e ancor meno reverenza per =village.sacred=. Qualcuno deve badare alla culla, del resto.
 
-L'idropono è ancora meno un villaggio ora, ma sei benvenuto a riposare qui quando vuoi.
+L'idropono è ancora meno un villaggio ora, ma hai il benvenuto a riposare qui quando vuoi.
   </string>
   <string Context="Conversation Thah.SlynthLeave.EndChoice.Text" ID="Moon and Sun, Thah.">
 ▶Luna e Sole, Thah.
