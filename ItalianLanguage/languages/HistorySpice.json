@@ -699,7 +699,7 @@
         ],
         "murdermethods=": [
           "con arma forgiata con =^:materials.!random=",
-          "lanciando una moneta e accordandosi di uccidere o =spice:pronouns.object.!random= o =spice.entity:objectPronoun=stesso a seconda dell'esito",
+          "lanciando una moneta e accordandosi di uccidere o =spice:pronouns.object.!random= o =spice.entity:name= a seconda dell'esito",
           "con un revolver caricato con un solo proiettile"
         ],
         "inspirationsVerbPhrase=": [
@@ -3005,10 +3005,10 @@
         "disonorare"
       ],
       "congregated=": [
-        "si radunò",
-        "si riunì",
-        "si raccoglieva",
-        "si ammassò"
+        "si radunarono",
+        "si riunirono",
+        "si raccoglievano",
+        "si ammassarono"
       ],
       "forever=": [
         "per sempre",
@@ -3468,7 +3468,7 @@
         "la vita di =spice.entity:name= era stata segretamente salvata =^:lifeSaveReasons.!random="
       ],
       "fakedDeath=": [
-        "costringendo un contadino a impersonarlo",
+        "facendosi sostituire da un contadino ignaro",
         "scambiando il posto con il proprio gemello",
         "con l'uso astuto di un ologramma realistico"
       ],
