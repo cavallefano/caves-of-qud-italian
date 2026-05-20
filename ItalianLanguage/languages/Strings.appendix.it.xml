@@ -17,7 +17,7 @@ Conversations-example.xml, this is a <strings> table.  The Context should state 
   <string Context="subtype.Arconaut.extrainfo" ID="Starts with random junk and artifacts">▶Inizia con rottami e artefatti casuali</string>
   <string Context="subtype.Nomad.extrainfo" ID="Starts with a {{B|recycling suit}}">▶Inizia con una {{B|tuta da riciclaggio}}</string>
   <string Context="subtype.Tinker.extrainfo" ID="Begins with a number of random artifacts and scrap">▶Inizia con una serie di artefatti e rottami casuali</string>
-  <string Context="subtype.Water Merchant.extrainfo" ID="Allowed entrance to many settlements for purposes of trade">▶Ammesso in molti insediamenti per scopi commerciali</string>
+  <string Context="subtype.Water Merchant.extrainfo" ID="Allowed entrance to many settlements for purposes of trade">▶Accesso a molti insediamenti per scopi commerciali</string>
   <string Context="subtype.Water Merchant.extrainfo" ID="Starts with trade goods">▶Inizia con merci da commerciare</string>
   <string Context="subtype.Watervine Farmer.extrainfo" ID="Starts with random cooking ingredients">▶Inizia con ingredienti da cucina casuali</string>
 </strings>
