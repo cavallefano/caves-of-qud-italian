@@ -2815,11 +2815,11 @@
         "maniere"
       ],
       "composed=": [
-        "composto",
-        "inventato",
-        "creato",
-        "immaginato",
-        "consacrato"
+        "compose",
+        "inventò",
+        "creò",
+        "immaginò",
+        "consacrò"
       ],
       "rituals=": [
         "riti",
@@ -2910,8 +2910,8 @@
         "vile",
         "miserabile",
         "ripugnante",
-        "di natura immonda",
-        "sotto maledizione",
+        "ignobile",
+        "esecrabile",
         "raccapricciante"
       ],
       "horror=": [
@@ -5405,38 +5405,37 @@
           "filetto"
         ],
         "foodAdj=": [
-          "fritto",
-          "impanato",
+          "alla fritura",
+          "in panatura",
           "arrosto",
-          "ripieno",
+          "con ripieno",
           "alle erbe",
           "in purea",
           "alle erbe",
           "Issachari",
           "Naphtaali",
           "al forno",
-          "sfilacciato",
-          "affettato",
-          "tritato",
-          "macinato",
-          "sbriciolato",
+          "a filetti",
+          "a fette",
+          "a trito",
+          "a macinato",
+          "a briciole",
           "a dadini",
-          "essiccato",
-          "marinato",
+          "per essiccazione",
+          "in marinata",
           "stagionato",
-          "bollito",
-          "sfogliato",
-          "glassato",
+          "in brodo",
+          "a sfoglie",
+          "in glassa",
           "alla griglia",
-          "delicato",
-          "ricco",
+          "dal gusto delicato",
+          "dal gusto ricco",
           "saltato in padella",
-          "saporito",
+          "pieno di sapore",
           "sfrigolante",
-          "ricoperto",
-          "denso",
-          "saltato",
-          "vellutato"
+          "con copertura",
+          "dalla consistenza densa",
+          "dal gusto vellutato"
         ],
         "categorizedFoods": {
           "generic=": [
@@ -8384,18 +8383,18 @@
         "ObjectFoundBy": {
           "EarlySultanate=": [
             "=spice:commonPhrases.rescued.!random= da un altoforno di crysteel",
-            "liberato con tenaglie di smeraldo",
-            "=spice:commonPhrases.found.!random= all'interno di =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
-            "=spice:commonPhrases.found.!random= all'interno di =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
-            "dragato dalla scia cosmica",
-            "raffreddato sulle vette del vuoto dell'universo primordiale"
+            "emerso tramite tenaglie di smeraldo",
+            "proveniente dall'interno di =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
+            "proveniente dall'interno di =spice:history.gospels.EarlySultanate.adjective.!random= =spice:history.gospels.EarlySultanate.location.!random=",
+            "proveniente dalla scia cosmica",
+            "emerso dalle vette del vuoto dell'universo primordiale"
           ],
           "LateSultanate=": [
             "=spice:commonPhrases.rescued.!random= dai cercatori di minerali nel mare di rifiuti",
             "=spice:commonPhrases.wrapped.!random= in uuflax",
-            "strappato dai livelli liminali di una guglia abbattuta dallo scisto",
+            "proveniente dai livelli liminali di una guglia abbattuta dallo scisto",
             "=spice:commonPhrases.rescued.!random= da un acquario di pesci persico",
-            "lucidato su un tornio municipale",
+            "passato per un tornio municipale",
             "=spice:commonPhrases.wrapped.!random= in ur-filamento",
             "=spice:commonPhrases.rescued.!random= dagli incendi dei campanili"
           ]
