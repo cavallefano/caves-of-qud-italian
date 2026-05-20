@@ -418,7 +418,7 @@ Categorie e tipi si stanno decoerendo in questi tempi storici. Nondimeno, il rit
 ▶*continua ad ascoltare*
   </string>
   <string Context="Conversation Barathrum.TombReward.Text" ID="Take this, too. A chute of morphing gel from my personal collection. You've arrayed yourself in the artifacts of time, and so we have little left to give you. But still, this may be useful.">
-▶Prendi anche questo. Un tubetto di gel morfogenico dalla mia collezione personale. Ti sei rivestito degli artefatti del tempo, quindi non ci rimane molto da darti. Ma ancora, questo potrebbe essere utile.
+▶Prendi anche questo. Un tubetto di gel morfogenico dalla mia collezione personale. Hai indossato gli artefatti del tempo, quindi non ci rimane molto da darti. Ma ancora, questo potrebbe essere utile.
   </string>
   <string Context="Conversation Barathrum.TombReward.GolemPrefaceChoice.Text" ID="*continue listening*">
 ▶*continua ad ascoltare*
@@ -508,7 +508,7 @@ Questo è il nostro ultimo compito prima di fare la nostra storica scalata, =nam
 ▶Ok.
   </string>
   <string Context="Conversation Barathrum.GolemQuestDone.Text" ID="The creature is born, and you are bonded? What work! You are a sterling shaper of world, =name=, and I've nothing left to give you but my praise.">
-▶La creatura è nata e ti sei legato? Che lavoro! Sei un forgiatore eccellente di mondo, =name=, e non mi rimane nulla da darti se non la mia lode.
+▶La creatura è nata e hai forgiato questo legame? Che maestria! =name=, non mi rimane nulla da darti se non la mia lode.
   </string>
   <string Context="Conversation Barathrum.GolemAcquaint.Text" ID="Now, our operators at Omonporch confirm that a clash with the Templar is inevitable.&#xA;&#xA;This is a grim fact, but it does give space for your bond to flower. Go, become familiar with leading and piloting your creature. Return when you are ready, and we will finally go starward.">
 ▶Ora, i nostri operatori a Omonporch confermano che uno scontro con i Templar è inevitabile.
@@ -519,7 +519,7 @@ Questo è un fatto cupo, ma dà spazio al tuo legame per fiorire. Vai, familiari
 ▶Lo farò, Barathrum. Vivi e bevi.
   </string>
   <string Context="Conversation Barathrum.Ascend.Text" ID="Are you sure, Meyvn =name=? Our fates are not reversible past the next event horizon.">
-▶Sei sicuro, Meyvn =name=? I nostri destini non sono reversibili oltre il prossimo orizzonte degli eventi.
+▶Vuoi davvero farlo, Meyvn =name=? I nostri destini non sono reversibili oltre il prossimo orizzonte degli eventi.
   </string>
   <string Context="Conversation Barathrum.Ascend.StartChoice.Text" ID="Let me consider.">
 ▶Lasciami considerare.
@@ -1695,7 +1695,7 @@ Le Piaghe del Giro imperversarono. La morte investì Qud.
   <string Context="Conversation PartialGodling.Accession3.Text" ID="In time, animal and even plant rule waned as their numbers fell to disease, slaughter, and wasting. More resilient, simple life took up the complexity left behind by the former rulers of Qud.&#xA;&#xA;What few Nervous Ones remained passed our stories on to the new life that saw fit to seek our counsel, that you remember the collective fate of those gone. Will you have your own =name=, or have you evolved truly past those before?">
 ▶Col tempo, il dominio animale e persino vegetale declinò mentre i loro numeri calarono a causa di malattia, massacro e deperimento. Una vita più semplice e resiliente raccolse la complessità lasciata dai precedenti governanti di Qud.
 
-I pochi Nervosei rimasti trasmisero le nostre storie alla nuova vita che ritenne opportuno cercare il nostro consiglio, affinché ricordiate il destino collettivo di chi se n'è andato. Avrete il vostro =name=, o vi siete evoluti davvero oltre quelli che vennero prima?
+I pochi Nervosei rimasti trasmisero le nostre storie alla nuova vita che ritenne opportuno cercare il nostro consiglio, affinché ricordiate il destino collettivo di chi se n'è andato. Avrete il vostro =name=, o avete davvero superato quelli che vennero prima?
   </string>
   <string Context="Conversation PartialGodling.Accession3.AccessionWhoChoice.Text" ID="Who are you?">
 ▶Chi sei?
@@ -1925,7 +1925,7 @@ Le Piaghe del Giro imperversarono senza freno.
   <string Context="Conversation InheritorGodling.Accession3.Text" ID="In time, animal and even plant rule waned as their numbers fell to disease, slaughter, and wasting. More resilient, simple life took up the complexity left behind by the former rulers of Qud.&#xA;&#xA;What few Nervous Ones remained passed our stories on to the new life that saw fit to seek our counsel, that you remember the collective fate of those gone. Will you have your own =name=, or have you evolved truly past those before?">
 ▶Col tempo, il dominio animale e persino vegetale declinò mentre i loro numeri calarono a causa di malattia, massacro e deperimento. Una vita più semplice e resiliente raccolse la complessità lasciata dai precedenti governanti di Qud.
 
-I pochi Nervosei rimasti trasmisero le nostre storie alla nuova vita che ritenne opportuno cercare il nostro consiglio, affinché ricordiate il destino collettivo di chi se n'è andato. Avrete il vostro =name=, o vi siete evoluti davvero oltre quelli che vennero prima?
+I pochi Nervosei rimasti trasmisero le nostre storie alla nuova vita che ritenne opportuno cercare il nostro consiglio, affinché ricordiate il destino collettivo di chi se n'è andato. Avrete il vostro =name=, o avete davvero superato quelli che vennero prima?
   </string>
   <string Context="Conversation InheritorGodling.Accession3.AccessionWhoChoice.Text" ID="Who are you?">
 ▶Chi sei?
@@ -3202,7 +3202,7 @@ Ehi, posso interessarti a qualche merce del Consorzio?
 ▶Cosa succede, allora?
   </string>
   <string Context="Conversation WardenYrame.Start.Text.Text7" ID="Got an eyeful, heh?">
-▶Ti sei fatto un'idea, eh?
+▶Hai visto abbastanza, eh?
   </string>
   <string Context="Conversation WardenYrame.Start.Text.Text8" ID="Well. They en't ended you yet.">
 ▶Be'. Non ti hanno ancora fatto fuori.
@@ -4109,7 +4109,7 @@ Entra e pronuncia una preghiera, se lo desideri.
 ▶Disturba la spazzatura se devi, ma non toccare nessuno dei miei fogli.
   </string>
   <string Context="Conversation schematics drafter.Start.Text.Text5" ID="Are you a tinker? Surely I have something you wish to build.">
-▶Sei un artigiano? Di certo ho qualcosa che vorresti costruire.
+▶Pratichi l'artigianato? Di certo ho qualcosa che vorresti costruire.
   </string>
   <string Context="Conversation schematics drafter.Start.Text.Text6" ID="If you've the wits to build, I've got something you want.">
 ▶Se hai l'ingegno per costruire, ho qualcosa che vuoi.
@@ -4142,7 +4142,7 @@ Entra e pronuncia una preghiera, se lo desideri.
 ▶Cucina i pasti con yuckwheat se ti senti malato. Prendi una malattia abbastanza presto e puoi eliminarla.
   </string>
   <string Context="Conversation apothecary.Start.Text.Text6" ID="If you came for the humble pie, you had best not have led any mind-hunters here.">
-▶Se sei venuto per l'humble pie, faresti meglio a non aver condotto qui dei mind-hunters.
+▶Se sei qui per l'humble pie, faresti meglio a non aver condotto qui dei mind-hunters.
   </string>
   <string Context="Conversation apothecary.Start.Text.Text7" ID="&quot;Ease the pain, addle the brain.&quot; Be careful when you chew witchwood bark.">
 ▶"Lenire il dolore, confondere il cervello." Stai attento quando mastica la corteccia di witchwood.
@@ -8065,7 +8065,7 @@ Infine, una volta recuperato il prisma, non maneggiarla in nessuna circostanza. 
 ▶Grazie, guardiano.
   </string>
   <string Context="Conversation Indrix.HasPrism.Text" ID="Is it so? Only a ferocious warrior could have slain Mamon. You must be such a warrior. Now hand over the prism and choose your reward.">
-▶Davvero? Solo un guerriero feroce avrebbe potuto abbattere Mamon. Devi essere tale guerriero. Ora consegna il prisma e scegli la tua ricompensa.
+▶Davvero? Solo un combattente feroce avrebbe potuto abbattere Mamon. Devi essere proprio tu. Ora consegna il prisma e scegli la tua ricompensa.
   </string>
   <string Context="Conversation Indrix.HasPrism.EndChoice.Text" ID="[Give the amaranthine prism to Warden Indrix]">
 ▶[Dai il prisma amarantino al Guardiano Indrix]
@@ -9291,9 +9291,9 @@ Con l'esilio di Keh-Hind, la hindriarchìa è vacante, senza anziane adatte a pr
 ▶Il mio lavoro qui è fatto. Vivi e bevi.
   </string>
   <string Context="Conversation Neelahind.SonnetOffer.Text" ID="For me? Are you sure?&#xA;&#xA;But... this is a poem. In Esk's handwriting. Are you s-sure this is for me?">
-▶Per me? Sei sicuro?
+▶Per me? Davvero?
 
-Ma... è una poesia. Nella scrittura di Esk. Sei s-sicuro che sia per me?
+Ma... è una poesia. Nella scrittura di Esk. È d-davvero per me?
   </string>
   <string Context="Conversation Neelahind.SonnetOffer.SonnetDeliveredChoice.Text" ID="Yes. Please read it.">
 ▶Sì. Please read it.
@@ -13399,7 +13399,7 @@ Visita i tuguri, incontra gli amici Mak, Geeub, Bep, Krka, Une, Tilli, l'agricol
 rrk è rrk.
   </string>
   <string Context="Conversation Mak.Start.Text" ID="What indignity have you come to heap upon the mound, whelp? Out with it.">
-▶Quale indegnità sei venuto ad ammucchiare sul tumulo, cucciolo? Forza, dilla.
+▶Quale indegnità vieni ad ammucchiare sul tumulo, cucciolo? Forza, dilla.
   </string>
   <string Context="Conversation Mak.Start.FounderChoice.Text" ID="You're one of the founders of this freehold, aren't you?">
 ▶Siete uno dei fondatori di questo libero insediamento, vero?
@@ -13990,10 +13990,10 @@ Posso spiegare?
 ▶Non credo che il mio popolo voglia restare qui, ma abbiamo avuto così poco, ah, contatto significativo con altre creature senzienti. Non abbiamo alleati. Non abbiamo dove andare se non qui.
   </string>
   <string Context="Conversation Thah.Helping3.Text" ID="You travel far and wide, do you not? You have the air of a traveling hero! From the epics. As such, you have seen many settlements, likely ingratiated yourself to some.">
-▶Tu viaggi in lungo e in largo, vero? Hai l'aria di un eroe viaggiatore! Delle epiche. Come tale, hai visto molti insediamenti, probabilmente ti sei reso gradito ad alcuni.
+▶Tu viaggi in lungo e in largo, vero? Hai l'aria di chi esce da un'epica! Come tale, hai visto molti insediamenti, probabilmente hai guadagnato la simpatia di alcuni.
   </string>
   <string Context="Conversation Thah.Helping4.Text" ID="Surely, if you were to intercede on our behalf, some might welcome us? If, ah, let us say three settlements were to offer us shelter, this would grant us both direction and agency. Would you consider being our ambassador? Not unpaid.">
-▶Di certo, se intercedessi a nostro favore, alcuni ci accoglierebbero? Se, ah, diciamo che tre insediamenti ci offrissero rifugio, questo ci darebbe sia direzione che determinazione. Considereresti di essere il nostro ambasciatore? Non senza compenso.
+▶Di certo, se intercedessi a nostro favore, alcuni ci accoglierebbero? Se, ah, diciamo che tre insediamenti ci offrissero rifugio, questo ci darebbe sia direzione che determinazione. Considereresti di fare da portavoce per noi? Non senza compenso.
   </string>
   <string Context="Conversation Thah.Helping4.AcceptChoice.Text" ID="I will help.">
 ▶Aiuterò.

@@ -2283,7 +2283,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <part Name="Render" DisplayName="▶{{otherpearl|Altroperlą}}" />
     <part Name="Description" Short="▶La madreperla dal colore totale è indurita in una forma ontologicamente perfetta; la matematica delle sfere ne sono mere approssimazioni. All'interno, motivi nastrati di etere sono congelati in stasi e coeriscono come un paesaggio al chiaro di luna, una scena in qualche modo ancorata al punto dello spaziotempo da cui l'hai osservata. Il significato di questo accoppiamento è sconosciuto e inconoscibile." />
     <part Name="RulesDescription" Text="▶+40 scintillio psichico&#xA;Gli oggetti che trovi hanno cinque volte più probabilità di provenire da altre dimensioni." />
-    <part Name="TakenAccomplishment" Text="▶Hai stretto =this.refname= e ti sei avvolto nello specchio delle realtà." Hagiograph="▶Oh! I nostri cuori si sono trasformati in resti stellari quando =name= ha recitato un'elegia per la bambina sconosciuta Eudoxia!" Gospel="▶Nel mese di =month= dell'anno =year=, un amministratore corrotto fu nominato ministro di una città splendente con strade d'oro e vetro. =spice:pronouns.subject.!random.capitalize= mise al bando la composizione di elegie, e =name= dovette fuggire." />
+    <part Name="TakenAccomplishment" Text="▶Hai stretto =this.refname= e hai fatto ingresso nello specchio delle realtà." Hagiograph="▶Oh! I nostri cuori si sono trasformati in resti stellari quando =name= ha recitato un'elegia per la bambina sconosciuta Eudoxia!" Gospel="▶Nel mese di =month= dell'anno =year=, un amministratore corrotto fu nominato ministro di una città splendente con strade d'oro e vetro. =spice:pronouns.subject.!random.capitalize= mise al bando la composizione di elegie, e =name= dovette fuggire." />
     <xtagGrammar Proper="▶true" />
     <tag Name="IndefiniteArticle" Value="▶il" />
     <tag Name="DefiniteArticle" Value="▶il" />
@@ -3465,7 +3465,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   </object>
   <object Name="UbernostrumTonic" Load="Merge">
     <part Name="Render" DisplayName="▶{{ubernostrum|ubernostrum}} iniettore" />
-    <part Name="RulesDescription" Text="▶Durata: 10 turni&#xA;Recuperi 0,6 punti vita per livello (minimo 3) ogni turno.&#xA;Al termine del decimo turno, sei purgato di tutti i debuff biologici a breve termine e ricresci fino a un arto amputato." GenotypeAlt="▶Durata: 10 turni&#xA;Recuperi 0,9 punti vita per livello (minimo 5) ogni turno.&#xA;Al termine del decimo turno, sei purgato di tutti i debuff biologici a breve termine e ricresci fino a un arto amputato." />
+    <part Name="RulesDescription" Text="▶Durata: 10 turni&#xA;Recuperi 0,6 punti vita per livello (minimo 3) ogni turno.&#xA;Al termine del decimo turno, tutti i debuff biologici a breve termine vengono eliminati e ricresci fino a un arto amputato." GenotypeAlt="▶Durata: 10 turni&#xA;Recuperi 0,9 punti vita per livello (minimo 5) ogni turno.&#xA;Al termine del decimo turno, tutti i debuff biologici a breve termine vengono eliminati e ricresci fino a un arto amputato." />
   </object>
   <object Name="RubbergumTonic" Load="Merge">
     <part Name="Render" DisplayName="▶{{rubbergum|gomma elastica}} iniettore" />

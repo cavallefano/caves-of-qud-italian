@@ -72,7 +72,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <shortName>▶AV</shortName>
     <shortTitle>▶AV</shortTitle>
     <narrationName>▶AV</narrationName>
-    <helpText>▶Il tuo {{W|Valore Armatura (AV)}} misura quanto sei protetto dagli attacchi fisici che ti colpiscono. Più alto è il punteggio, meno volte l'attacco di un avversario penetrerà la tua armatura e ti infliggerà danni.</helpText>
+    <helpText>▶Il tuo {{W|Valore Armatura (AV)}} misura il livello di protezione dagli attacchi fisici. Più alto è il punteggio, meno volte l'attacco di un avversario penetrerà la tua armatura e ti infliggerà danni.</helpText>
   </statistic>
   <statistic Name="DV">
     <displayName>▶DV</displayName>
@@ -92,7 +92,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <shortName>▶MA</shortName>
     <shortTitle>▶MA</shortTitle>
     <narrationName>▶MA</narrationName>
-    <helpText>▶La tua {{W|Armatura Mentale (MA)}} misura quanto sei protetto dagli attacchi mentali. Più alto è il punteggio, meno è probabile che l'attacco mentale di un avversario penetri le tue difese e ti danneggi. La tua MA è modificata dal tuo modificatore di Forza di Volontà.</helpText>
+    <helpText>▶La tua {{W|Armatura Mentale (MA)}} misura il livello di protezione dagli attacchi mentali. Più alto è il punteggio, meno è probabile che l'attacco mentale di un avversario penetri le tue difese e ti danneggi. La tua MA è modificata dal tuo modificatore di Forza di Volontà.</helpText>
   </statistic>
   <statistic Name="Speed">
     <displayName>▶rapidità</displayName>
@@ -122,7 +122,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <shortName>▶T</shortName>
     <shortTitle>▶T</shortTitle>
     <narrationName>▶temperatura</narrationName>
-    <helpText>▶La tua {{W|Temperatura}} misura quanto sei caldo o freddo. Essere troppo freddo può ridurre la tua Rapidità e impedirti di compiere azioni fisiche. Essere troppo caldo può farti prendere fuoco e causarti danni ogni turno.</helpText>
+    <helpText>▶La tua {{W|Temperatura}} misura il livello di calore o di freddo. Stare troppo al freddo può ridurre la Rapidità e impedire azioni fisiche. Stare troppo al caldo può far prendere fuoco e causare danni ogni turno.</helpText>
   </statistic>
   <statistic Name="AcidResistance">
     <displayName>▶resistenza all'acido</displayName>
@@ -142,7 +142,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <shortName>▶CR</shortName>
     <shortTitle>▶CR</shortTitle>
     <narrationName>▶resistenza al freddo</narrationName>
-    <helpText>▶La tua {{W|Resist. al Freddo}} determina quanti danni da freddo assorbi e quanto sei isolato dagli effetti che riducono la tua temperatura. A 100, sei immune ai danni da freddo e la tua temperatura non può essere ridotta.</helpText>
+    <helpText>▶La tua {{W|Resist. al Freddo}} determina quanti danni da freddo assorbi e il grado di isolamento dagli effetti che riducono la temperatura. A 100, sei immune ai danni da freddo e la temperatura non può essere ridotta.</helpText>
   </statistic>
   <statistic Name="ElectricResistance">
     <displayName>▶resistenza elettrica</displayName>
@@ -162,7 +162,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <shortName>▶HR</shortName>
     <shortTitle>▶HR</shortTitle>
     <narrationName>▶resistenza al calore</narrationName>
-    <helpText>▶La tua {{W|Resist. al Calore}} determina quanti danni da calore assorbi e quanto sei isolato dagli effetti che aumentano la tua temperatura. A 100, sei immune ai danni da calore e la tua temperatura non può essere aumentata.</helpText>
+    <helpText>▶La tua {{W|Resist. al Calore}} determina quanti danni da calore assorbi e il grado di isolamento dagli effetti che aumentano la temperatura. A 100, sei immune ai danni da calore e la temperatura non può essere aumentata.</helpText>
   </statistic>
   <statistic Name="Hitpoints">
     <displayName>▶punti vita</displayName>
