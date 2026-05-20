@@ -478,56 +478,56 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <part Name="Description" Short="▶sultan_wall" />
   </object>
   <object Name="SultanWall_Period1" Load="Merge">
-    <part Name="Render" DisplayName="▶carved stone from the sultanate of =sultan:1=" />
-    <part Name="Description" Short="▶Gigantic, old stone was stacked, knapped, and carved in long arcs to the style of the day in the time of =sultan:1=. Since then, the project has accrued collaborators, and their signatures are writ everywhere: here, the lacuna of a vandal's edit; there, the soft strokes of time's brush." />
+    <part Name="Render" DisplayName="▶pietra intagliata del sultanato di =sultan:1=" />
+    <part Name="Description" Short="▶Pietra gigantesca e antica fu accatastata, scheggiata e intagliata in lunghi archi nello stile del tempo di =sultan:1=. Da allora il progetto ha accumulato collaboratori, e le loro firme sono scritte dappertutto: qui, la lacuna di un'opera vandalica; là, i tocchi lievi del pennello del Tempo." />
   </object>
   <object Name="SultanWall_Period2" Load="Merge">
-    <part Name="Render" DisplayName="▶carved stone from the sultanate of =sultan:2=" />
-    <part Name="Description" Short="▶Gigantic, old stone was stacked, knapped, and carved in long arcs to the style of the day in the time of =sultan:2=. Since then, the project has accrued collaborators, and their signatures are writ everywhere: here, the lacuna of a vandal's edit; there, the soft strokes of time's brush." />
+    <part Name="Render" DisplayName="▶pietra intagliata del sultanato di =sultan:2=" />
+    <part Name="Description" Short="▶Pietra gigantesca e antica fu accatastata, scheggiata e intagliata in lunghi archi nello stile del tempo di =sultan:2=. Da allora il progetto ha accumulato collaboratori, e le loro firme sono scritte dappertutto: qui, la lacuna di un'opera vandalica; là, i tocchi lievi del pennello del Tempo." />
   </object>
   <object Name="SultanWall_Period3" Load="Merge">
-    <part Name="Render" DisplayName="▶carved stone from the sultanate of =sultan:3=" />
-    <part Name="Description" Short="▶Gigantic, old stone was stacked, knapped, and carved in long arcs to the style of the day in the time of =sultan:3=. Since then, the project has accrued collaborators, and their signatures are writ everywhere: here, the lacuna of a vandal's edit; there, the soft strokes of time's brush." />
+    <part Name="Render" DisplayName="▶pietra intagliata del sultanato di =sultan:3=" />
+    <part Name="Description" Short="▶Pietra gigantesca e antica fu accatastata, scheggiata e intagliata in lunghi archi nello stile del tempo di =sultan:3=. Da allora il progetto ha accumulato collaboratori, e le loro firme sono scritte dappertutto: qui, la lacuna di un'opera vandalica; là, i tocchi lievi del pennello del Tempo." />
   </object>
   <object Name="SultanWall_Period4" Load="Merge">
-    <part Name="Render" DisplayName="▶carved stone from the sultanate of =sultan:4=" />
-    <part Name="Description" Short="▶Gigantic, old stone was stacked, knapped, and carved in long arcs to the style of the day in the time of =sultan:4=. Since then, the project has accrued collaborators, and their signatures are writ everywhere: here, the lacuna of a vandal's edit; there, the soft strokes of time's brush." />
+    <part Name="Render" DisplayName="▶pietra intagliata del sultanato di =sultan:4=" />
+    <part Name="Description" Short="▶Pietra gigantesca e antica fu accatastata, scheggiata e intagliata in lunghi archi nello stile del tempo di =sultan:4=. Da allora il progetto ha accumulato collaboratori, e le loro firme sono scritte dappertutto: qui, la lacuna di un'opera vandalica; là, i tocchi lievi del pennello del Tempo." />
   </object>
   <object Name="SultanWall_Period5" Load="Merge">
-    <part Name="Render" DisplayName="▶carved stone from the sultanate of =sultan:5=" />
-    <part Name="Description" Short="▶Gigantic, old stone was stacked, knapped, and carved in long arcs to the style of the day in the time of =sultan:5=. Since then, the project has accrued collaborators, and their signatures are writ everywhere: here, the lacuna of a vandal's edit; there, the soft strokes of time's brush." />
+    <part Name="Render" DisplayName="▶pietra intagliata del sultanato di =sultan:5=" />
+    <part Name="Description" Short="▶Pietra gigantesca e antica fu accatastata, scheggiata e intagliata in lunghi archi nello stile del tempo di =sultan:5=. Da allora il progetto ha accumulato collaboratori, e le loro firme sono scritte dappertutto: qui, la lacuna di un'opera vandalica; là, i tocchi lievi del pennello del Tempo." />
   </object>
   <object Name="SultanWall_Period6" Load="Merge">
-    <part Name="Render" DisplayName="▶carved stone from the sultanate of Resheph" />
-    <part Name="Description" Short="▶Gigantic, old stone was stacked, knapped, and carved in long arcs to the style of the day in the time of Resheph. Since then, the project has accrued collaborators, and their signatures are writ everywhere: here, the lacuna of a vandal's edit; there, the soft strokes of time's brush." />
+    <part Name="Render" DisplayName="▶pietra intagliata del sultanato di Resheph" />
+    <part Name="Description" Short="▶Pietra gigantesca e antica fu accatastata, scheggiata e intagliata in lunghi archi nello stile del tempo di Resheph. Da allora il progetto ha accumulato collaboratori, e le loro firme sono scritte dappertutto: qui, la lacuna di un'opera vandalica; là, i tocchi lievi del pennello del Tempo." />
   </object>
   <object Name="SultanWall_Ornate_Period5" Load="Merge">
-    <part Name="Render" DisplayName="▶carved stone from the sultanate of =sultan:5=" />
-    <part Name="Description" Short="▶Gigantic, old stone was stacked, knapped, and carved in long arcs to the style of the day in the time of =sultan:5=. Since then, the project has accrued collaborators, and their signatures are writ everywhere: here, the lacuna of a vandal's edit; there, the soft strokes of time's brush." />
+    <part Name="Render" DisplayName="▶pietra intagliata del sultanato di =sultan:5=" />
+    <part Name="Description" Short="▶Pietra gigantesca e antica fu accatastata, scheggiata e intagliata in lunghi archi nello stile del tempo di =sultan:5=. Da allora il progetto ha accumulato collaboratori, e le loro firme sono scritte dappertutto: qui, la lacuna di un'opera vandalica; là, i tocchi lievi del pennello del Tempo." />
   </object>
   <object Name="InnerSultanWall_Period1" Load="Merge">
-    <part Name="Render" DisplayName="▶gilded marble from the sultanate of =sultan:1=" />
-    <part Name="Description" Short="▶Precious stone was dragged from the reaches of the dreaming earth, stacked in cyclopean designs, and carved to the splendor of a thousand blooming florets. Moistureless air preserves the gilding, but time has softed its edges." />
+    <part Name="Render" DisplayName="▶marmo dorato del sultanato di =sultan:1=" />
+    <part Name="Description" Short="▶Pietra preziosa fu trascinata dai recessi della terra sognante, accatastata in disegni ciclopici e intagliata fino allo splendore di mille fiorellini in fiore. L'aria priva di umidità preserva la doratura, ma il Tempo ne ha ammorbidito i bordi." />
   </object>
   <object Name="InnerSultanWall_Period2" Load="Merge">
-    <part Name="Render" DisplayName="▶gilded marble from the sultanate of =sultan:2=" />
-    <part Name="Description" Short="▶Precious stone was dragged from the reaches of the dreaming earth, stacked in cyclopean designs, and carved to the splendor of a thousand blooming florets. Moistureless air preserves the gilding, but time has softed its edges." />
+    <part Name="Render" DisplayName="▶marmo dorato del sultanato di =sultan:2=" />
+    <part Name="Description" Short="▶Pietra preziosa fu trascinata dai recessi della terra sognante, accatastata in disegni ciclopici e intagliata fino allo splendore di mille fiorellini in fiore. L'aria priva di umidità preserva la doratura, ma il Tempo ne ha ammorbidito i bordi." />
   </object>
   <object Name="InnerSultanWall_Period3" Load="Merge">
-    <part Name="Render" DisplayName="▶gilded marble from the sultanate of =sultan:3=" />
-    <part Name="Description" Short="▶Precious stone was dragged from the reaches of the dreaming earth, stacked in cyclopean designs, and carved to the splendor of a thousand blooming florets. Moistureless air preserves the gilding, but time has softed its edges." />
+    <part Name="Render" DisplayName="▶marmo dorato del sultanato di =sultan:3=" />
+    <part Name="Description" Short="▶Pietra preziosa fu trascinata dai recessi della terra sognante, accatastata in disegni ciclopici e intagliata fino allo splendore di mille fiorellini in fiore. L'aria priva di umidità preserva la doratura, ma il Tempo ne ha ammorbidito i bordi." />
   </object>
   <object Name="InnerSultanWall_Period4" Load="Merge">
-    <part Name="Render" DisplayName="▶gilded marble from the sultanate of =sultan:4=" />
-    <part Name="Description" Short="▶Precious stone was dragged from the reaches of the dreaming earth, stacked in cyclopean designs, and carved to the splendor of a thousand blooming florets. Moistureless air preserves the gilding, but time has softed its edges." />
+    <part Name="Render" DisplayName="▶marmo dorato del sultanato di =sultan:4=" />
+    <part Name="Description" Short="▶Pietra preziosa fu trascinata dai recessi della terra sognante, accatastata in disegni ciclopici e intagliata fino allo splendore di mille fiorellini in fiore. L'aria priva di umidità preserva la doratura, ma il Tempo ne ha ammorbidito i bordi." />
   </object>
   <object Name="InnerSultanWall_Period5" Load="Merge">
-    <part Name="Render" DisplayName="▶gilded marble from the sultanate of =sultan:5=" />
-    <part Name="Description" Short="▶Precious stone was dragged from the reaches of the dreaming earth, stacked in cyclopean designs, and carved to the splendor of a thousand blooming florets. Moistureless air preserves the gilding, but time has softed its edges." />
+    <part Name="Render" DisplayName="▶marmo dorato del sultanato di =sultan:5=" />
+    <part Name="Description" Short="▶Pietra preziosa fu trascinata dai recessi della terra sognante, accatastata in disegni ciclopici e intagliata fino allo splendore di mille fiorellini in fiore. L'aria priva di umidità preserva la doratura, ma il Tempo ne ha ammorbidito i bordi." />
   </object>
   <object Name="InnerSultanWall_Period6" Load="Merge">
-    <part Name="Render" DisplayName="▶gilded marble from the sultanate of Resheph" />
-    <part Name="Description" Short="▶Drapery flows are frozen in marble around a rondure in high relief. The gilded walls of imperium are baroque, but they're still more modest than the gilding of the earlier sultans." />
+    <part Name="Render" DisplayName="▶marmo dorato del sultanato di Resheph" />
+    <part Name="Description" Short="▶Flussi di panneggio sono congelati nel marmo attorno a un tondo in alto rilievo. Le mura dorate dell'Imperium sono barocche, ma rimangono più sobrie delle dorature dei sultani precedenti." />
   </object>
   <object Name="BaseMuralWall" Load="Merge">
     <part Name="Description" Short="▶sultan_wall" />

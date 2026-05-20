@@ -65,9 +65,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
           </description>
       <leveltext>▶
             <p><gametext>=weapon.Name=</gametext> penetrazione vs. muri: <stat Name="WallPenetration" /></p>
-            <p><gametext>=weapon.Name|pluralize=</gametext> distruggono i muri dopo <stat Name="WallHits" Unit="colpo penetrante" />.</p>
+            <p>Con <gametext>=weapon.Name=</gametext> si distruggono i muri dopo <stat Name="WallHits" Unit="colpo penetrante" />.</p>
             <switch Name="PrereleaseContent"><case Value="true"><p>Può scavare passaggi verso l'alto o il basso quando fuori dal combattimento</p></case></switch>
-            <p><gametext>=weapon.Name|pluralize= are also a =weaponClass.name= class natural weapon that deal <stat Name="Damage" /> base damage to non-walls.</gametext></p>
+            <p><gametext>=weapon.Name=</gametext> rientra nella categoria di arma naturale <gametext>=weaponClass.name=</gametext> e infligge <stat Name="Damage" /> danni base a entità non-muro.</p>
           </leveltext>
     </mutation>
     <mutation Name="Carapace" DisplayName="▶Carapace" BearerDescription="▶i corazzati">
@@ -174,7 +174,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     </mutation>
     <mutation Name="Horns" DisplayName="▶Corna" BearerDescription="▶i cornuti">
       <description>▶
-            <p><gametext>=horns.A.name.or.plural= =horns.verb:jut= out of your head.</gametext></p>
+            <p>Dalla tua testa sporgono <gametext>=horns.a.name.or.plural=</gametext>.</p>
           </description>
       <leveltext>▶
             <p>20% di possibilità in un attacco mischia di incornare il tuo avversario</p>
@@ -185,7 +185,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
               <case Value="LevelUp"><p>{{rules|Aumentata difficoltà del tiro salvezza sanguinamento}}</p></case>
               <default><p>Gli attacchi con le corna possono causare sanguinamento</p></default>
             </switch>
-            <p><gametext>=horns.Name= =horns.verb:are= a short-blade class natural weapon.</gametext></p>
+            <p><gametext>=horns.Name=</gametext> rientra nella categoria di arma naturale lama-corta.</p>
             <p>+<stat Name="AV" /> VA</p>
             <p>Non puoi indossare elmetti</p>
             <p><gametext>+100 reputazione con {{w|=faction:Antelopes=}} e {{w|=faction:Goatfolk=}}</gametext></p>

@@ -156,12 +156,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
       <text>▶Torna a Grit Gate e parla con Barathrum.</text>
     </step>
   </quest>
-  <quest ID="Petals on the Wind" Name="▶Petali nel Vento" Accomplishment="▶Su richiesta di un hindren paria, hai viaggiato al villaggio nascosto di Bey Lah per investigare un mistero." Hagiograph="▶Il benevolo =name= accettò di intromettersi negli affari del prato su richiesta di un paria deerfolk. Il sultano regna con gentilezza d'animo!" Gospel="▶A =spice:time.partsOfDay.!random= sotto un =spice:commonPhrases.strange.!random.article= cielo di prato, gli hindren di Bey Lah videro sull'orizzonte un'immagine che sembrava un grande specchio. Era =name=, e una volta che =player.subjective= arrivò, gli hindren gli costruirono un monumento e da allora in poi chiamarono =player.objective= il Kendren dello Specchio.">
+  <quest ID="Petals on the Wind" Name="▶Petali nel Vento" Accomplishment="▶Su richiesta di un hindren paria, hai viaggiato al villaggio nascosto di Bey Lah per investigare un mistero." Hagiograph="▶Il benevolo =name= accettò di intromettersi negli affari del prato su richiesta di un paria deerfolk. Il sultano regna con gentilezza d'animo!" Gospel="▶A =spice:time.partsOfDay.!random= sotto un =spice:commonPhrases.strange.!random.article= cielo di prato, gli hindren di Bey Lah videro sull'orizzonte un'immagine che sembrava un grande specchio. Era =name=, e una volta che =player.subjective= arrivò, gli hindren costruirono un monumento a =player.objective= e da allora in poi chiamarono =player.objective= Kendren dello Specchio.">
     <step ID="Investigate Bey Lah" Name="▶Investiga Bey Lah">
       <text>▶Viaggia al villaggio nascosto di Bey Lah e investiga i problemi presenti.</text>
     </step>
   </quest>
-  <quest ID="Find Eskhind" Name="▶Trova Eskhind" Accomplishment="▶Hai trovato la hindren paria Eskhind e le sue sorelle all'interno di un albero cavo." Hagiograph="▶Ricordate! =name= ammonì il paria Eskhind per essere fuggita dal suo destino. Da allora in poi fu conosciuta come Eskhind la Mite." Gospel="▶Nel mese di =month= del =year=, =name= fu sfidato/a dall'accusata Eskhind a un duello per la posizione del cimelio hindren Kindrish. =name= vinse e ammonì Eskhind a tornare a Bey Lah.">
+  <quest ID="Find Eskhind" Name="▶Trova Eskhind" Accomplishment="▶Hai trovato la hindren paria Eskhind e le sue sorelle all'interno di un albero cavo." Hagiograph="▶Ricordate! =name= ammonì il paria Eskhind per essere fuggita dal suo destino. Da allora in poi fu conosciuta come Eskhind la Mite." Gospel="▶Nel mese di =month= del =year=, Eskhind sfidò =name= a un duello per la posizione del cimelio hindren Kindrish. =name= vinse e ammonì Eskhind a tornare a Bey Lah.">
     <step ID="Find Eskhind" Name="▶Trova Eskhind">
       <text>▶Trova Eskhind e recupera Kindrish.</text>
     </step>
@@ -246,7 +246,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
       <text>▶Una volta che gli slynth sono arrivati alla loro nuova casa, parla con Thah all'hydropon.</text>
     </step>
   </quest>
-  <quest ID="If, Then, Else" Name="▶Se, Allora, Altrimenti" Accomplishment="▶Hai aiutato Chavvah, l'Albero della Vita, a completare il rituale di -elsing e a recidere per sempre uno dei suoi chime-entità." Hagiograph="▶Bellezza nella sottrazione! Il Potatore =name= tagliò l'Albero della Vita in una forma più estetica." Gospel="▶Agendo in accordo con le molte volontà dell'Albero della Vita, =name= portò una pietra di transito al luminoso Morbido sotto il tronco di Chavvah. Là =player.subjective= eseguì un rituale segreto e tornò in superficie per sempre trasformato.">
+  <quest ID="If, Then, Else" Name="▶Se, Allora, Altrimenti" Accomplishment="▶Hai aiutato Chavvah, l'Albero della Vita, a completare il rituale di -elsing e a recidere per sempre uno dei suoi chime-entità." Hagiograph="▶Bellezza nella sottrazione! Il Potatore =name= tagliò l'Albero della Vita in una forma più estetica." Gospel="▶Agendo in accordo con le molte volontà dell'Albero della Vita, =name= portò una pietra di transito al luminoso Morbido sotto il tronco di Chavvah. Là =player.subjective= eseguì un rituale segreto e tornò in superficie irriconoscibile, recando dentro di sé un cambiamento eterno.">
     <step ID="Gather Tau's Chime" Name="▶Raccogli il Chime di Tau">
       <text>▶Recupera il chime di Tau dal suo ramo nel keter.</text>
     </step>

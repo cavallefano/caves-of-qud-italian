@@ -159,7 +159,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <part Name="AccomplishmentOnDrink">
       <accomplishment>▶Inspiegabilmente, hai bevuto della lava.</accomplishment>
       <muralText>▶Per ragioni custodite dalla sfinge dell'esperienza soggettiva, =name= bevve il tè proibito.</muralText>
-      <gospelText>▶Mentre viaggiava attraverso =player.zone.name=, =name= si fermò in una taverna a =landmark.nearest=. Lì =player.subjective= perse una scommessa e con imbarazzo bevve un sorso di lava. Miracolosamente, =player.subjective= lasciò la taverna illeso.</gospelText>
+      <gospelText>▶Mentre viaggiava attraverso =player.zone.name=, =name= si fermò in una taverna a =landmark.nearest=. Lì =player.subjective= perse una scommessa e con imbarazzo bevve un sorso di lava. Miracolosamente, =player.subjective= lasciò la taverna incolume.</gospelText>
     </part>
     <freezeObject Name="SmallBoulder">
       <verb>▶solidificare</verb>
@@ -301,9 +301,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
 
         ▶La tua Rapidità aumenta permanentemente di {{rules|=boost=}}.
       </boostedMessage>
-      <accomplishmentText>▶Hai bevuto la crema luminosa della Barriera Palladio e sei stato accelerato.</accomplishmentText>
+      <accomplishmentText>▶Hai bevuto la crema luminosa della Barriera Palladio e la tua velocità è aumentata.</accomplishmentText>
       <muralText>▶Guarda =player.name= spaccare le ossa delle poleis e berne il midollo! Sii accelerato, nostro Saad, dalla linfa civica!</muralText>
-      <gospelText>▶Mentre viaggiava attraverso =terrain.t=, =player.name= si fermò in una taverna a =landmark.nearest=. Lì =player.subjective= vinse una scommessa e trionfalmente bevve un sorso di sunslag. =player.Subjective= =player.verb:were= accelerato e lasciò la taverna a un ritmo ineguagliabile.</gospelText>
+      <gospelText>▶Mentre viaggiava attraverso =terrain.t=, =player.name= si fermò in una taverna a =landmark.nearest=. Lì =player.subjective= vinse una scommessa e trionfalmente bevve un sorso di sunslag. =player.Subjective= guadagnò nuova velocità e lasciò la taverna a un ritmo ineguagliabile.</gospelText>
     </part>
   </liquid>
   <liquid Name="Water">

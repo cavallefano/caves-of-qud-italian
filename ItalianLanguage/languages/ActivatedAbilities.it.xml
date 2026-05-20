@@ -49,7 +49,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <description>▶
         <switch Name="BatchSize">
           <case Value="1"><p><gametext>Tu =fabricateVerb= =sample.a.name:single:asIfKnown= da =fabricateSource=.</gametext></p></case>
-          <default><p><gametext>Tu =fabricateVerb= =sample.name:single:asIfKnown|pluralize= da =fabricateSource=.</gametext></p></default>
+          <default><p><gametext>Tu =fabricateVerb= =sample.name:single:asIfKnown= da =fabricateSource=.</gametext></p></default>
         </switch>
         <br />
         <statline Name="BatchSize" DisplayName="Dimensione del lotto" />
