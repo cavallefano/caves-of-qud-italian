@@ -3793,7 +3793,7 @@
       "groupMurdered_By=": [
         "cadde in sacrificio",
         "trovò la morte sul rogo",
-        "scomparve sepolto vivo",
+        "scomparve sottoterra",
         "finì a pezzi",
         "scomparve come una mummia",
         "perse la testa"
@@ -3950,8 +3950,8 @@
       "priestAdj=": [
         "di spirito pio",
         "di grande devozione",
-        "eretico",
-        "timorato di dio",
+        "di fede eretica",
+        "nel timore di dio",
         "morale",
         "da santo",
         "di tendenze scismatiche",
@@ -4571,14 +4571,14 @@
         "Qui Giace=maybeFamilyCognomen|spaceBefore=",
         "All'Interno Giace=maybeFamilyCognomen|spaceBefore=",
         "All'Interno Riposa=maybeFamilyCognomen|spaceBefore=",
-        "Qui Riparato sotto Gjaus è=maybeFamilyCognomen|spaceBefore="
+        "Qui al riparo di Gjaus è=maybeFamilyCognomen|spaceBefore="
       ],
       "cryptIntroPlural=": [
         "Qui Riposano=maybeFamilyCognomen|spaceBefore=",
         "Qui Giacciono=maybeFamilyCognomen|spaceBefore=",
         "All'Interno Giacciono=maybeFamilyCognomen|spaceBefore=",
         "All'Interno Riposano=maybeFamilyCognomen|spaceBefore=",
-        "Qui Riparati sotto Gjaus sono=maybeFamilyCognomen|spaceBefore="
+        "Qui al riparo di Gjaus sono=maybeFamilyCognomen|spaceBefore="
       ],
       "cryptPlaque": {
         "familyTitleSingular=": [
@@ -4664,8 +4664,8 @@
         "morì per cause =spice:adjectives.!random="
       ],
       "furnitureDeath=": [
-        "schiacciato da =furnitureName-an=",
-        "intrappolato dentro =furnitureName-an=",
+        "soccombette sotto =furnitureName-an=",
+        "non riuscì a uscire da =furnitureName-an=",
         "ha incastrato =their= =bodyPartName= =spice:instancesOf.furnitureStuckPreposition.!random= =furnitureName-an="
       ],
       "martyrDeath=": [
@@ -4706,7 +4706,7 @@
         "Precipitò da una scogliera per mano di =faction.the.name=",
         "Scomparve sotto terra per mano di =faction.the.name=",
         "Cadde per rappresaglia dopo aver rubato da =faction.the.name=",
-        "Perì trafitto per rappresaglia dopo aver rubato da =faction.the.name=",
+        "Perì per rappresaglia dopo aver rubato da =faction.the.name=",
         "Cadde a colpi d'arma per rappresaglia dopo aver rubato da =faction.the.name=",
         "Finì in pentola, a cura di =faction.the.name=",
         "Finì come una mummia, a opera di =faction.the.name=",
@@ -4756,7 +4756,7 @@
         "Trovò la morte sul rogo per aver diffuso =book.name:asIfKnown|strip="
       ],
       "bookDeath2=": [
-        "Divenne ossessionato da =book.name:asIfKnown|strip= e dimenticò di mangiare"
+        "Si perse in =book.name:asIfKnown|strip= e dimenticò di mangiare"
       ],
       "lightDeath=": [
         "Finì tra le fiamme di =light.a.name|strip=",
@@ -4769,8 +4769,8 @@
         "[x3]Si addormentò su =light.a.name:asIfKnown|strip="
       ],
       "liquidDeath=": [
-        "Bevve da =liquid.name:includeAdjunctNoun|strip= avvelenato",
-        "[x3]Bevve da =liquid.name:asIfKnown:includeAdjunctNoun|strip= avvelenato"
+        "Bevve da =liquid.name:includeAdjunctNoun|strip=, bevendo veleno",
+        "[x3]Bevve da =liquid.name:asIfKnown:includeAdjunctNoun|strip=, bevendo veleno"
       ],
       "apeDeath=": [
         "Fece troppi versi beffardi verso =ape.a.name:withTitles|strip=",
@@ -8470,14 +8470,14 @@
           "Saltdunes": {
             "over=": [
               "sopra le pianure",
-              "sotto raffiche di sale avvelenato",
+              "sotto raffiche di sale, bevendo veleno",
               "sepolto sotto le dune a mezzaluna"
             ]
           },
           "Tremblezone": {
             "over=": [
               "sopra le pianure",
-              "sotto raffiche di sale avvelenato",
+              "sotto raffiche di sale, bevendo veleno",
               "sepolto sotto le dune a mezzaluna"
             ]
           },
