@@ -210,7 +210,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
       <text>▶Scegli come applicare al meglio il dispositivo repulsivo.</text>
     </step>
   </quest>
-  <quest ID="Tomb of the Eaters" Name="▶Tomba degli Eaters" Accomplishment="▶Sei tornato dalla Tomba degli Eaters dopo aver disabilitato con successo il campo magnetico dello Spindle.">
+  <quest ID="Tomb of the Eaters" Name="▶Tomba degli Eaters" Accomplishment="▶Hai fatto ritorno dalla Tomba degli Eaters dopo aver disabilitato con successo il campo magnetico dello Spindle.">
     <step ID="Recover the Mark of Death" Name="▶Recupera il Marchio della Morte">
       <text>▶Recupera il sigillo perduto usato dagli Eaters per contrassegnare i loro morti.</text>
     </step>

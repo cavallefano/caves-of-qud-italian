@@ -2437,7 +2437,7 @@
       "sultanClone=": [
         "un clone di =spice.entity:name=",
         "un simulacro di =spice.entity:name=",
-        "il gemello di =spice.entity:name="
+        "il sosia di =spice.entity:name="
       ],
       "ghost=": [
         "fantasma",
@@ -3464,7 +3464,7 @@
       ],
       "backToLife=": [
         "=spice.entity:name= aveva simulato la propria morte =^:fakedDeath.!random=",
-        "=spice:commonPhrases.sultanClone.!random= era stato quello che era morto",
+        "la morte aveva trovato =spice:commonPhrases.sultanClone.!random=, non =spice.entity:name=",
         "la vita di =spice.entity:name= era stata segretamente salvata =^:lifeSaveReasons.!random="
       ],
       "fakedDeath=": [
@@ -3696,7 +3696,7 @@
       "ifYouWouldDoTheSame=": [
         "se tu volessi fare lo stesso",
         "se anche tu lo facessi",
-        "se lo facessi tu stesso"
+        "se lo facessi da te"
       ],
       "willYou=": [
         "lo farai",
@@ -3964,7 +3964,7 @@
         "di natura sacra",
         "oggetto di deificazione",
         "regale",
-        "degno di un sovrano",
+        "all'altezza di un sovrano",
         "per adozione"
       ],
       "warriorIdeal=": [
@@ -5173,7 +5173,7 @@
             "=spice:quests.FindaSpecificItem.personal.intro.!random="
           ],
           "cameToOurVillage=": [
-            "=spice:personNouns.!random= =spice:commonPhrases.traveling.!random= è giunto al nostro villaggio l'altro giorno"
+            "=spice:personNouns.!random= =spice:commonPhrases.traveling.!random= ha raggiunto il nostro villaggio l'altro giorno"
           ],
           "spokeOfPlace=": [
             "nel condividere un pasto, parlò di un luogo =spice:commonPhrases.interesting.!random=, =siteName=",
