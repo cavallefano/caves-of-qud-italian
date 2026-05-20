@@ -913,7 +913,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
     <part Name="Description" Short="▶Una Y ardente di legno essiccato e ferro a coppa illumina i domicili." />
   </object>
   <object Name="Mechanical Golem" Load="Merge">
-    <part Name="Description" Short="▶Metalli di scarto da oltre la tavola degli elementi sono saldati insieme in scultura dei tratti mitici: =body.features=. Vecchia zuppa e macchie di =catalyst= macchiano il suo torso arrugginito, e nella luce fumante la sua posa evoca la presenza di un =atzmus.creature= morente. Arti di ferro furono battuti alla forma di =armament.skill.snippet=, e al centro della massa pende il sigillo spezzato di =hamsa.an=." />
+    <part Name="Description" Short="▶Metalli di scarto da oltre la tavola degli elementi sono saldati insieme in scultura dei tratti mitici: =body.features=. Vecchia zuppa e macchie di =catalyst= macchiano il suo torso arrugginito, e nella luce fumante la sua posa evoca la presenza di =atzmus.creature= in punto di morte. Arti di ferro furono battuti alla forma di =armament.skill.snippet=, e al centro della massa pende il sigillo spezzato di =hamsa.an=." />
     <part Name="Interactable" Action="▶entrare" Message="▶=object.The.name= è ben troppo vecchio e arrugginito per entrarci." />
     <part Name="ChargeSink" NameForStatus="▶PrimoMotore" />
   </object>
