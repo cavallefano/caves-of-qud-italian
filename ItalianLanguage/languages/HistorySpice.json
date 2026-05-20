@@ -2815,11 +2815,11 @@
         "maniere"
       ],
       "composed=": [
-        "compose",
-        "inventò",
-        "creò",
-        "immaginò",
-        "consacrò"
+        "composto",
+        "inventato",
+        "creato",
+        "immaginato",
+        "consacrato"
       ],
       "rituals=": [
         "riti",
@@ -3691,7 +3691,7 @@
         "hai sentito parlare di",
         "sei a conoscenza di",
         "hai familiarità con",
-        "ti è stato presentato"
+        "sei al corrente di"
       ],
       "ifYouWouldDoTheSame=": [
         "se tu volessi fare lo stesso",
@@ -5141,7 +5141,7 @@
           "itemAtPlace=": [
             "c'è =item.a.name= nelle vicinanze di =deliveryTarget|colorSafe=",
             "=deliveryTarget|colorSafe= ospita =item.a.name=",
-            "=item.a.name= =item.verb:have= è arrivato a =deliveryTarget|colorSafe="
+            "=item.a.name= si trova a =deliveryTarget|colorSafe="
           ],
           "iVisited=": [
             "ho =spice:commonPhrases.visited.!random= =deliveryTarget|colorSafe= e ho =spice:commonPhrases.saw.!random= =item.a.name="
