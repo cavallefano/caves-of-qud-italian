@@ -2170,15 +2170,15 @@
         "si impadronì dello scettro dorato"
       ],
       "killed=": [
-        "ucciso",
-        "assassinato",
-        "squartato",
-        "esiliato",
-        "imprigionato",
-        "lanciato in orbita",
-        "sepolto nel profondo della terra",
-        "intrappolato tra =spice:elements.entity@elements[random].nouns.!random=",
-        "processato ma graziato"
+        "trovò la morte",
+        "cadde per mano altrui",
+        "finì a pezzi",
+        "andò in esilio",
+        "finì in prigione",
+        "finì in orbita",
+        "scomparve nelle profondità della terra",
+        "perì tra =spice:elements.entity@elements[random].nouns.!random=",
+        "affrontò il processo e ottenne la grazia"
       ],
       "pretender=": [
         "pretendente",
@@ -3791,15 +3791,15 @@
         "=^:groupMurdered_NotBy.!random="
       ],
       "groupMurdered_By=": [
-        "sacrificato",
-        "arso sul rogo",
-        "sepolto vivo",
-        "squartato",
-        "mummificato",
-        "decapitato"
+        "cadde in sacrificio",
+        "trovò la morte sul rogo",
+        "scomparve sepolto vivo",
+        "finì a pezzi",
+        "finì mummificato",
+        "perse la testa"
       ],
       "groupMurdered_NotBy=": [
-        "ucciso dopo aver cucinato un pasto rancido per",
+        "trovò la morte dopo aver cucinato un pasto rancido per",
         "=^:murderedSimple.!random= per ritorsione al furto commesso a danno di"
       ],
       "deadlyLiquids=": [
