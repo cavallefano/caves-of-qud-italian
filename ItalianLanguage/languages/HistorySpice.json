@@ -984,7 +984,7 @@
         ],
         "studying": "studio",
         "foundingVerbTombInscription=": [
-          "studiare come =var= possa essere usato per =activity="
+          "studiare l'utilizzo di =var= per =activity="
         ]
       },
       "scribe": {
@@ -1002,7 +1002,7 @@
         ],
         "studying": "scrittura di cronologie su",
         "foundingVerbTombInscription=": [
-          "scrivere cronologie su come =var= viene usato per =activity="
+          "scrivere cronologie sull'utilizzo di =var= per =activity="
         ]
       },
       "philosopher": {
@@ -1038,7 +1038,7 @@
         ],
         "studying": "misurazione di",
         "foundingVerbTombInscription=": [
-          "sperimentare come =var= possa essere usato per =activity="
+          "sperimentare l'utilizzo di =var= per =activity="
         ]
       },
       "historian": {
@@ -1093,7 +1093,7 @@
         ],
         "studying": "scavo di antichi",
         "foundingVerbTombInscription=": [
-          "scavare antichi =var= usati per =activity="
+          "scavare reperti di =var= per =activity="
         ]
       },
       "jeweler": {
@@ -1201,7 +1201,7 @@
         ],
         "studying": "accaparramento del bottino di",
         "foundingVerbTombInscription=": [
-          "accumulare =var= recuperati per =activity="
+          "accumulare scorte di =var= per =activity="
         ]
       },
       "gladiator": {
@@ -1324,10 +1324,10 @@
       "=spice:elements.!random.adjectives.!random=",
       "=spice:elements.!random.adjectives.!random=",
       "=spice:commonPhrases.strange.!random=",
-      "=spice:commonPhrases.liberated.!random=",
       "=spice:commonPhrases.rescued.!random=",
       "=spice:commonPhrases.wrapped.!random=",
-      "=spice:commonPhrases.crowned.!random=",
+      "di animo nobile",
+      "di grande vigore",
       "=spice:commonPhrases.bygone.!random=",
       "=spice:commonPhrases.stamped.!random=",
       "=spice:commonPhrases.eminent.!random=",
@@ -2334,19 +2334,19 @@
       "cult=": [
         "culto",
         "ordine",
-        "società",
-        "chiesa",
-        "gente",
-        "prole",
-        "famiglia",
-        "stirpe",
+        "sodalizio",
+        "concilio",
+        "nucleo",
+        "seguito",
+        "casato",
+        "lignaggio",
         "popolo",
         "clan",
         "gregge",
-        "setta",
-        "tribù",
-        "cricca",
-        "orda"
+        "movimento",
+        "ceppo",
+        "circolo",
+        "sciame"
       ],
       "family=": [
         "famiglia",
@@ -3855,7 +3855,7 @@
         "senza membra",
         "sotto un peso devastante",
         "dalla forma appiattita",
-        "privo di estremità",
+        "senza estremità",
         "con ferite passanti"
       ],
       "sandOrSalt=": [
