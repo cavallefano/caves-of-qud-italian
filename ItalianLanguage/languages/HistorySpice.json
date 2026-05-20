@@ -1972,7 +1972,7 @@
       ],
       "blessed=": [
         "oggetto di benedizione",
-        "degno di esaltazione",
+        "meritevole di esaltazione",
         "di natura sacra"
       ],
       "betrothed=": [
@@ -1992,7 +1992,7 @@
         "benedizione"
       ],
       "historic=": [
-        "storico",
+        "memorabile",
         "celebre",
         "influente",
         "illustre",
@@ -2005,9 +2005,9 @@
         "astante"
       ],
       "noble=": [
-        "nobile",
+        "nobili",
         "di grande virtù",
-        "onorevole"
+        "onorevoli"
       ],
       "corrupt=": [
         "dalla natura corrotta",
@@ -2032,15 +2032,15 @@
         "scoperto"
       ],
       "inspired=": [
-        "ispirato",
-        "mosso",
-        "sollecitato"
+        "prendendo ispirazione",
+        "traendo spunto",
+        "trovando ispirazione"
       ],
       "prized=": [
-        "prezioso",
-        "caro",
-        "amato",
-        "tesoro"
+        "di gran pregio",
+        "di grande valore",
+        "di inestimabile valore",
+        "di grande rarità"
       ],
       "demonstrate=": [
         "dimostrare",
@@ -2050,30 +2050,30 @@
         "evidenziare"
       ],
       "conquered=": [
-        "conquistato",
-        "annesso",
-        "scoperto",
-        "assoggettato"
+        "conquistò",
+        "annesse",
+        "scoprì",
+        "assoggettò"
       ],
       "tamed=": [
-        "addomesticato",
-        "pacificato",
-        "domato",
-        "ammansito",
-        "ridotto all'obbedienza"
+        "addomesticò",
+        "pacificò",
+        "domò",
+        "ammansì",
+        "ridusse all'obbedienza"
       ],
       "wild=": [
-        "selvaggio",
-        "indomito",
-        "ferino",
-        "barbaro",
-        "primitivo"
+        "selvaggi",
+        "indomiti",
+        "ferini",
+        "barbari",
+        "primitivi"
       ],
       "humble=": [
-        "umile",
-        "di carattere tranquillo",
-        "di modi modesti",
-        "mite"
+        "umili",
+        "tranquilli",
+        "modesti",
+        "miti"
       ],
       "settled=": [
         "si insediò",
@@ -2194,13 +2194,13 @@
         "inquietante"
       ],
       "slaughtered=": [
-        "massacrato",
-        "perseguitato"
+        "massacrò",
+        "perseguitò"
       ],
       "liberated=": [
-        "in libertà",
-        "lontano dalle catene",
-        "in salvo"
+        "liberò",
+        "liberò dalle catene",
+        "portò in salvo"
       ],
       "rescued=": [
         "in salvo",
@@ -2220,12 +2220,12 @@
         "di nomina ufficiale"
       ],
       "ravaged=": [
-        "devastato",
-        "imperversato in",
-        "saccheggiato",
-        "depredato",
-        "messo a soqquadro",
-        "ridotto in rovina"
+        "devastò",
+        "imperversò in",
+        "saccheggiò",
+        "depredò",
+        "mise a soqquadro",
+        "ridusse in rovina"
       ],
       "allThroughout=": [
         "in",
@@ -2392,7 +2392,7 @@
         "eminente",
         "di grande gloria",
         "celebre",
-        "degno di onore",
+        "di grande onore",
         "venerabile"
       ],
       "whileTraveling=": [
@@ -2698,16 +2698,16 @@
         "onore"
       ],
       "sacred=": [
-        "sacro",
-        "santo",
-        "divino",
-        "consacrato",
-        "angelico",
-        "venerato",
+        "di natura sacra",
+        "di santità inviolata",
+        "di natura divina",
+        "di grande sacralità",
+        "di grazia angelica",
+        "di venerazione",
         "di spirito divino",
-        "puro",
-        "benedetto",
-        "venerabile"
+        "di purezza assoluta",
+        "di benedizione",
+        "di gran venerazione"
       ],
       "wisdom=": [
         "saggezza",
@@ -3067,26 +3067,26 @@
         "ingiunzioni"
       ],
       "protection=": [
-        "protezione",
-        "sostegno",
-        "incoraggiamento",
-        "promozione",
-        "patronato"
+        "proteggevano",
+        "sostenevano",
+        "incoraggiavano",
+        "promuovevano",
+        "patrocinavano"
       ],
       "prohibited=": [
-        "vietato",
-        "proibito",
-        "fuorilegge"
+        "vietavano",
+        "proibivano",
+        "rendevano fuorilegge"
       ],
       "honored=": [
-        "onorato",
-        "celebrato",
-        "lodato",
-        "esaltato",
-        "consacrato",
-        "encomiato",
-        "venerato",
-        "glorificato"
+        "si onora",
+        "si celebra",
+        "si loda",
+        "si esalta",
+        "si consacra",
+        "si elogia",
+        "si venera",
+        "si glorifica"
       ],
       "mug=": [
         "boccale",
@@ -3211,9 +3211,9 @@
         "avversari"
       ],
       "thankful=": [
-        "riconoscente",
-        "grato",
-        "molto obbligato"
+        "riconoscenti",
+        "grati",
+        "molto obbligati"
       ],
       "reputable=": [
         "rispettabile",
@@ -3242,11 +3242,11 @@
         "fondazione"
       ],
       "vanquished=": [
-        "sconfitto",
-        "conquistato",
-        "sbaragliato",
-        "sottomesso",
-        "trionfato su"
+        "sconfisse",
+        "conquistò",
+        "sbaragliò",
+        "sottomise",
+        "trionfò su"
       ],
       "might=": [
         "forza",
@@ -3454,7 +3454,7 @@
       "disparaged=": [
         "con una spinta da una rupe",
         "vittima di umiliazione pubblica",
-        "destinato all'orbita",
+        "con destinazione verso l'orbita",
         "in trappola tra =spice:elements.!random.nounsPlural.!random="
       ],
       "stamped_VAR=": [
@@ -3795,7 +3795,7 @@
         "trovò la morte sul rogo",
         "scomparve sepolto vivo",
         "finì a pezzi",
-        "finì mummificato",
+        "scomparve come una mummia",
         "perse la testa"
       ],
       "groupMurdered_NotBy=": [
