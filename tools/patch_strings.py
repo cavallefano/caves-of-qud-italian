@@ -828,39 +828,52 @@ def attr_escape(s):
 def xml_unescape(s):
     return s.replace('&amp;', '&').replace('&lt;', '<').replace('&gt;', '>').replace('&quot;', '"').replace('&#10;', '\n').replace('&#xA;', '\n')
 
-def make_line(ctx, key, it_val, use_value_attr):
+def make_line(ctx, key, it_val, use_value_attr, extra_attrs=None):
     ctx_part   = f' Context="{attr_escape(ctx)}"' if ctx else ''
     key_esc    = attr_escape(key)
     it_val_esc = xml_escape(it_val)
+    extra_part = ''
+    if extra_attrs:
+        extra_part = ''.join(f' {k}="{attr_escape(v)}"' for k, v in extra_attrs.items())
     if use_value_attr or '\n' in it_val:
         val_encoded = ('▶' + it_val_esc).replace('\n', '&#10;')
-        return f'  <string{ctx_part} ID="{key_esc}" Value="{val_encoded}"/>\n'
+        return f'  <string{ctx_part} ID="{key_esc}"{extra_part} Value="{val_encoded}"/>\n'
     else:
-        return f'  <string{ctx_part} ID="{key_esc}">▶{it_val_esc}</string>\n'
+        return f'  <string{ctx_part} ID="{key_esc}"{extra_part}>▶{it_val_esc}</string>\n'
 
-# Parse source: ordered unique entries + whether they use Value attr
+EXTRA_ATTRS_TO_COPY = {'OrderAdjust'}
+
+# Parse source: ordered entries, dedup on (ID, Context) pairs
 src_root = ET.parse(SRC).getroot()
 src_entries = []
 src_seen = set()
 for el in src_root.iter():
     k = el.get('ID') or el.get('Id') or el.get('id')
-    if k and k not in src_seen:
-        src_seen.add(k)
+    if k:
         v_raw = el.text or el.get('Value') or ''
         ctx   = el.get('Context') or ''
-        uses_val_attr = (el.get('Value') is not None)
-        src_entries.append((k, v_raw, ctx, uses_val_attr))
+        pair  = (k, ctx)
+        if pair not in src_seen:
+            src_seen.add(pair)
+            uses_val_attr = (el.get('Value') is not None)
+            extra = {a: el.get(a) for a in EXTRA_ATTRS_TO_COPY if el.get(a) is not None}
+            src_entries.append((k, v_raw, ctx, uses_val_attr, extra))
 
-# Parse Italian: key → element
+# Parse Italian: (ID, Context) → element; also keep ID-only index as fallback
 it_root = ET.parse(IT).getroot()
-it_map = {}
+it_map  = {}   # (id, ctx) → (v_raw, uses_val_attr)
+it_map0 = {}   # id → first match, fallback when ctx changed
 for el in it_root.iter():
     k = el.get('ID') or el.get('Id') or el.get('id')
-    if k and k not in it_map:
+    if k:
         v_raw = el.text or el.get('Value') or ''
         ctx   = el.get('Context') or ''
         uses_val_attr = (el.get('Value') is not None)
-        it_map[k] = (v_raw, ctx, uses_val_attr)
+        pair = (k, ctx)
+        if pair not in it_map:
+            it_map[pair] = (v_raw, uses_val_attr)
+        if k not in it_map0:
+            it_map0[k] = (v_raw, uses_val_attr)
 
 # Build new Italian file
 lines = []
@@ -871,11 +884,17 @@ missing_count    = 0
 translated_count = 0
 copied_count     = 0
 
-for key, src_raw, ctx, uses_val_attr in src_entries:
-    if key in it_map:
-        it_raw, it_ctx, it_uses_val = it_map[key]
+for key, src_raw, ctx, uses_val_attr, extra in src_entries:
+    pair = (key, ctx)
+    if pair in it_map:
+        it_raw, it_uses_val = it_map[pair]
         it_val = strip_marker(it_raw)
-        lines.append(make_line(it_ctx or ctx, key, it_val, it_uses_val or uses_val_attr))
+        lines.append(make_line(ctx, key, it_val, it_uses_val or uses_val_attr, extra))
+    elif key in it_map0:
+        # Context changed in source — carry over Italian translation, use new ctx
+        it_raw, it_uses_val = it_map0[key]
+        it_val = strip_marker(it_raw)
+        lines.append(make_line(ctx, key, it_val, it_uses_val or uses_val_attr, extra))
     else:
         missing_count += 1
         src_val = strip_marker(src_raw)
@@ -885,7 +904,7 @@ for key, src_raw, ctx, uses_val_attr in src_entries:
         else:
             it_val = src_val  # untranslated placeholder
             copied_count += 1
-        lines.append(make_line(ctx, key, it_val, uses_val_attr))
+        lines.append(make_line(ctx, key, it_val, uses_val_attr, extra))
 
 lines.append('</strings>\n')
 

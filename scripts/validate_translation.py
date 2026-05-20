@@ -69,7 +69,8 @@ def compare_elements(en_elem, it_elem, file):
 
     en_attr_keys = set(en_elem.attrib.keys())
     it_attr_keys = set(it_elem.attrib.keys())
-    missing_attrs = en_attr_keys - it_attr_keys
+    # Ignore missing attrs that are empty-valued in source (e.g. Context="")
+    missing_attrs = {a for a in en_attr_keys - it_attr_keys if en_elem.get(a)}
     extra_attrs = it_attr_keys - en_attr_keys
     if missing_attrs:
         errors.append(
@@ -87,8 +88,11 @@ def compare_elements(en_elem, it_elem, file):
     for attr in KEY_ATTRS:
         en_val = en_elem.get(attr)
         it_val = it_elem.get(attr)
+        # Treat empty-string Context as equivalent to missing Context
+        en_norm = en_val or ''
+        it_norm = it_val or ''
         # Attributes starting with ▶ are display text (translatable), not keys
-        if en_val is not None and not en_val.startswith("▶") and en_val != it_val:
+        if en_norm and not en_norm.startswith("▶") and en_norm != it_norm:
             errors.append(
                 f"[Line {en_elem.sourceline}] "
                 f"Key attribute '{attr}' changed in {file}: "
@@ -137,7 +141,14 @@ def compare_elements(en_elem, it_elem, file):
 
     if len(en_children) != len(it_children):
         def _elem_key(e):
-            return tuple(e.get(a, "") for a in KEY_ATTRS)
+            # For Relics, Name uses "▶english,▶italian" format — normalize to first part only
+            attrs = []
+            for a in KEY_ATTRS:
+                v = e.get(a, "")
+                if a == "Name" and "," in v:
+                    v = v.split(",")[0]
+                attrs.append(v)
+            return tuple(attrs)
 
         en_keys = [_elem_key(c) for c in en_children]
         it_keys = [_elem_key(c) for c in it_children]
@@ -166,6 +177,12 @@ def compare_elements(en_elem, it_elem, file):
                     f"[Line {en_elem.sourceline}] "
                     f"Extra in IT translation {file}: {label}"
                 )
+        elif len(it_children) > len(en_children):
+            # IT has more entries than source: intentional (e.g. multiple Relics translations)
+            warnings.append(
+                f"[Line {en_elem.sourceline}] "
+                f"Extra IT entries in {file}: {len(it_children) - len(en_children)} additional"
+            )
         else:
             errors.append(
                 f"[Line {en_elem.sourceline}] "
