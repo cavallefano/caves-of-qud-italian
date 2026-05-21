@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.22
+Caves of Qud - Generated Localizable XML 2.0.212.24
 
 <templates>
 
@@ -106,7 +106,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <template ID="Effect.Metamorphed.Details">▶
         <p>Assumendo la forma di un'altra creatura.</p>
     </template>
-  <template ID="Effect.Phasing.Details">▶
+  <template ID="Effect.Phased.Details">▶
         <p>Non può interagire fisicamente con creature e oggetti a meno che non siano anch'essi sfasati.</p>
         <p>Può attraversare i solidi.</p>
     </template>

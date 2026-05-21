@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.22
+Caves of Qud - Generated Localizable XML 2.0.212.24
 
 <options>
 
@@ -158,6 +158,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <option ID="OptionAllowCSMods" DisplayText="▶Permetti mod con script (le mod con script potrebbero contenere codice malevolo!)" Category="▶Mod" />
   <option ID="OptionOutputModAssembly" DisplayText="▶Scrivi su disco gli assembly mod compilati" Category="▶Mod" />
   <option ID="OptionHarmonyDebug" DisplayText="▶Abilita output debug Harmony" Category="▶Mod" />
+  <option ID="OptionTextBuilderDebug" DisplayText="▶Abilita analisi perdite Text Builder" Category="▶Mod">
+    <helptext>▶Quando un Text Builder non viene eliminato correttamente, viene stampato un errore con stack trace che indica dove è avvenuta la mancata eliminazione.</helptext>
+  </option>
   <option ID="OptionCheckMemory" DisplayText="▶Controlla l'uso della memoria e mostra un avviso quando è alta" Category="▶Prestazioni" />
   <option ID="OptionCacheEarly" DisplayText="▶Svuota le zone nella cache in anticipo (per ambienti con poca memoria)" Category="▶Prestazioni" />
   <option ID="OptionCollectEarly" DisplayText="▶Esegui garbage collection dopo ogni svuotamento zone (per ambienti con poca memoria)" Category="▶Prestazioni" />

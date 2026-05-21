@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.22
+Caves of Qud - Generated Localizable XML 2.0.212.24
 
 <objects ExcludeFromCorpusGeneration="Key">
 
@@ -384,5 +384,54 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   </object>
   <object Name="ProceduralCookingIngredient_ego" Load="Merge">
     <tag Name="Description" Value="▶a base di Ego" />
+  </object>
+
+  <object Name="BitType_0_R_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{R|sistemi di alimentazione di scarto}}" />
+    <tag Name="DisplayCharacter" Value="▶A" />
+  </object>
+  <object Name="BitType_0_G_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{G|cristallo di scarto}}" />
+    <tag Name="DisplayCharacter" Value="▶B" />
+  </object>
+  <object Name="BitType_0_B_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{B|metallo di scarto}}" />
+    <tag Name="DisplayCharacter" Value="▶C" />
+  </object>
+  <object Name="BitType_0_C_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{C|elettronica di scarto}}" />
+    <tag Name="DisplayCharacter" Value="▶D" />
+  </object>
+  <object Name="BitType_1_r_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{r|sistemi di alimentazione fasici}}" />
+    <tag Name="DisplayCharacter" Value="▶1" />
+  </object>
+  <object Name="BitType_2_g_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{g|cristallo senza difetti}}" />
+    <tag Name="DisplayCharacter" Value="▶2" />
+  </object>
+  <object Name="BitType_3_b_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{b|lega pura}}" />
+    <tag Name="DisplayCharacter" Value="▶3" />
+  </object>
+  <object Name="BitType_4_c_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{c|elettronica integra}}" />
+    <tag Name="DisplayCharacter" Value="▶4" />
+  </object>
+  <object Name="BitType_5_K_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{K|nanomateriali}}" />
+    <tag Name="DisplayCharacter" Value="▶5" />
+  </object>
+  <object Name="BitType_6_W_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{W|fotonica}}" />
+    <tag Name="DisplayCharacter" Value="▶6" />
+  </object>
+  <object Name="BitType_7_Y_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{Y|microcontrollori AI}}" />
+    <tag Name="DisplayCharacter" Value="▶7" />
+  </object>
+  <object Name="BitType_8_M_Data" Load="Merge">
+    <tag Name="DisplayName" Value="▶{{M|metacristallo}}" />
+    <tag Name="DisplayCharacter" Value="▶8" />
   </object>
 </objects>

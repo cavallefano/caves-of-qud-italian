@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.22
+Caves of Qud - Generated Localizable XML 2.0.212.24
 
 <objects ExcludeFromCorpusGeneration="Key">
 
@@ -307,6 +307,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="Induction Charging Station" Load="Merge">
     <part Name="Render" DisplayName="▶stazione di ricarica a induzione" />
     <part Name="Description" Short="▶Bobine di induzione sono radicate sotto un piatto di sughero, dove il succo elettrico è trasferito alle celle di batteria." />
+    <part Name="Container" Preposition="▶su" />
     <tag Name="HeroNameTitleDescriptor" Value="▶Gaussiana,Induttiva,Potente,Rinnovatrice,Restauratrice" />
     <tag Name="HeroNameTitleClientele" Value="▶Celle Energetiche,i Prosciugati,i Cervelli Laser,gli Assetati di Energia,Artigiani" />
   </object>
@@ -370,6 +371,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="Universal Charging Station" Load="Merge">
     <part Name="Render" DisplayName="▶stazione di ricarica universale" />
     <part Name="Description" Short="▶Ripiani, piatti, lastre e culle sono lavorati dal metallo come un alveare cromato. L'energia elettrica viene concentrata in succo di batteria e versata nelle celle agganciate." />
+    <part Name="Container" Preposition="▶su" />
     <tag Name="HeroNameTitleDescriptor" Value="▶Universale,Potente,Rinnovatrice,Restauratrice" />
     <tag Name="HeroNameTitleClientele" Value="▶Celle Energetiche,i Prosciugati,i Cervelli Laser,gli Assetati di Energia,Artigiani" />
   </object>
@@ -522,7 +524,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="GritGateChromeBeacon" Load="Merge">
     <part Name="Render" DisplayName="▶relè di segnale chromeling" />
     <part Name="Description" Short="▶Onde sinusoidali che si infrangono sulla lune di vetro codificano le primitive comportamentali dei figli meccanici dell'enclave. Il campo elettronico li risucchia attraverso l'antenna nell'etere." />
-    <part Name="ZoneAdjust" NameForStatus="▶GeneratoreSegnale" />
+    <part Name="ZoneAdjust" NoAdjustSpecFailureDescription="▶NeedsSignalTemplate" NameForStatus="▶GeneratoreSegnale" />
   </object>
   <object Name="Reclamation Cist" Load="Merge">
     <part Name="Render" DisplayName="▶{{r|cista di recupero}}" />
@@ -580,6 +582,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="BaseBookshelf" Load="Merge">
     <part Name="Render" DisplayName="▶scaffale di legno" />
     <part Name="Description" Short="▶Assi di legno sono inchiodate ad angoli ortogonali, e la polvere dorme sulle copertine di carta." />
+    <part Name="Container" Preposition="▶su" />
   </object>
   <object Name="Joppa Bookshelf" Load="Merge">
     <part Name="Render" DisplayName="▶scaffale di legno" />
@@ -837,6 +840,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="Weapon Rack" Load="Merge">
     <part Name="Render" DisplayName="▶rastrelliera per armi" />
     <part Name="Description" Short="▶Aste di legno e cromo lasciano riposare le armi in pace." />
+    <part Name="Container" Preposition="▶su" />
   </object>
   <object Name="Gun Rack" Load="Merge">
     <part Name="Render" DisplayName="▶rastrelliera per armi da fuoco" />
@@ -849,10 +853,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="CyberneticsRack" Load="Merge">
     <part Name="Render" DisplayName="▶rastrelliera per cibernetica" />
     <part Name="Description" Short="▶Pioli di cromo formano un reticolo dove i moduli bionici attendono l'accoppiamento." />
+    <part Name="Container" Preposition="▶su" />
   </object>
   <object Name="CyberneticsStationRack" Load="Merge">
     <part Name="Render" DisplayName="▶rastrelliera per cibernetica" />
     <part Name="Description" Short="▶Pioli di cromo formano un reticolo dove i moduli attendono l'accoppiamento." />
+    <part Name="Container" Preposition="▶su" />
   </object>
   <object Name="BaseWedgeChest" Load="Merge">
     <part Name="Render" DisplayName="▶cassetta di sicurezza per crediti" />
@@ -1077,6 +1083,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="Table" Load="Merge">
     <part Name="Render" DisplayName="▶tavolo" />
     <part Name="Description" Short="▶I rami dell'albero vivente furono riassorbiti e riformati in nodi del tronco. Poi, centinaia di anni dopo, la sega oliata di un boscaiolo del gorge disarrangiò la geometria arborea e la appiattì per uso civile. Quella storia rimane impressa in due dimensioni, incipriata di polvere e graffiata a matita." />
+    <part Name="Container" Preposition="▶su" />
     <tag Name="HeroNameTitleDescriptor" Value="▶Piatto,Nodoso,Livellato,a-L,Robusto,Tre-Gambe,Traballante" />
     <tag Name="HeroNameTitleClientele" Value="▶Decoratori,i Sereni" />
     <xtagTextFragments Skin="▶smalto" PoeticFeatures="▶superfici piatte,maestria,quiete gentile" />
@@ -1105,12 +1112,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="Low Table" Load="Merge">
     <part Name="Render" DisplayName="▶mensa bassa" />
     <part Name="Description" Short="▶È graffiata in cima dove un pestello ha scheggiato il legno." />
+    <part Name="Container" Preposition="▶su" />
     <tag Name="HeroNameTitleDescriptor" Value="▶Piatta,Nodosa,Livellata,a-L,Robusta,Tre-Gambe,Traballante" />
     <tag Name="QuestableVerb" Value="▶metti qualcosa sopra" />
   </object>
   <object Name="Octagonal Table" Load="Merge">
     <part Name="Render" DisplayName="▶tavolo ottagonale" />
     <part Name="Description" Short="▶Decorato con mandala dipinti e sagomato dalla mano geometrica, il tavolo onora la simmetria e la numerologia." />
+    <part Name="Container" Preposition="▶su" />
     <tag Name="HeroNameTitleDescriptor" Value="▶Ottuplicato,Piatto,Nodoso,Livellato,a-L,Robusto,Tre-Gambe,Traballante" />
     <tag Name="HeroNameTitleClientele" Value="▶Decoratori,i Sereni" />
     <tag Name="QuestableVerb" Value="▶metti qualcosa sopra" />
@@ -1125,6 +1134,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   <object Name="Book Table" Load="Merge">
     <part Name="Render" DisplayName="▶tavolo dei libri" />
     <part Name="Description" Short="▶Gli abitanti delle fessure terrestri fabbricano tavoli nello stile di scatole enigma. I loro cassetti ospitano l'immaginazione stenografica." />
+    <part Name="Container" Preposition="▶su" />
     <tag Name="HeroNameTitleDescriptor" Value="▶Piatto,Nodoso,Livellato,a-L,Robusto,Tre-Gambe,Traballante" />
     <tag Name="HeroNameTitleClientele" Value="▶Decoratori,Lettori,i Sereni" />
     <tag Name="QuestableVerb" Value="▶metti qualcosa sopra" />
@@ -1405,6 +1415,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.22
   </object>
   <object Name="JoppaReshephShrine" Load="Merge">
     <part Name="Render" DisplayName="▶santuario di Resheph" />
+    <part Name="Epithets" Primary="▶, l'Ultimo Sultano" />
     <part Name="ZoneLandmarkObject" Preposition="▶by" />
     <tag Name="WorshippedAs" Value="▶Resheph" />
   </object>
