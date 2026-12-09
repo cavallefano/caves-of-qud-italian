@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <!--
 
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 Conversations strings export.
 
@@ -568,8 +568,8 @@ No matter. The will can break the wheel, too. We go. Pray, the weightloss of the
   <string Context="Conversation Barathrum.Welcome.TombExplain1Choice.Text" ID="Could you tell me again about the Tomb of the Eaters?">
 ▶Could you tell me again about the Tomb of the Eaters?
   </string>
-  <string Context="Conversation Barathrum.Welcome.GolemChoice.Text" ID="The magnetic field has been disable and the Spindle is free to ascend. What now?">
-▶The magnetic field has been disable and the Spindle is free to ascend. What now?
+  <string Context="Conversation Barathrum.Welcome.GolemChoice.Text" ID="The magnetic field has been disabled and the Spindle is free to ascend. What now?">
+▶The magnetic field has been disabled and the Spindle is free to ascend. What now?
   </string>
   <string Context="Conversation Barathrum.Welcome.Golem4Choice.Text" ID="Tell me again of the plan to mold a giant creature to ascend the Spindle.">
 ▶Tell me again of the plan to mold a giant creature to ascend the Spindle.
@@ -2625,10 +2625,10 @@ After a moment or an eon, you awaken knowing =mutation.name=.
   <string Context="Conversation JoppaFarmerConvert.FinishedPilgrimageQuest.StiltedChoice.Text" ID="I have visited the Six Day Stilt.">
 ▶I have visited the Six Day Stilt.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.Stilted.Text" ID="Ah!&#xA;&#xA;Tell me, =pronouns.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?">
+  <string Context="Conversation JoppaFarmerConvert.Stilted.Text" ID="Ah!&#xA;&#xA;Tell me, =player.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?">
 ▶Ah!
 
-Tell me, =pronouns.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?
+Tell me, =player.formalAddressTerm=, was it the picture of wonder as I see it in my mind's eye? Were you beauty-struck by its truths?
   </string>
   <string Context="Conversation JoppaFarmerConvert.Stilted.OhhChoice.Text" ID="Truly breathtaking. How the glass glittered in the sun!">
 ▶Truly breathtaking. How the glass glittered in the sun!
@@ -2653,10 +2653,10 @@ Tell me, =pronouns.formalAddressTerm=, was it the picture of wonder as I see it 
   <string Context="Conversation JoppaFarmerConvert.Ohh.FlippedChoice.Text" ID="No, I took it apart or sold it or something.">
 ▶No, I took it apart or sold it or something.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.Well.Text" ID="Moon and Sun! The Argent Fathers bless us, our paths are chromed and glistering.&#xA;&#xA;You have my thanks, =pronouns.formalAddressTerm=. Bel shield you.">
+  <string Context="Conversation JoppaFarmerConvert.Well.Text" ID="Moon and Sun! The Argent Fathers bless us, our paths are chromed and glistering.&#xA;&#xA;You have my thanks, =player.formalAddressTerm=. Bel shield you.">
 ▶Moon and Sun! The Argent Fathers bless us, our paths are chromed and glistering.
 
-You have my thanks, =pronouns.formalAddressTerm=. Bel shield you.
+You have my thanks, =player.formalAddressTerm=. Bel shield you.
   </string>
   <string Context="Conversation JoppaFarmerConvert.Well.EndChoice.Text" ID="And you as well.">
 ▶And you as well.
@@ -2723,8 +2723,8 @@ Let us speak no more.
 
 Let us speak no more, I beg you. You scuff me. Live and drink.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.HasPilgrimageQuest.Text" ID="Wanderer and =pronouns.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?">
-▶Wanderer and =pronouns.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?
+  <string Context="Conversation JoppaFarmerConvert.HasPilgrimageQuest.Text" ID="Wanderer and =player.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?">
+▶Wanderer and =player.formalAddressTerm=! Have you journeyed yet to the Stilt, and seen the Sacred Well?
   </string>
   <string Context="Conversation JoppaFarmerConvert.HasPilgrimageQuest.EndChoice.Text" ID="Not yet, friend. Live and drink.">
 ▶Not yet, friend. Live and drink.
@@ -2815,8 +2815,8 @@ There is no kindness in the Great Desert, and little more in the canyons. I cann
   <string Context="Conversation JoppaFarmerConvert.WhyNot.EndChoice.Text" ID="I cannot commit to this. Live and drink.">
 ▶I cannot commit to this. Live and drink.
   </string>
-  <string Context="Conversation JoppaFarmerConvert.Agree.Text" ID="Moon and sun, =pronouns.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.&#xA;&#xA;Live and drink!">
-▶Moon and sun, =pronouns.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.
+  <string Context="Conversation JoppaFarmerConvert.Agree.Text" ID="Moon and sun, =player.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.&#xA;&#xA;Live and drink!">
+▶Moon and sun, =player.formalAddressTerm=! You have my deep and many-sided thanks. Here, take the trinket now. And if you're to ever return, let us visit again.
 
 Live and drink!
   </string>
@@ -4153,16 +4153,10 @@ Step inside and voice a prayer, if you are willing.
   <string Context="Conversation apothecary.Start.Text.Text9" ID="Have you got enough tonics?">
 ▶Have you got enough tonics?
   </string>
-  <string Context="Conversation apothecary.Start.Text.Text10" ID="Got a fungal infection? You'll want one of my spray bottles to apply the cure.">
+  <string Context="Conversation apothecary.Start.Text" ID="Got a fungal infection? You'll want one of my spray bottles to apply the cure.">
 ▶Got a fungal infection? You'll want one of my spray bottles to apply the cure.
   </string>
-  <string Context="Conversation apothecary.Start.Text.Text11" ID="Got a fungal infection? You'll want one of my spray bottles to apply the cure.">
-▶Got a fungal infection? You'll want one of my spray bottles to apply the cure.
-  </string>
-  <string Context="Conversation apothecary.Start.Text.Text12" ID="Get your hands on the Corpus Choliys for disease and fungus cures.">
-▶Get your hands on the Corpus Choliys for disease and fungus cures.
-  </string>
-  <string Context="Conversation apothecary.Start.Text.Text13" ID="Get your hands on the Corpus Choliys for disease and fungus cures.">
+  <string Context="Conversation apothecary.Start.Text.2" ID="Get your hands on the Corpus Choliys for disease and fungus cures.">
 ▶Get your hands on the Corpus Choliys for disease and fungus cures.
   </string>
   <string Context="Conversation herbalist.Start.Text.Text" ID="I've the cure for what ails you.">
@@ -4830,8 +4824,8 @@ Prove your worth and bring us a waydroid, and we will have more to speak of.
   <string Context="Conversation Otho.Start5.EndChoice.Text" ID="No.">
 ▶No.
   </string>
-  <string Context="Conversation Otho.Signal.Text" ID="The signal is a repeat transmission being broadcast from an unknown source.=V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.&#xA;&#xA;We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.">
-▶The signal is a repeat transmission being broadcast from an unknown source.=V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.
+  <string Context="Conversation Otho.Signal.Text" ID="The signal is a repeat transmission being broadcast from an unknown source. =V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.&#xA;&#xA;We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.">
+▶The signal is a repeat transmission being broadcast from an unknown source. =V0tinkeraddendum= One of our tinkers, {{m|Q Girl}}, discovered it while rigging a long wave detector. Unfortunately, it's encrypted, and we do not have the means here to decrypt it. You may be of some help in this matter, however.
 
 We've long known the location of a fully functioning {{W|baetyl}} within the bowels of the great hall {{C|Bethesda Susa}}. The Mechanimists have consecrated the site around it and built a temple there. Q Girl claims to have developed a means to decrypt the signal, but she needs the computing power of the baetyl. If you can infiltrate the Mechanimist compound, you may be able to engage the baetyl and decode the signal.
   </string>
@@ -5108,8 +5102,8 @@ The slynth have promise, and you may have been right to bring them to us.
 
 You will be pleased to know that the slynth have proven themselves worthy of apprentice status. They will reside here for as long as they uphold and serve the tenets of our order.
   </string>
-  <string Context="Conversation Otho.SlynthSettled.StartChoice.Text" ID="My thanks again, Otho">
-▶My thanks again, Otho
+  <string Context="Conversation Otho.SlynthSettled.StartChoice.Text" ID="My thanks again, Otho.">
+▶My thanks again, Otho.
   </string>
   <string Context="Conversation Gritgate Mainframe Intercom.Start.Text" ID="It's as I feared, =name=. Grit Gate is being assailed. The Putus Templar must have followed you back from Omonporch.&#xA;&#xA;Let us use the precious little time we have before they arrive to prepare our defenses.">
 ▶It's as I feared, =name=. Grit Gate is being assailed. The Putus Templar must have followed you back from Omonporch.
@@ -7090,10 +7084,10 @@ Then it tells you and you go get the bracelets.
   <string Context="Conversation Neek.Klanq.EndChoice.Text" ID="Live and drink, friend.">
 ▶Live and drink, friend.
   </string>
-  <string Context="Conversation Neek.GoingOn.Text" ID="Klanq. Klanq. Klanq. Klanq. Pax Klanq.&#xA;&#xA;I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like,  “Neek doesn't need to hear about it.”">
+  <string Context="Conversation Neek.GoingOn.Text" ID="Klanq. Klanq. Klanq. Klanq. Pax Klanq.&#xA;&#xA;I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like, &quot;Neek doesn't need to hear about it.&quot;">
 ▶Klanq. Klanq. Klanq. Klanq. Pax Klanq.
 
-I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like,  “Neek doesn't need to hear about it.”
+I would ask to go downstairs but there is not mush room there. Or there is but that's why there's not. It's like, "Neek doesn't need to hear about it."
   </string>
   <string Context="Conversation Neek.GoingOn.StartChoice.Text" ID="Oh.">
 ▶Oh.
@@ -7281,8 +7275,8 @@ Good to see you well. Is there anything you need?
   <string Context="Conversation Mafeo.Post Arms.EndChoice.Text" ID="Not at this time. Live and drink.">
 ▶Not at this time. Live and drink.
   </string>
-  <string Context="Conversation Mafeo.GuestKlanq.Text" ID="What novelty, to shelter the mysterious Klanq! I have heard no stories of this tinker-fungus that could be described as dull, though ‘calamitous' could apply to more than one.&#xA;&#xA;My mind tells tales of what might be brewing in the basement, but I am quite relieved to be out here rather than down there.">
-▶What novelty, to shelter the mysterious Klanq! I have heard no stories of this tinker-fungus that could be described as dull, though ‘calamitous' could apply to more than one.
+  <string Context="Conversation Mafeo.GuestKlanq.Text" ID="What novelty, to shelter the mysterious Klanq! I have heard no stories of this tinker-fungus that could be described as dull, though 'calamitous' could apply to more than one.&#xA;&#xA;My mind tells tales of what might be brewing in the basement, but I am quite relieved to be out here rather than down there.">
+▶What novelty, to shelter the mysterious Klanq! I have heard no stories of this tinker-fungus that could be described as dull, though 'calamitous' could apply to more than one.
 
 My mind tells tales of what might be brewing in the basement, but I am quite relieved to be out here rather than down there.
   </string>
@@ -9136,8 +9130,8 @@ Perhaps I should have accepted Angohind's lessons after all.
   <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_BulgingWaterskin" ID="No, no. Eskhind makes the most of what few possessions she keeps, and if she traded a treasure for so much water, she'd never have lost track of any.">
 ▶No, no. Eskhind makes the most of what few possessions she keeps, and if she traded a treasure for so much water, she'd never have lost track of any.
   </string>
-  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_GreatSaltbackPrint" ID="Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchent.">
-▶Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchent.
+  <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_GreatSaltbackPrint" ID="Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchant.">
+▶Oh, no, Eskhind is deathly afraid of saltbacks. She would never get close enough to trade with a dromad merchant.
   </string>
   <string Context="Conversation Neelahind.KithAndKinExclusion.Clue_PoolOfPutrescence" ID="I doubt it. If Eskhind were sick, the last place she would stumble to evacuate her guts would be a watervine field.">
 ▶I doubt it. If Eskhind were sick, the last place she would stumble to evacuate her guts would be a watervine field.
@@ -10098,10 +10092,10 @@ If they trusted you more, maybe we could put it to a vote. But as it is? No. Sor
   <string Context="Conversation Eskhind.SlynthAbout.Text" ID="We are on the tips of our hooves, =name=! Any word about the slynth?">
 ▶We are on the tips of our hooves, =name=! Any word about the slynth?
   </string>
-  <string Context="Conversation Eskhind.SlynthArrived.Text" ID="Never greater has been my desire to be voted out of office.&#xA;&#xA;Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them – scouting, guarding, even tending to lah would be better than all this dry supervisory work.&#xA;&#xA;Room, board, assignments... it never occurred to me that immigration would require such intensive logistics.">
+  <string Context="Conversation Eskhind.SlynthArrived.Text" ID="Never greater has been my desire to be voted out of office.&#xA;&#xA;Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them -- scouting, guarding, even tending to lah would be better than all this dry supervisory work.&#xA;&#xA;Room, board, assignments... it never occurred to me that immigration would require such intensive logistics.">
 ▶Never greater has been my desire to be voted out of office.
 
-Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them – scouting, guarding, even tending to lah would be better than all this dry supervisory work.
+Oh, not because of the slynth! Well, yes, because of the slynth, but it's because I'd rather be out there with them -- scouting, guarding, even tending to lah would be better than all this dry supervisory work.
 
 Room, board, assignments... it never occurred to me that immigration would require such intensive logistics.
   </string>
@@ -10697,12 +10691,15 @@ My grandhind has forbidden me from looking into the strange doings in the villag
   <string Context="Conversation Angohind.Introductions.EndChoice.Text" ID="No thank you. Live and drink.">
 ▶No thank you. Live and drink.
   </string>
-  <string Context="Conversation Angohind.Acceptance.Text" ID="Oh, truly? You won't regret this, kendren, I promise! So, let's get to it!&#xA;&#xA;Every mystery hinges on the detection and interpretation of evidence. As Hemlock Cones said:&#xA;&#xA;Ere any prosecution can commence, Accusers must obtain some evidence. The solving lies in seeing and locating Supporting clues as well as implicating.">
+  <string Context="Conversation Angohind.Acceptance.Text" ID="Oh, truly? You won't regret this, kendren, I promise! So, let's get to it!&#xA;&#xA;Every mystery hinges on the detection and interpretation of evidence. As Hemlock Cones said:&#xA;&#xA;Ere any prosecution can commence,&#xA;Accusers must obtain some evidence.&#xA;The solving lies in seeing and locating&#xA;Supporting clues as well as implicating.">
 ▶Oh, truly? You won't regret this, kendren, I promise! So, let's get to it!
 
 Every mystery hinges on the detection and interpretation of evidence. As Hemlock Cones said:
 
-Ere any prosecution can commence, Accusers must obtain some evidence. The solving lies in seeing and locating Supporting clues as well as implicating.
+Ere any prosecution can commence,
+Accusers must obtain some evidence.
+The solving lies in seeing and locating
+Supporting clues as well as implicating.
   </string>
   <string Context="Conversation Angohind.Acceptance.Finding evidenceChoice.Text" ID="How do I find evidence?">
 ▶How do I find evidence?
@@ -10741,11 +10738,11 @@ You can find evidence by looking at things on the ground, but you can also look 
   <string Context="Conversation Angohind.Finding evidence.EndChoice.Text" ID="Thank you for your help, Angohind. Live and drink.">
 ▶Thank you for your help, Angohind. Live and drink.
   </string>
-  <string Context="Conversation Angohind.Defining evidence.Text" ID="Evidence is any sign of something gone amiss. The Great Plant Detective gave some good examples in Act II of the tragedy of Gimlet:&#xA;&#xA;So! Sweep the full estate for signs of {{W|trade}},&#xA;their shady night-time dealings to expose&#xA;Now look for signs of {{W|craft}}, see what was made&#xA;For to conceal a treasure hidden close.&#xA;But darker still, if {{W|illness}} signs we find&#xA;A desperate contagion may yet lurk&#xA;And darkest yet, more {{W|violence}} may reply&#xA;To those who stumble 'pon their grisly work.">
+  <string Context="Conversation Angohind.Defining evidence.Text" ID="Evidence is any sign of something gone amiss. The Great Plant Detective gave some good examples in Act II of the tragedy of Gimlet:&#xA;&#xA;So! Sweep the full estate for signs of {{W|trade}},&#xA;Their shady night-time dealings to expose&#xA;Now look for signs of {{W|craft}}, see what was made&#xA;For to conceal a treasure hidden close.&#xA;But darker still, if {{W|illness}} signs we find&#xA;A desperate contagion may yet lurk&#xA;And darkest yet, more {{W|violence}} may reply&#xA;To those who stumble 'pon their grisly work.">
 ▶Evidence is any sign of something gone amiss. The Great Plant Detective gave some good examples in Act II of the tragedy of Gimlet:
 
 So! Sweep the full estate for signs of {{W|trade}},
-their shady night-time dealings to expose
+Their shady night-time dealings to expose
 Now look for signs of {{W|craft}}, see what was made
 For to conceal a treasure hidden close.
 But darker still, if {{W|illness}} signs we find
@@ -12032,10 +12029,10 @@ We believe that one day, with enough knowledge, anyone who seeketh the Light sha
   <string Context="Conversation Agyra.AgyraMopango.AgyraTombChoice.Text" ID="What do you know about the Tomb?">
 ▶What do you know about the Tomb?
   </string>
-  <string Context="Conversation Agyra.AgyraGender.Text" ID="Aye. Ey, em, eir, eirs, emself. Thusly do we call ourselves and one another.&#xA;&#xA;Sex is personal and mattereth not to a bare acquaintence. Gender is a societal relic in which we see no current utility.">
+  <string Context="Conversation Agyra.AgyraGender.Text" ID="Aye. Ey, em, eir, eirs, emself. Thusly do we call ourselves and one another.&#xA;&#xA;Sex is personal and mattereth not to a bare acquaintance. Gender is a societal relic in which we see no current utility.">
 ▶Aye. Ey, em, eir, eirs, emself. Thusly do we call ourselves and one another.
 
-Sex is personal and mattereth not to a bare acquaintence. Gender is a societal relic in which we see no current utility.
+Sex is personal and mattereth not to a bare acquaintance. Gender is a societal relic in which we see no current utility.
   </string>
   <string Context="Conversation Agyra.AgyraGender.AgyraQuestionsChoice.Text" ID="I see. I have further questions.">
 ▶I see. I have further questions.

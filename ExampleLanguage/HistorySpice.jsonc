@@ -985,18 +985,18 @@
         "_failureredirect": "spice.tombstones.urnIntroByFaction.generic"
       },
       "cryptIntroSingular": [ 
-        "Here Rests=maybeFamilyCognomen|spaceBefore=",
-        "Here Lies=maybeFamilyCognomen|spaceBefore=",
-        "Inside Lies=maybeFamilyCognomen|spaceBefore=",
-        "Inside Rests=maybeFamilyCognomen|spaceBefore=",
-        "Sheltered Here under Gjaus is=maybeFamilyCognomen|spaceBefore="
+        "Here Rests =maybeFamilyCognomen=",
+        "Here Lies =maybeFamilyCognomen=",
+        "Inside Lies =maybeFamilyCognomen=",
+        "Inside Rests =maybeFamilyCognomen=",
+        "Sheltered Here under Gjaus is =maybeFamilyCognomen="
       ],
       "cryptIntroPlural": [
-        "Here Rest=maybeFamilyCognomen|spaceBefore=",
-        "Here Lie=maybeFamilyCognomen|spaceBefore=",
-        "Inside Lie=maybeFamilyCognomen|spaceBefore=",
-        "Inside Rest=maybeFamilyCognomen|spaceBefore=",
-        "Sheltered Here under Gjaus are=maybeFamilyCognomen|spaceBefore="
+        "Here Rest =maybeFamilyCognomen=",
+        "Here Lie =maybeFamilyCognomen=",
+        "Inside Lie =maybeFamilyCognomen=",
+        "Inside Rest =maybeFamilyCognomen=",
+        "Sheltered Here under Gjaus are =maybeFamilyCognomen="
       ],
       "cryptPlaque": {
         "familyTitleSingular": [ "=familyName=", "The =spice:commonPhrases.familySingular.!random= of =familyName=", "The =familyName= =spice:commonPhrases.familySingular.!random=", "The Family of =familyName=", "The =familyName= Family" ],
@@ -1082,10 +1082,10 @@
         "[x3]Succumbed to despair after losing =item.a.name:asIfKnown|strip="
       ],
       "itemDeath2": [
-        "Crushed to death by a falling =item.name|strip=",
-        "[x3]Crushed to death by a falling =item.name:asIfKnown|strip=",
-        "Fell from a cliff trying to recover a lost =item.name|strip=",
-        "[x3]Fell from a cliff trying to recover a lost =item.name:asIfKnown|strip="
+        "Crushed to death by a falling =item.name:includeAdjunctNoun|strip=",
+        "[x3]Crushed to death by a falling =item.name:asIfKnown:includeAdjunctNoun|strip=",
+        "Fell from a cliff trying to recover a lost =item.name:includeAdjunctNoun|strip=",
+        "[x3]Fell from a cliff trying to recover a lost =item.name:asIfKnown:includeAdjunctNoun|strip="
       ],
       "factionDeath": [
         "Murdered under mysterious circumstances by =faction.the.name=",
@@ -1351,7 +1351,7 @@
           "changedWays": [ "changed our =spice:commonPhrases.ways.!random=" ],
           "composedRituals": [ "=spice:commonPhrases.composed.!random= new =spice:commonPhrases.rituals.!random=" ],
           "lostOur": [
-            "=villager.the.basename|strip= lost our =item.name=",
+            "=villager.basename|strip= lost our =item.name=",
             "our =item.name= =item.verb:were= stolen from us",
             "=spice:instancesOf.fate.!random= has separated us from our =item.name="
           ],
@@ -1385,7 +1385,7 @@
           ],
           "someoneLearned": [
             "I =spice:commonPhrases.learned.!random= that =^:itemAtPlace.!random=",
-            "=villagerName= =spice:commonPhrases.learned.!random= that =^:itemAtPlace.!random=",
+            "=villager.basename|strip= =spice:commonPhrases.learned.!random= that =^:itemAtPlace.!random=",
             "it was brought to my attention that =^:itemAtPlace.!random="
           ],
           "itemAtPlace": [
