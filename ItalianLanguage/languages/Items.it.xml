@@ -243,7 +243,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Gaslight Chisel" Load="Merge">
     <part Name="Render" DisplayName="{{gaslight|gaslight}} scalpello" />
     <part Name="Description" Short="Attraverso un foro nel manico di legno scorre un robusto fascio di luce pallida. In movimento si scalda fino alla temperatura di fusione dell'acciaio e sfuma via la materia." />
-    <part Name="Gaslight" ChargedName="{{gaslight|gaslight}} chisel" UnchargedName="gaslight chisel" />
+    <part Name="Gaslight" ChargedName="{{gaslight|gaslight}} scalpello" UnchargedName="gaslight scalpello" />
   </object>
   <object Name="Battle Axe" Load="Merge">
     <part Name="Render" DisplayName="{{w|bronzo}} ascia da battaglia" />
@@ -811,7 +811,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Di-Thermo Beam" Load="Merge">
     <part Name="Render" DisplayName="{{R|di-thermo}} raggio" />
     <part Name="Description" Short="Un tubo del refrigerante e un tubo dell'antigelo sono bloccati nella canna in geometria simmetrica. Le levette girevoli ruotano il meccanismo e ne invertono l'orientamento." />
-    <part Name="DiThermoBeam" HeatName="{{R|di-thermo}} beam" ColdName="{{C|di-thermo}} beam" />
+    <part Name="DiThermoBeam" HeatName="{{R|di-thermo}} raggio" ColdName="{{C|di-thermo}} raggio" />
   </object>
   <object Name="ProjectileDiThermoBeamHeat" Load="Merge">
     <part Name="Render" DisplayName="{{R|raggio termico}}" />
@@ -1181,8 +1181,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Quills" Load="Merge">
     <part Name="Render" DisplayName="aculei" />
     <part Name="Description" Short="Centinaia e centinaia di peli fossilizzati coronano il corpo in un mantello protettivo." />
-    <tag Name="AbilityName" Value="Quill Fling" />
-    <tag Name="DisplayNameSingular" Value="quill" />
+    <tag Name="AbilityName" Value="Scaglia Aculei" />
+    <tag Name="DisplayNameSingular" Value="aculeo" />
   </object>
   <object Name="Wings" Load="Merge">
     <part Name="Render" DisplayName="ali" />
@@ -1193,13 +1193,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Un'appendice caudale a forma di barba è sormontata da una gemma di rugiada venefica." />
   </object>
   <object Name="Stinger Poison" Load="Merge">
-    <tag Name="VariantName" Value="Stinger (Poisoning Venom)" />
+    <tag Name="VariantName" Value="Pungiglione (Veleno Avvelenante)" />
   </object>
   <object Name="Stinger Paralysis" Load="Merge">
-    <tag Name="VariantName" Value="Stinger (Paralyzing Venom)" />
+    <tag Name="VariantName" Value="Pungiglione (Veleno Paralizzante)" />
   </object>
   <object Name="Stinger Confusion" Load="Merge">
-    <tag Name="VariantName" Value="Stinger (Confusing Venom)" />
+    <tag Name="VariantName" Value="Pungiglione (Veleno Confusionante)" />
   </object>
   <object Name="Horns" Load="Merge">
     <part Name="Render" DisplayName="corna" />
@@ -1542,7 +1542,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Quartzfur Cloak" Load="Merge">
     <part Name="Render" DisplayName="{{Y|quartzfur}} mantello" />
     <part Name="Description" Short="La pelle cosparsa di prismi fu tosata da una scimmia morta e ricavata in un mantello." />
-    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the quartz armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= quartz armor." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Name=: =amount= danni dall'armatura di quarzo." MessageWithOriginTemplate="=target.Name=: =amount= danni dall'armatura di quarzo (fonte: =origin.name=)." />
   </object>
   <object Name="Strength Exo" Load="Merge">
     <part Name="Render" DisplayName="{{W-W-W-W-W-R sequence|potenziato}} {{K-y-K-K-K-K-K-K-K-K sequence|esoscheletro}}" />
@@ -1650,7 +1650,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Quartzfur Hat" Load="Merge">
     <part Name="Render" DisplayName="{{Y|quartzfur}} cappello" />
     <part Name="Description" Short="La pelle cosparsa di prismi fu tosata da una scimmia morta e ricavata in un cappello." />
-    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the quartz armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= quartz armor." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Name=: =amount= danni dall'armatura di quarzo." MessageWithOriginTemplate="=target.Name=: =amount= danni dall'armatura di quarzo (fonte: =origin.name=)." />
   </object>
   <object Name="Crysteel Coronet" Load="Merge">
     <part Name="Render" DisplayName="{{K|{{crysteel|crysteel}} coronetta}}" />
@@ -1909,7 +1909,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Quartzfur Gloves" Load="Merge">
     <part Name="Render" DisplayName="{{Y|peloquarzo}} guanti" />
     <part Name="Description" Short="La pelle ornata di prismi è stata tosata da una scimmia morta e tagliata in un paio di guanti." />
-    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the quartz armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= quartz armor." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Name=: =amount= danni dall'armatura di quarzo." MessageWithOriginTemplate="=target.Name=: =amount= danni dall'armatura di quarzo (fonte: =origin.name=)." />
   </object>
   <object Name="Crysteel Gauntlets" Load="Merge">
     <part Name="Render" DisplayName="{{K|{{crysteel|cristacc}} guanti}}" />
@@ -2320,7 +2320,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Gear from the Great Machine" Load="Merge">
     <part Name="Render" DisplayName="ingranaggio dalla {{great machine|Grande Macchina}}" />
     <part Name="Description" Short="Sfilato dal suo tempio-macchina a lanterna in orbita attorno a una stella alcune centomila anni luce di distanza, il grande ingranaggio si staglia in stasi. Polvere di cento pianeti-casa vicini punta i suoi denti scanalati, mentre il suo foro è lucido di amaranto e olio d'incenso coltivato nell'arco di vita di una civiltà curata." />
-    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the toothed armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= toothed armor." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Name=: =amount= danni dall'armatura dentata." MessageWithOriginTemplate="=target.Name=: =amount= danni dall'armatura dentata (fonte: =origin.name=)." />
     <part Name="RulesDescription" Text="Le armi impugnate bloccate da questo scudo hanno una probabilità del 10% di essere disarmate." />
     <xtagGrammar Proper="true" />
   </object>
@@ -3725,7 +3725,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Render" DisplayName="statuetta di {{G|smeraldo}} di {{|=creature.name|strip=}}" />
   </object>
   <object Name="Random Peridot Figurine" Load="Merge">
-    <part Name="Render" DisplayName="statuetta di {{peridot|peridoto}} =creature.name|strip= " />
+    <part Name="Render" DisplayName="statuetta di {{peridot|peridoto}} =creature.name|strip=" />
   </object>
   <object Name="Trinket" Load="Merge">
     <part Name="Render" DisplayName="{{c|cianfrusaglia}}" />

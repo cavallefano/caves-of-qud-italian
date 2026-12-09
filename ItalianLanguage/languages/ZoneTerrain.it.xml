@@ -67,7 +67,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Yuckwheat" Load="Merge">
     <part Name="Render" DisplayName="grano viscido" />
     <part Name="Description" Short="Petali color corallo germogliano dalla cima di un gambo fragile. Uno zoccolo di metallo o osso ha schiacciato i suoi simili e sparso le loro fibre acide nel suolo." />
-    <stag Name="Fiber" Value="cord" />
+    <stag Name="Fiber" Value="corda" />
     <stag Name="FiberMaterial" Value="paglia" />
   </object>
   <object Name="Watervine" Load="Merge">
@@ -338,8 +338,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Rettangoli di marmo tessellano il sentiero." />
   </object>
   <object Name="CyanMarbleWalkway" Load="Merge">
-    <part Name="Render" DisplayName="marble walkway" />
-    <part Name="Description" Short="Marble rectangles tesselate the path." />
+    <part Name="Render" DisplayName="camminamento di marmo" />
+    <part Name="Description" Short="Rettangoli di marmo tessellano il sentiero." />
   </object>
   <object Name="BlackMarbleWalkway" Load="Merge">
     <part Name="Render" DisplayName="camminamento di marmo nero" />
@@ -422,7 +422,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Render" DisplayName="aria aperta" />
     <part Name="StairsDown" PullMessage="Cadi giù!" JumpPrompt="Sembra una caduta terribilmente lunga. Sei sicuro di voler saltare?" />
     <part Name="Description" Short="Lo spazio è svuotato di impedimenti solidi." />
-    <tag Name="FallPreposition" Value="through" />
+    <tag Name="FallPreposition" Value="attraverso" />
     <xtagGrammar iArticle="dell'" />
   </object>
   <object Name="Pit" Load="Merge">

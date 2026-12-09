@@ -99,6 +99,27 @@ def compare_elements(en_elem, it_elem, file):
                 f"'{en_val}' -> '{it_val}'"
             )
 
+    # Fragments are concatenated by the game: leading/trailing spaces and newlines of
+    # translatable attributes (e.g. Value=" and ") are part of the string.
+    for attr, en_val in en_elem.attrib.items():
+        it_val = it_elem.get(attr)
+        if "▶" not in en_val or it_val is None:
+            continue
+        en_bare = en_val.replace("▶", "")
+        if not en_bare.strip():
+            ok = it_val == en_bare
+        else:
+            lead = en_bare[: len(en_bare) - len(en_bare.lstrip())]
+            trail = en_bare[len(en_bare.rstrip()):]
+            ok = (it_val[: len(it_val) - len(it_val.lstrip())] == lead
+                  and it_val[len(it_val.rstrip()):] == trail)
+        if not ok:
+            errors.append(
+                f"[Line {en_elem.sourceline}] "
+                f"Edge whitespace differs in {file}: {en_elem.tag} {attr}="
+                f"{en_bare!r} -> {it_val!r}"
+            )
+
     if en_elem.text and it_elem.text:
         check_placeholders(
             en_elem.text,

@@ -66,13 +66,14 @@ def sync(old_en, new_en, it_text):
             body.append(it[k])
             continue
         body.append(raw.replace("▶", ""))
-        item = {"context": k[0], "id": k[1], "en": value(raw).replace("▶", "").strip()}
+        # valori esatti: spazi e a capo ai bordi fanno parte della stringa (il gioco concatena i frammenti)
+        item = {"context": k[0], "id": k[1], "en": value(raw).replace("▶", "")}
         cands = by_ctx.get(k[0], []) + [r for r in removed if r[1] == k[1]]
         best = difflib.get_close_matches(k[1], [c[1] for c in cands], n=1, cutoff=0.6)
         if best:
             ok = next(c for c in cands if c[1] == best[0])
-            item["spunto_en"] = value(old[ok]).replace("▶", "").strip()
-            item["spunto_it"] = value(it[ok]).strip()
+            item["spunto_en"] = value(old[ok]).replace("▶", "")
+            item["spunto_it"] = value(it[ok])
         todo.append(item)
     manual = [raw for k, raw in it_elems if k not in old and k not in dict(new)]
 
@@ -98,7 +99,7 @@ def apply(it_text, translations):
 
 def selftest():
     old = '<strings>\n  <string Context="C" ID="Old one">▶Old one</string>\n  <string ID="Gone">▶Gone</string>\n</strings>'
-    new = ('<strings>\n  <string Context="C" ID="Old one!">▶Old one!</string>\n  <string ID="Same">▶Same</string>\n'
+    new = ('<strings>\n  <string Context="C" ID="Old one!">▶Old one!</string>\n  <string ID=" or " Value="▶ or " />\n  <string ID="Same">▶Same</string>\n'
            '  <string Context="V" ID="a&#xA;b" Value="▶a&#xA;b" />\n</strings>')
     it = ('<strings Lang="it">\n  <string Context="C" ID="Old one">Vecchio</string>\n  <string ID="Gone">Sparito</string>\n'
           '  <string ID="Same">Uguale &amp; fermo</string>\n  <string ID="Manual">Manuale</string>\n  </strings>')
@@ -106,6 +107,7 @@ def selftest():
     assert removed == 2 and "Sparito" not in text and "Vecchio" not in text
     assert '<string ID="Same">Uguale &amp; fermo</string>' in text and "Manuale" in text
     assert todo[0]["spunto_it"] == "Vecchio" and todo[0]["id"] == "Old one!"
+    assert todo[1]["en"] == " or "  # bordi conservati
     text, missing = apply(text, [{"context": "C", "id": "Old one!", "it": "Antico & nuovo"},
                                  {"context": "V", "id": "a\nb", "it": 'x\n"y"'}])
     assert not missing
