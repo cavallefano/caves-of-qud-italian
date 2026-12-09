@@ -7,54 +7,54 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <biome Name="Fungal">
     <defaultVariant/>
     <variant Name="Weak">
-      <noun>▶macchia fungina</noun>
+      <noun>macchia fungina</noun>
     </variant>
     <variant Name="Medium">
-      <noun>▶boschetto fungino</noun>
+      <noun>boschetto fungino</noun>
     </variant>
     <variant Name="Strong">
-      <noun>▶foresta fungina</noun>
+      <noun>foresta fungina</noun>
     </variant>
   </biome>
   <biome Name="Slimy">
     <defaultVariant/>
     <variant Name="Weak">
-      <noun>▶macchia di melma</noun>
-      <adjective>▶melmoso</adjective>
+      <noun>macchia di melma</noun>
+      <adjective>melmoso</adjective>
     </variant>
     <variant Name="Medium">
-      <noun>▶campo di melma</noun>
-      <adjective>▶intriso di melma</adjective>
+      <noun>campo di melma</noun>
+      <adjective>intriso di melma</adjective>
     </variant>
     <variant Name="Strong">
-      <noun>▶palude di melma</noun>
+      <noun>palude di melma</noun>
     </variant>
   </biome>
   <biome Name="Tarry">
     <defaultVariant/>
     <variant Name="Weak">
-      <noun>▶macchia di catrame</noun>
-      <adjective>▶catramoso</adjective>
+      <noun>macchia di catrame</noun>
+      <adjective>catramoso</adjective>
     </variant>
     <variant Name="Medium">
-      <noun>▶pozze di catrame</noun>
+      <noun>pozze di catrame</noun>
     </variant>
     <variant Name="Strong">
-      <noun>▶pozze di catrame in fiamme</noun>
+      <noun>pozze di catrame in fiamme</noun>
     </variant>
   </biome>
   <biome Name="Rusty">
     <defaultVariant/>
     <variant Name="Weak">
-      <noun>▶macchia di ruggine</noun>
-      <adjective>▶arrugginito</adjective>
+      <noun>macchia di ruggine</noun>
+      <adjective>arrugginito</adjective>
     </variant>
     <variant Name="Medium">
-      <noun>▶campo di ruggine</noun>
-      <adjective>▶avvolto nella ruggine</adjective>
+      <noun>campo di ruggine</noun>
+      <adjective>avvolto nella ruggine</adjective>
     </variant>
     <variant Name="Strong">
-      <noun>▶palude di ruggine</noun>
+      <noun>palude di ruggine</noun>
     </variant>
   </biome>
   <biome Name="Psychic">

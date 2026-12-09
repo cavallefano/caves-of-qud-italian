@@ -8,7 +8,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
 
 -->
 <help Lang="it" Encoding="utf-8">
-  <topic name="Quickstart" DisplayName="▶Guida Rapida">▶
+  <topic name="Quickstart" DisplayName="Guida Rapida">
 Queste sono le nove cose che dovresti fare quando inizi la tua partita.
 Dopodiché, usa il resto di questa Guida come manuale di riferimento.
 
@@ -64,7 +64,7 @@ Cammina semplicemente fuori dallo schermo, oppure vai alla mappa del mondo con ~
 Per eseguire un attacco base, cammina semplicemente verso una creatura ostile.
 Oppure puoi usare un'abilità di attacco.
 </topic>
-  <topic name="Attributes" DisplayName="▶Attributi">▶
+  <topic name="Attributes" DisplayName="Attributi">
 [[{{C|Forza}}]]
 Il tuo punteggio di forza determina quanti danni corpo a corpo infliggi (migliorando
 la penetrazione dell'armatura), la tua capacità di resistere al movimento forzato
@@ -148,7 +148,7 @@ base di resistenza al calore è 0. A 100, sei immune ai danni da calore e la tua
 temperatura non può essere aumentata.
 
 </topic>
-  <topic name="Skills" DisplayName="▶Abilità">▶
+  <topic name="Skills" DisplayName="Abilità">
 Le tue abilità rappresentano le capacità che hai imparato nella tua vita. Ogni
 albero di abilità ha diverse abilità associate. Inizi con alcune abilità
 determinate dalla tua casta o vocazione. Puoi acquistare altre abilità spendendo
@@ -164,7 +164,7 @@ te l'ha concessa.
 Le abilità spesso ti concedono capacità attivate. Una volta acquistata un'abilità,
 puoi accedere alla tua nuova capacità attivata dal menu Gestisci Abilità ('~CmdAbilities').
 </topic>
-  <topic name="Mutations and Defects" DisplayName="▶Mutazioni e Difetti">▶
+  <topic name="Mutations and Defects" DisplayName="Mutazioni e Difetti">
 Le mutazioni sono poteri biologici speciali donati agli abitanti di Qud --
 i True Kin provenienti dalle arcologie esterne non possiedono mutazioni.
 Ci sono due tipi di mutazioni: fisiche e mentali. Ogni mutazione ha un punteggio
@@ -194,7 +194,7 @@ tua nuova abilità attivata dal menu Gestisci Abilità ('~CmdAbilities').
 I difetti sono mutazioni con effetti prevalentemente negativi. Certi mutanti
 iniziano con un singolo difetto. Non c'è punteggio associato ai difetti.
 </topic>
-  <topic name="Artifacts" DisplayName="▶Artefatti">▶
+  <topic name="Artifacts" DisplayName="Artefatti">
 Gli artefatti sono oggetti così tecnologicamente complessi che pochi degli
 abitanti di Qud li capiscono. Un artefatto non identificato ti apparirà come uno
 "Strano Artefatto". Puoi esaminare un artefatto per cercare di identificarlo.
@@ -205,7 +205,7 @@ volta che tenti di identificare qualcosa e fallisci, tuttavia, c'è una piccola
 probabilità che tu lo rompa. La tua probabilità di identificare con successo
 un artefatto è basata sul tuo punteggio di intelligenza.
 </topic>
-  <topic name="Tonics" DisplayName="▶Tonici">▶
+  <topic name="Tonics" DisplayName="Tonici">
 I tonici sono miscele chimiche che migliorano le tue statistiche mentali e fisiche
 in vari modi. Sono artefatti, quindi devi identificarli con successo per capire
 cosa fanno. Ingerire un tonico mentre sei sotto gli effetti di un altro è
@@ -222,7 +222,7 @@ un effetto indesiderato.
 I tonici possono essere preparati con l'abilità Armeggiare. Oltre ai bits,
 preparare un tonico richiede spesso un ingrediente naturale.
 </topic>
-  <topic name="Weapons and Armor" DisplayName="▶Armi e Armature">▶
+  <topic name="Weapons and Armor" DisplayName="Armi e Armature">
 [[{{C|Armi}}]]
 Ogni arma ha un valore di penetrazione e un valore di danno
 (ad esempio, {{C|→}}4, {{R|♥}}1d4). Il valore di penetrazione delle armi corpo a corpo è
@@ -238,7 +238,7 @@ La maggior parte dei pezzi di armatura hanno un valore armatura e un valore schi
 I pezzi di armatura possono modificare altre statistiche; premi 'l' su un pezzo
 di armatura per determinarne completamente il funzionamento.
 </topic>
-  <topic name="Combat" DisplayName="▶Combattimento">▶
+  <topic name="Combat" DisplayName="Combattimento">
 [[{{C|Combattimento Corpo a Corpo}}]]
 Il combattimento corpo a corpo è uno scontro tra due avversari adiacenti con armi
 corpo a corpo standard come spade, pugnali, asce e mazze. Per attaccare un
@@ -300,7 +300,7 @@ Se sei impegnato in combattimento corpo a corpo con più di un avversario ostile
 c'è una probabilità del 50% che ogni attacco a distanza che effettui vada fuori
 controllo (devii di 45 gradi a sinistra o a destra).
 </topic>
-  <topic name="Saving Throws" DisplayName="▶Tiri Salvezza">▶
+  <topic name="Saving Throws" DisplayName="Tiri Salvezza">
 Certi effetti o abilità richiedono alle creature di effettuare tiri salvezza o
 affrontarne le conseguenze. Ogni tiro salvezza ha un attributo e una difficoltà
 associati. Per superare un tiro salvezza, viene lanciato un 1d20 base e poi viene
@@ -309,7 +309,7 @@ supera la difficoltà, ce la fai. Altrimenti fallisci. Alcuni tiri salvezza cont
 le abilità delle creature aggiungono anche il modificatore dell'attributo della
 creatura alla difficoltà.
 </topic>
-  <topic name="Action Costs" DisplayName="▶Costi Azione">▶
+  <topic name="Action Costs" DisplayName="Costi Azione">
 Il tempo necessario per fare qualcosa è valutato in termini di costo azione.
 La maggior parte delle azioni ha un costo azione di 1000. La tua Rapidità aumenta
 la velocità con cui recuperi questo costo, permettendoti di agire più spesso
@@ -318,7 +318,7 @@ rispetto alle creature più lente.
 Alcune abilità, mutazioni e equipaggiamenti ti permettono di compiere azioni
 specifiche a un costo azione ridotto o nullo.
 </topic>
-  <topic name="Credits" DisplayName="▶Crediti">▶
+  <topic name="Credits" DisplayName="Crediti">
 
                                  [[{{C|Creato da}}
                       Brian Bucklew e Jason Grinblat
@@ -513,7 +513,7 @@ specifiche a un costo azione ridotto o nullo.
 
   ]]
 </topic>
-  <topic name="Open Source Licenses" DisplayName="▶Licenze Open Source">▶
+  <topic name="Open Source Licenses" DisplayName="Licenze Open Source">
 [[{{c|License for Harmony (https://github.com/pardeike/Harmony)}}
   {{W|MIT License}}
 

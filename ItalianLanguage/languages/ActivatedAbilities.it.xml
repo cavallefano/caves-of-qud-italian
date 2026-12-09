@@ -11,10 +11,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
 -->
 <activatedabilities Lang="it" Encoding="utf-8">
   <ability Command="CommandAmputateLimb">
-    <description>▶Ti amputi uno dei tuoi arti o l'arto di un compagno infetto.</description>
+    <description>Ti amputi uno dei tuoi arti o l'arto di un compagno infetto.</description>
   </ability>
   <ability Command="CommandFlyToggle">
-    <description>▶
+    <description>
         <p>Sorpassi il terreno e non puoi essere attaccato in mischia dalle creature a terra.</p>
         <br />
         <p>Ogni round, c'è una probabilità del <stat Name="CrashChance" />% che tu cada a terra.</p>
@@ -23,30 +23,30 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSwoopAttack">
-    <description>▶
+    <description>
         <p>Ti tuffi per attaccare un bersaglio a terra, usando un turno per attaccare e uno per tornare in aria.</p>
         <br />
         <p>C'è una probabilità del <stat Name="SwoopCrashChance" />% che tu cada a terra (raddoppiata se il tuo attacco viene bloccato da uno scudo).</p>
       </description>
   </ability>
   <ability Command="CommandEndBurrowing">
-    <description>▶Emergi dalla tua tana.</description>
+    <description>Emergi dalla tua tana.</description>
   </ability>
   <ability Command="CommandEndDomination">
-    <description>▶Smetti di dominare questa creatura.</description>
+    <description>Smetti di dominare questa creatura.</description>
   </ability>
   <ability Command="ShadeOilPhase">
-    <description>▶
+    <description>
         <p>Puoi attraversare oggetti solidi per brevi periodi di tempo.</p>
         <br />
         <statline Name="Duration" DisplayName="Durata" />
       </description>
   </ability>
   <ability Command="CommandEndSubmerged">
-    <description>▶Emergi dal tuo nascondiglio.</description>
+    <description>Emergi dal tuo nascondiglio.</description>
   </ability>
   <ability Command="ActivateFabricateFromSelf">
-    <description>▶
+    <description>
         <switch Name="BatchSize">
           <case Value="1"><p><gametext>Tu =fabricateVerb= =sample.a.name:single:asIfKnown= da =fabricateSource=.</gametext></p></case>
           <default><p><gametext>Tu =fabricateVerb= =sample.name:single:asIfKnown= da =fabricateSource=.</gametext></p></default>
@@ -58,7 +58,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandPlaceMine">
-    <description>▶
+    <description>
         <p>Posizioni <stat Name="MineAn" /> <stat Name="MineDisplayName" /> mina.</p>
         <br />
         <statline Name="MineTimer" DisplayName="Timer" Unit="round" HideValue="-1" />
@@ -66,7 +66,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandRunOver">
-    <description>▶
+    <description>
         <p>Carichi in linea retta e travolgi le creature sul tuo percorso.</p>
         <br />
         <statline Name="Damage" DisplayName="Danno" />
@@ -76,33 +76,33 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandClone">
-    <description>▶Cloni una creatura organica.</description>
+    <description>Cloni una creatura organica.</description>
   </ability>
   <ability Command="CommandTinkerTurret">
-    <description>▶
+    <description>
         <p>Costruisci <stat Name="An" /> <stat Name="TurretName" /> in uno spazio adiacente.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandEngulf">
-    <description>▶Inghiotti una creatura adiacente, consumandola viva e potenzialmente di più.</description>
+    <description>Inghiotti una creatura adiacente, consumandola viva e potenzialmente di più.</description>
   </ability>
   <ability Command="CommandToggleAnchorSpikes">
-    <description>▶Non puoi essere costretto a muoverti con mezzi fisici.</description>
+    <description>Non puoi essere costretto a muoverti con mezzi fisici.</description>
   </ability>
   <ability Command="CommandToggleAnomalyFumigator">
-    <description>▶Emetti nuvole di gas di normalità ogni turno.</description>
+    <description>Emetti nuvole di gas di normalità ogni turno.</description>
   </ability>
   <ability Command="CommandCathedraBlackOpal">
-    <description>▶
+    <description>
         <p>Spacchi il continuum spaziotemporale, teletrasportandoti in un luogo casuale di Qud.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandCathedraRuby">
-    <description>▶
+    <description>
         <p>Generi un campo di pirocinesi intorno a te, infliggendo danni e appiccando fuoco alle cose per 3 round.</p>
         <br />
         <statline Name="Area" DisplayName="Area" />
@@ -113,7 +113,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandCathedraSapphire">
-    <description>▶
+    <description>
         <p>Invochi una forza concussiva intorno a te. Le creature vengono spinte via dal centro dell'esplosione, stordite e subiscono danni da schiacciamento in fino a 3 incrementi.</p>
         <br />
         <statline Name="Area" DisplayName="Area" />
@@ -122,7 +122,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandCathedraWhiteOpal">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di glitter intorno a te.</p>
         <br />
         <statline Name="Duration" DisplayName="Durata" Unit="turno" />
@@ -130,48 +130,48 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandToggleFireSuppressionSystem">
-    <description>▶Scarica automaticamente gel ignifugo ogni round in cui sei in fiamme.</description>
+    <description>Scarica automaticamente gel ignifugo ogni round in cui sei in fiamme.</description>
   </ability>
   <ability Command="CommandRecomposite">
-    <description>▶
+    <description>
         <p>Ti teletrasporti in qualsiasi spazio esplorato sulla mappa.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandInflateAxons">
-    <description>▶
+    <description>
         <p>Ottieni +<stat Name="QuicknessBonus" /> Rapidità per <stat Name="QuicknessDuration" /> round, poi diventi lento per 10 round.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandEmergencyRecomposite">
-    <description>▶
+    <description>
         <p>Ti teletrasporti in un luogo casuale e esplorato sulla mappa.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandToggleMedassistModule">
-    <description>▶
+    <description>
         <p>Applica automaticamente fino a 8 iniettori caricati quando appropriato.</p>
         <br />
         <statline Name="Loadout" DisplayName="Equipaggiamento" />
       </description>
   </ability>
   <ability Command="CommandToggleCyberNightVision">
-    <description>▶Vedi nel buio.</description>
+    <description>Vedi nel buio.</description>
   </ability>
   <ability Command="CommandToggleNocturnalApex">
-    <description>▶
+    <description>
         <p>Ottieni +<stat Name="AgilityBonus" /> Agilità e +<stat Name="MovespeedBonus" /> velocità di movimento per <stat Name="Duration" /> round.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandActivateOnboardRecoilerImprinting">
-    <description>▶
+    <description>
         <p>Imprime il recoiler di bordo con una posizione in cui tornare.</p>
         <br />
         <statline Name="Location" DisplayName="Posizione attuale" />
@@ -179,7 +179,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandActivateOnboardRecoilerTeleporter">
-    <description>▶
+    <description>
         <p>Ti teletrasporti nella posizione programmata.</p>
         <br />
         <statline Name="Location" DisplayName="Posizione attuale" />
@@ -187,39 +187,39 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandTogglePenetratingRadar">
-    <description>▶
+    <description>
         <p>Ottieni visibilità totale in un raggio di <stat Name="Radius" /> intorno a te, bloccato solo da campi di forza e anomalie spaziotemporali.</p>
         <br />
       </description>
   </ability>
   <ability Command="CommandTogglePhaseHarmonicModulator">
-    <description>▶Puoi interagire sia con oggetti e creature in fase che fuori fase.</description>
+    <description>Puoi interagire sia con oggetti e creature in fase che fuori fase.</description>
   </ability>
   <ability Command="AlterHolographicVisage">
-    <description>▶Alteri la tua sembianza e ottieni +200 reputazione con la fazione scelta.</description>
+    <description>Alteri la tua sembianza e ottieni +200 reputazione con la fazione scelta.</description>
   </ability>
   <ability Command="CommandStasisEntangler">
-    <description>▶
+    <description>
         <p>Scegli una creatura in linea di vista. Tutte le altre creature vengono messe in campi di stasi per <stat Name="Duration" />.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandTogglePhaseAdaptiveScope">
-    <description>▶Quando spari con un'arma missilistica o lanci qualcosa, il tuo proiettile cambia fase per attraversare gli ostacoli e raggiungere il bersaglio.</description>
+    <description>Quando spari con un'arma missilistica o lanci qualcosa, il tuo proiettile cambia fase per attraversare gli ostacoli e raggiungere il bersaglio.</description>
   </ability>
   <ability Command="CommandFabricateForceKnife">
-    <description>▶Fabbrichi un coltello di forza che infligge 1d8 danni, ha un valore di penetrazione uguale al valore dell'armatura del bersaglio e ha +6 di gittata di lancio.</description>
+    <description>Fabbrichi un coltello di forza che infligge 1d8 danni, ha un valore di penetrazione uguale al valore dell'armatura del bersaglio e ha +6 di gittata di lancio.</description>
   </ability>
   <ability Command="ProjectStasisField">
-    <description>▶
+    <description>
         <p>Crea fino a <stat Name="Coverage" /> quadrati di campo di stasi che durano per <stat Name="Duration" />.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandActivateTetheredRecoilerTeleporter">
-    <description>▶
+    <description>
         <p>Ti teletrasporti nella posizione collegata.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
@@ -228,17 +228,17 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="ActivateAjiConch">
-    <description>▶
+    <description>
         <p>Soffi nella conchiglia e produci un cono di gas casuale.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandRecoil">
-    <description>▶Ti teletrasporti di ritorno in un luogo programmato.</description>
+    <description>Ti teletrasporti di ritorno in un luogo programmato.</description>
   </ability>
   <ability Command="ToggleHologramEmitter">
-    <description>▶
+    <description>
         <p>Generi <gametext>=maxDecoys= decoy olografici</gametext> di te stesso.</p>
         <br />
         <p>I decoy si muovono specularmente a te e attirano l'attenzione.</p>
@@ -247,7 +247,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="ToggleForceEmitter">
-    <description>▶
+    <description>
         <p>Generi un campo di forza intorno a te.</p>
         <br />
         <p>Crea un campo di forza 3x3 centrato su di te.</p>
@@ -256,7 +256,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandQuickenMind">
-    <description>▶
+    <description>
         <p>Sei accelerato da energia creativa.</p>
         <br />
         <p><stat Name="RefreshDescription" /></p>
@@ -264,7 +264,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="ActivateTeleprojector">
-    <description>▶
+    <description>
         <p>Proietti la tua mente in un robot adiacente e controlli le sue azioni mentre il tuo corpo rimane dormiente.</p>
         <br />
         <p>Attacco tecnologico contro un robot.</p>
@@ -276,7 +276,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="ConfigureTemperatureController">
-    <description>▶
+    <description>
         <p>Imposti una temperatura target e vieni riscaldato o raffreddato ogni round finché non la raggiungi.</p>
         <br />
         <statline Name="TemperatureChange" DisplayName="Variazione di temperatura per round" />
@@ -284,14 +284,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="ActivatePaxInfection">
-    <description>▶
+    <description>
         <p>Soffi spore e diffonda il Klanq.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="ActivateSkyshroud">
-    <description>▶
+    <description>
         <p>Inizi a scattare in una scia di fiamme e fumo.</p>
         <br />
         <p>Mentre scatti, ogni volta che ti muovi in una direzione, ti lanci verso il nemico o l'ostacolo più vicino ed esegui un attacco.</p>
@@ -305,7 +305,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="ActivateStopsvalinn">
-    <description>▶
+    <description>
         <p>Generi un muro di forza che ostacola il movimento dei robot.</p>
         <br />
         <p>Crea 3 spazi contigui di campo di forza mobile.</p>
@@ -314,12 +314,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandChangeGrip">
-    <description>▶
+    <description>
         <p>Cambi l'impugnatura sulla tua arma e la impugni come un altro tipo di arma.</p>
       </description>
   </ability>
   <ability Command="CommandBeguileCreature">
-    <description>▶
+    <description>
         <p>Affascini una creatura adiacente facendola diventare tua leal servente.</p>
         <br />
         <p>Attacco mentale contro una creatura con una mente.</p>
@@ -329,7 +329,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBurgeoning">
-    <description>▶
+    <description>
         <p>Fai crescere spontaneamente piante in un'area vicina, intralciando i tuoi nemici.</p>
         <br />
         <p>Le piante variano in base al rango della mutazione.</p>
@@ -339,7 +339,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandClairvoyance">
-    <description>▶
+    <description>
         <p>Ottieni brevemente la visione di un'area vicina.</p>
         <br />
         <statline Name="VisionRadius" DisplayName="Raggio di visione" />
@@ -348,7 +348,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandConfuse">
-    <description>▶
+    <description>
         <p>Confondi i nemici nelle vicinanze.</p>
         <br />
         <p>Le creature colpite agiscono in modo semi-casuale e ricevono una penalità di <stat Name="Penalty" /> alle loro abilità mentali.</p>
@@ -359,7 +359,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandCryokinesis">
-    <description>▶
+    <description>
         <p>Raffreddi un'area vicina con la tua mente, infliggendo danni e congelandola per 3 round.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -371,7 +371,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandDisintegration">
-    <description>▶
+    <description>
         <p>Disintegri la materia nelle vicinanze.</p>
         <br />
         <statline Name="Area" DisplayName="Area" />
@@ -382,7 +382,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandDominateCreature">
-    <description>▶
+    <description>
         <p>Strangoli mentalmente una creatura adiacente e controlli le sue azioni mentre il tuo corpo rimane dormiente.</p>
         <br />
         <p>Attacco mentale contro una creatura con una mente.</p>
@@ -392,7 +392,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandForceBubble">
-    <description>▶
+    <description>
         <p>Generi un campo di forza intorno a te.</p>
         <br />
         <p>Crea un campo di forza 3x3 centrato su di te.</p>
@@ -402,7 +402,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandForceWall">
-    <description>▶
+    <description>
         <p>Generi un muro di forza che ti protegge dai nemici.</p>
         <br />
         <p>Crea 9 quadrati contigui di campo di forza immobile.</p>
@@ -412,7 +412,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandKindle">
-    <description>▶
+    <description>
         <p>Accendi un piccolo fuoco con la tua mente.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -420,14 +420,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandLeyShift">
-    <description>▶
+    <description>
         <p>Modifichi il continuum spaziotemporale nella regione locale.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandLifeDrain">
-    <description>▶
+    <description>
         <p>Ti leghi a una creatura organica vicina e succhi la sua forza vitale.</p>
         <br />
         <p>Attacco mentale contro una creatura con una mente.</p>
@@ -439,7 +439,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandLase">
-    <description>▶
+    <description>
         <p>Concentri la tua luce ambientale in un raggio laser.</p>
         <p>Riduce temporaneamente il raggio della tua luce ambientale di 1.</p>
         <br />
@@ -448,7 +448,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandAmbientLight">
-    <description>▶
+    <description>
         <p>Produci luce ambientale entro un raggio di <stat Name="Radius" />.</p>
         <p>Puoi concentrare la luce in un raggio laser, riducendo temporaneamente il raggio di 1.</p>
         <br />
@@ -456,7 +456,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandMassMind">
-    <description>▶
+    <description>
         <p>Ricarica tutte le mutazioni mentali.</p>
         <p>Ogni uso attira leggermente più attenzione da intrusi psichici.</p>
         <br />
@@ -465,14 +465,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandMentalMirror">
-    <description>▶
+    <description>
         <p>Quando subisci un attacco mentale mentre lo Specchio Mentale non è in recupero, ottieni +<stat Name="BonusMA" /> MA. Se l'attacco non riesce a penetrare il tuo MA, viene riflesso contro il tuo attaccante.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandPrecognition">
-    <description>▶
+    <description>
         <p>Sbirci nel tuo futuro prossimo.</p>
         <br />
         <p>Puoi attivare questo potere e poi tornare al momento in cui l'hai attivato.</p>
@@ -482,12 +482,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandPrecognitionRevert">
-    <description>▶
+    <description>
         <p>Ripristina una visione precognitiva attiva al momento in cui è iniziata.</p>
       </description>
   </ability>
   <ability Command="CommandPsychometryMenu">
-    <description>▶
+    <description>
         <p>Leggi la storia degli artefatti toccandoli, scoprendo cosa fanno e come sono stati creati.</p>
         <br />
         <p>Identifica infallibilmente artefatti fino al livello di complessità <stat Name="IdentifyComplexity" />.</p>
@@ -497,7 +497,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandPyrokinesis">
-    <description>▶
+    <description>
         <p>Riscaldi un'area vicina con la tua mente, infliggendo danni e appiccando fuoco alle cose per 3 round.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -509,7 +509,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSpaceTimeVortex">
-    <description>▶
+    <description>
         <p>Spacchi il continuum spaziotemporale, scagliando le cose nelle vicinanze attraverso uno strappo nel tessuto cosmico.</p>
         <br />
         <p>Evoca un vortice che inghiotte tutto sul suo cammino.</p>
@@ -523,7 +523,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandStunningForce">
-    <description>▶
+    <description>
         <p>Invochi una forza concussiva in un'area vicina. Le creature vengono spinte via dal centro dell'esplosione, stordite e subiscono danni da schiacciamento in fino a 3 incrementi.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -533,7 +533,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSunderMind">
-    <description>▶
+    <description>
         <p>Spacchi la mente di un nemico, lasciandolo barcollante di dolore.</p>
         <br />
         <p>Per fino a 10 round, ti scontri psichicamente con un avversario, infliggendo danni ogni round.</p>
@@ -547,7 +547,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandTelepathy">
-    <description>▶
+    <description>
         <p>Puoi comunicare con gli altri attraverso l'etere psichico.</p>
         <br />
         <p>Chatta con chiunque nel campo visivo.</p>
@@ -555,7 +555,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandTeleport">
-    <description>▶
+    <description>
         <p>Ti teletrasporti in un luogo vicino.</p>
         <br />
         <p>Ti teletrasporti in un luogo casuale all'interno di un'area designata.</p>
@@ -564,21 +564,21 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandLeaderTeleport">
-    <description>▶
+    <description>
         <p>Ti teletrasporti in un luogo vicino al tuo leader.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandTeleportOther">
-    <description>▶
+    <description>
         <p>Teletrasporti una creatura adiacente in un luogo casuale nelle vicinanze.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandTemporalFugue">
-    <description>▶
+    <description>
         <p>Passi rapidamente avanti e indietro nel tempo, creando più copie di te stesso.</p>
         <br />
         <statline Name="Copies" DisplayName="Copie" />
@@ -587,7 +587,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandQuantumFugue">
-    <description>▶
+    <description>
         <p>Passi rapidamente avanti e indietro nel tempo, creando più copie di te stesso.</p>
         <br />
         <p>Abiti il corpo della copia più in salute quando l'effetto scade.</p>
@@ -597,7 +597,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandTimeDilation">
-    <description>▶
+    <description>
         <p>Distorci il tempo intorno a te per rallentare i tuoi nemici.</p>
         <br />
         <p>Le creature entro <stat Name="Range" /> spazi vengono rallentate in base a quanto sono vicine a te.</p>
@@ -609,7 +609,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandWillForceStrength">
-    <description>▶
+    <description>
         <p>Attraverso la pura forza di volontà, compi prodezze fisiche soprannaturali.</p>
         <br />
         <p>Aumenta il tuo attributo Forza di un importo pari al doppio del tuo bonus Ego.</p>
@@ -620,7 +620,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandWillForceAgility">
-    <description>▶
+    <description>
         <p>Attraverso la pura forza di volontà, compi prodezze fisiche soprannaturali.</p>
         <br />
         <p>Aumenta il tuo attributo Agilità di un importo pari al doppio del tuo bonus Ego.</p>
@@ -631,7 +631,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandWillForceToughness">
-    <description>▶
+    <description>
         <p>Attraverso la pura forza di volontà, compi prodezze fisiche soprannaturali.</p>
         <br />
         <p>Aumenta il tuo attributo Robustezza di un importo pari al doppio del tuo bonus Ego.</p>
@@ -642,7 +642,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSpitAcid">
-    <description>▶
+    <description>
         <p>Sputi una pozza di acido corrosivo.</p>
         <br />
         <p>Copre l'area con melma acida.</p>
@@ -652,7 +652,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBelchUrchins">
-    <description>▶
+    <description>
         <p>Rigurgiti vari ricci in un'area vicina.</p>
         <br />
         <statline Name="Amount" DisplayName="Numero di ricci" />
@@ -662,14 +662,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBurrow">
-    <description>▶
+    <description>
         <p>Puoi viaggiare sottoterra scavando.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandDecarbonizer">
-    <description>▶
+    <description>
         <p>Estrai carbonio dal materiale vivente.</p>
         <br />
         <p>Spara un raggio dopo un riscaldamento di 3 round che smembra gli arti dei bersagli.</p>
@@ -679,7 +679,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandScintillate">
-    <description>▶
+    <description>
         <p>Confondi le creature ostili nelle vicinanze in base al rango Confusione <stat Name="ConfusionRank" />.</p>
         <br />
         <p>Non puoi agire mentre scintilli.</p>
@@ -689,7 +689,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandFearAura">
-    <description>▶
+    <description>
         <p>Spaventi le creature intorno a te.</p>
         <br />
         <p>Fai fuggire le creature adiacenti nel terrore.</p>
@@ -698,7 +698,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandStoneGaze">
-    <description>▶
+    <description>
         <p>Trasformi le cose in pietra con il tuo sguardo.</p>
         <br />
         <p>Spara un raggio dopo un riscaldamento di 3 round che trasforma il bersaglio in pietra.</p>
@@ -708,7 +708,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandCrungleGaze">
-    <description>▶
+    <description>
         <p>Provochi sogni da svegli con il tuo sguardo.</p>
         <br />
         <p>Spara un raggio dopo un riscaldamento di 3 round che manda il bersaglio in un sogno da sveglio.</p>
@@ -718,7 +718,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandIrisdualBeam">
-    <description>▶
+    <description>
         <p>Emetti raggi di potere attraverso lo spettro della luce e della materia.</p>
         <br />
         <p>Spara <stat Name="Beams" /> raggi verso nemici casuali ogni round per <stat Name="Duration" />.</p>
@@ -726,21 +726,21 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandInfiltrate">
-    <description>▶
+    <description>
         <p>Ti teletrasporti in un luogo vicino e porti con te chiunque si trovi nel raggio <stat Name="TeleportRadius" /></p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandMagneticPulse">
-    <description>▶
+    <description>
         <p>Dopo un riscaldamento di un round, emetti un impulso con raggio <stat Name="Radius" /> che tenta di attirare oggetti metallici verso di te, incluso l'equipaggiamento indossato dalle creature.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandMassiveCharge">
-    <description>▶
+    <description>
         <p>Dopo un riscaldamento di un round, ti lanci in una carica distruttiva, distruggendo muri e spingendo le creature sul tuo percorso.</p>
         <br />
         <statline Name="Distance" DisplayName="Distanza di carica" />
@@ -748,7 +748,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSlog">
-    <description>▶
+    <description>
         <p>Spruzzi una pozza di liquido dal tuo spazio in un'area vicina.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -758,7 +758,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSpinWeb">
-    <description>▶
+    <description>
         <p>Tessy ragnatele di seta appiccicose.</p>
         <br />
         <p>Mentre tessi, lasci ragnatele sul tuo cammino mentre ti muovi.</p>
@@ -768,7 +768,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSpinSimpleWeb">
-    <description>▶
+    <description>
         <p>Tessy ragnatele di seta appiccicose.</p>
         <br />
         <p>Mentre tessi, lasci ragnatele sul tuo cammino mentre ti muovi.</p>
@@ -778,7 +778,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandStickyTongue">
-    <description>▶
+    <description>
         <p>Dopo un riscaldamento di un round, attiri la creatura più vicina verso di te con la lingua.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -786,7 +786,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandWaveformWorm">
-    <description>▶
+    <description>
         <p>Ti lanci in una direzione, infliggendo danni alle creature che attraversi.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -795,7 +795,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_ConfusionBreather">
-    <description>▶
+    <description>
         <p>Soffi gas confusionante.</p>
         <br />
         <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
@@ -804,7 +804,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_CorrosiveBreather">
-    <description>▶
+    <description>
         <p>Soffi gas corrosivo.</p>
         <br />
         <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
@@ -813,7 +813,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_FireBreather">
-    <description>▶
+    <description>
         <p>Soffi fuoco.</p>
         <br />
         <statline Name="Damage" DisplayName="Danno" />
@@ -823,7 +823,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_IceBreather">
-    <description>▶
+    <description>
         <p>Soffi ghiaccio.</p>
         <br />
         <statline Name="Damage" DisplayName="Danno" />
@@ -833,7 +833,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_NormalityBreather">
-    <description>▶
+    <description>
         <p>Soffi gas di normalità.</p>
         <br />
         <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
@@ -842,7 +842,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_PoisonBreather">
-    <description>▶
+    <description>
         <p>Soffi gas velenoso.</p>
         <br />
         <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
@@ -851,7 +851,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_ShameBreather">
-    <description>▶
+    <description>
         <p>Soffi gas della vergogna.</p>
         <br />
         <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
@@ -860,7 +860,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_SleepBreather">
-    <description>▶
+    <description>
         <p>Soffi gas soporifero.</p>
         <br />
         <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
@@ -869,7 +869,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBreathe_StunBreather">
-    <description>▶
+    <description>
         <p>Soffi gas stordente.</p>
         <br />
         <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
@@ -878,7 +878,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandReleaseAdrenaline">
-    <description>▶
+    <description>
         <p>Aumenti il flusso di adrenalina del tuo corpo per <stat Name="Duration" />.</p>
         <p>Mentre scorre, ottieni +<stat Name="QuicknessBonus" /> rapidità e le altre mutazioni fisiche guadagnano +<stat Name="MutationBonus" /> rango.</p>
         <br />
@@ -886,13 +886,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandDigUp">
-    <description>▶Scavi un passaggio verso l'alto.</description>
+    <description>Scavi un passaggio verso l'alto.</description>
   </ability>
   <ability Command="CommandDigDown">
-    <description>▶Scavi un passaggio verso il basso.</description>
+    <description>Scavi un passaggio verso il basso.</description>
   </ability>
   <ability Command="CommandToggleBurrowingClaws">
-    <description>▶
+    <description>
         <p>Hai artigli a forma di vanga che possono scavare attraverso la terra.</p>
         <br />
         <statline Name="WallPenetration" DisplayName="Penetrazione degli artigli contro i muri" />
@@ -900,10 +900,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandTightenCarapace">
-    <description>▶Puoi stringere il tuo <stat Name="CarapaceName" /> per raddoppiare il suo bonus VA con una penalità di -2 DV finché rimani fermo.</description>
+    <description>Puoi stringere il tuo <stat Name="CarapaceName" /> per raddoppiare il suo bonus VA con una penalità di -2 DV finché rimani fermo.</description>
   </ability>
   <ability Command="CommandDischarge">
-    <description>▶
+    <description>
         <p>Scarica tutta la carica elettrica tenuta per 1d4 danni per <stat Name="DischargeChunk" /> carica.</p>
         <p>La scarica può propagarsi ai bersagli adiacenti infliggendo danni ridotti, fino a 1 bersaglio per <stat Name="DischargeChunk" /> carica.</p>
         <p>Deve avere almeno <stat Name="DischargeChunk" /> carica per attivare.</p>
@@ -911,10 +911,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandToggleProvideCharge">
-    <description>▶Alimenta i dispositivi equipaggiati che hanno sistemi di alimentazione integrati.</description>
+    <description>Alimenta i dispositivi equipaggiati che hanno sistemi di alimentazione integrati.</description>
   </ability>
   <ability Command="CommandElectromagneticPulse">
-    <description>▶
+    <description>
         <p>Generi un impulso elettromagnetico che disabilita artefatti e macchine nelle vicinanze.</p>
         <br />
         <statline Name="Area" DisplayName="Area" Unit="centrato su di te" />
@@ -923,7 +923,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandFlamingRay">
-    <description>▶
+    <description>
         <p><stat Name="EmitText" /></p>
         <br />
         <p>Emette un raggio di fiamme di <stat Name="Range" /> quadrati nella direzione scelta.</p>
@@ -932,7 +932,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandFrostWebs">
-    <description>▶
+    <description>
         <p>Riempi un'area vicina di ragnatele ghiacciate.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -941,7 +941,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandSleepGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di gas soporifero intorno a te</p>
         <br />
         <p>Rilascia gas soporifero per <stat Name="Duration" />.</p>
@@ -949,7 +949,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandNormalityGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di gas di normalità intorno a te</p>
         <br />
         <p>Rilascia gas di normalità per <stat Name="Duration" />.</p>
@@ -957,7 +957,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandAcidGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di gas corrosivo intorno a te</p>
         <br />
         <p>Rilascia gas corrosivo per <stat Name="Duration" />.</p>
@@ -965,7 +965,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandPlasma">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di plasma intorno a te</p>
         <br />
         <p>Rilascia plasma per <stat Name="Duration" />.</p>
@@ -973,7 +973,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandDefoliantGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di defogliante intorno a te</p>
         <br />
         <p>Rilascia defogliante per <stat Name="Duration" />.</p>
@@ -981,7 +981,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandPoisonGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di gas velenoso intorno a te</p>
         <br />
         <p>Rilascia gas velenoso per <stat Name="Duration" />.</p>
@@ -989,7 +989,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandFungicideGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di fungicida intorno a te</p>
         <br />
         <p>Rilascia fungicida per <stat Name="Duration" />.</p>
@@ -997,7 +997,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandConfusionGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di gas confusionante intorno a te</p>
         <br />
         <p>Rilascia gas confusionante per <stat Name="Duration" />.</p>
@@ -1005,7 +1005,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="GasGenerationCommandGlitterGas">
-    <description>▶
+    <description>
         <p>Rilasci un'esplosione di glitter intorno a te</p>
         <br />
         <p>Rilascia glitter per <stat Name="Duration" />.</p>
@@ -1013,7 +1013,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSpitLiquid">
-    <description>▶
+    <description>
         <p>Sputi una pozza di <stat Name="Liquid" />.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -1022,7 +1022,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandMetamorphosis">
-    <description>▶
+    <description>
         <p>Assumi la forma di qualsiasi creatura che tocchi.</p>
         <br />
         <p>Puoi assumere solo la forma di creature di livello <stat Name="MaxLevel" /> o inferiore.</p>
@@ -1030,10 +1030,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandEndMetamorphosis">
-    <description>▶Smetti di assumere la forma di questa creatura.</description>
+    <description>Smetti di assumere la forma di questa creatura.</description>
   </ability>
   <ability Command="CommandTogglePhase">
-    <description>▶
+    <description>
         <p>Puoi attraversare oggetti solidi per brevi periodi di tempo.</p>
         <br />
         <statline Name="Duration" DisplayName="Durata"></statline>
@@ -1041,7 +1041,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandBask">
-    <description>▶
+    <description>
         <p>Ti crogioli alla luce del sole e assorbi i raggi nutrienti del sole invece di mangiare un pasto.</p>
         <br />
         <p>Ottieni un effetto metabolico speciale per <stat Name="DurationDay" Unit="giorno" />.</p>
@@ -1051,7 +1051,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandQuillFling">
-    <description>▶
+    <description>
         <p>Espelli il 10% delle tue <stat Name="Quills" /> in un'esplosione intorno a te.</p>
         <p>Le <stat Name="Quills" /> si rigenerano a un tasso approssimativo di <stat Name="RegenRate" /> per round.</p>
         <p>Se scendi sotto la metà delle tue <stat Name="Quills" />, perdi <stat Name="AVPenalty" /> VA.</p>
@@ -1061,7 +1061,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSpitSlime">
-    <description>▶
+    <description>
         <p>Produci una melma vischiosa che puoi sputare sulle cose.</p>
         <br />
         <p>Copre un'area con melma.</p>
@@ -1071,7 +1071,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSting">
-    <description>▶
+    <description>
         <p>Colpisci con il tuo pungiglione, colpendo automaticamente, penetrando e applicando il tuo veleno <stat Name="VenomType" />.</p>
         <br />
         <statline Name="StingerPen" DisplayName="Penetrazione del pungiglione" />
@@ -1086,7 +1086,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandRepellingForce">
-    <description>▶
+    <description>
         <p>Invochi una forza repulsiva nell'area circostante, scagliando indietro i nemici.</p>
         <br />
         <p>Le creature vengono spinte via dal centro dell'esplosione.</p>
@@ -1095,7 +1095,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandFreezingRay">
-    <description>▶
+    <description>
         <p><stat Name="EmitText" /></p>
         <br />
         <p>Emette un raggio di gelo di <stat Name="Range" /> quadrati nella direzione scelta.</p>
@@ -1104,12 +1104,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandPowerSwitch">
-    <description>▶
+    <description>
       <stat Name="ItemDescription" />
     </description>
   </ability>
   <ability Command="CommandFreezeBreath">
-    <description>▶
+    <description>
         <p><stat Name="EmitText" /></p>
         <br />
         <p>Emette un raggio di gelo di <stat Name="Range" /> quadrati nella direzione scelta.</p>
@@ -1118,10 +1118,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandDig">
-    <description>▶Scava automaticamente dalla tua posizione a una posizione bersaglio.</description>
+    <description>Scava automaticamente dalla tua posizione a una posizione bersaglio.</description>
   </ability>
   <ability Command="CommandToggleRunning">
-    <description>▶
+    <description>
         <p>Ti muovi velocemente <switch Name="PowerSkate"><case Value="true">e lasci dietro di te uno scarico infuocato</case><default>per una breve durata</default></switch>.</p>
         <br />
         <p><switch Name="Multipler"><case Value="100">Raddoppia</case><case Value="200">Triplica</case><default>+<stat Name="Multiplier" />%</default></switch> la tua velocità di movimento per <switch Name="PowerSkate"><case Value="true">finché non esaurisci il carburante</case><default><stat Name="Duration" /></default></switch>.</p>
@@ -1137,7 +1137,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandToggleTrashRifling">
-    <description>▶
+    <description>
         <p>Rovisti tra la spazzatura, con una <switch Name="RiflingSkills">
           <case Value="TrashDivining"><stat Name="Chance" />% di possibilità di mettere insieme indizi e apprendere un segreto casuale</case>
           <case Value="Scavenger">possibilità di recuperare rottami dalla pila</case>
@@ -1146,7 +1146,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandAcrobaticsJump">
-    <description>▶
+    <description>
         <p><switch Name="IsRangeIncreased"><case Value="true">Ti <switch Name="Rocket"><case Value="true">propulsi con razzo e salti</case></switch>in uno spazio libero nel raggio <stat Name="MinimumRange" />-<stat Name="Range" />.</case>
         <default>Ti <switch Name="Rocket"><case Value="true">propulsi con razzo e salti</case></switch>in uno spazio libero a <stat Name="Range" /> spazi di distanza.</default></switch></p>
         <switch Name="CanJumpOverCreatures">
@@ -1158,7 +1158,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandAxeBerserk">
-    <description>▶
+    <description>
         <p>Entri in una frenesia sanguinaria, e per <stat Name="Duration" /> la probabilità di smembrare con attacchi con ascia è del 100%.</p>
         <p>Non puoi usare Berserk se Smembrare è in cooldown, e usare Berserk mette Smembrare in cooldown.</p>
         <p>Devi impugnare un'ascia per attivare.</p>
@@ -1167,14 +1167,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandToggleDecapitate">
-    <description>▶
+    <description>
         <p>Le teste vengono aggiunte alla lista di arti che puoi smembrare.</p>
         <p>Tagliare l'unica testa di una creatura la uccide istantaneamente.</p>
         <p>Se la creatura ha più teste, iniziano a sanguinare abbondantemente (2-3 danni per turno; tiro salvezza Robustezza 35).</p>
       </description>
   </ability>
   <ability Command="CommandDismember">
-    <description>▶
+    <description>
         <p>Effettui un attacco con ascia contro un avversario. Se colpisci e penetri, smonti casualmente uno dei loro arti e iniziano a sanguinare.</p>
         <br />
         <statline Name="BleedDamage" DisplayName="Danno da sanguinamento" />
@@ -1183,7 +1183,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandAxeHookAndDrag">
-    <description>▶
+    <description>
         <p>Afferri un arto del tuo avversario con il tallone della tua ascia.</p>
         <p>Se riesci, ogni volta che ti muovi, trascini il tuo avversario con te e fai un attacco gratuito con la tua ascia.</p>
         <p>Il tuo avversario ha la possibilità di resistere al movimento e di liberarsi all'inizio del suo turno.</p>
@@ -1194,13 +1194,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandButcherToggle">
-    <description>▶Macelli i cadaveri su cui passi.</description>
+    <description>Macelli i cadaveri su cui passi.</description>
   </ability>
   <ability Command="CommandHarvestToggle">
-    <description>▶Raccogli le piante su cui passi.</description>
+    <description>Raccogli le piante su cui passi.</description>
   </ability>
   <ability Command="CommandFloorSmash">
-    <description>▶
+    <description>
         <p>Dopo un riscaldamento di 3 round, lanci una lastra di fulcrete a terra, infliggendo danni e creando una fossa nel quadrato bersaglio, con la possibilità di fosse aggiuntive nei quadrati adiacenti.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" />
@@ -1210,7 +1210,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSnapjawHowl">
-    <description>▶
+    <description>
         <p>Ululati e mandi in frenesia gli snapjaw nelle vicinanze.</p>
         <br />
         <statline Name="Radius" DisplayName="Raggio d'effetto" />
@@ -1219,10 +1219,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSubmerge">
-    <description>▶Ti immergi in uno specchio d'acqua.</description>
+    <description>Ti immergi in uno specchio d'acqua.</description>
   </ability>
   <ability Command="CommandConk">
-    <description>▶
+    <description>
         <p>Effettui un attacco con un manganello contro un avversario adiacente. Se colpisci, lo stordisci automaticamente per 3-4 round.</p>
         <p>Stordire un avversario già stordito lo tramortisce.</p>
         <p>Colpire un avversario tramortito lo fa perdere conoscenza per 30-40 round (gli avversari privi di sensi si svegliano storditi quando subiscono danni).</p>
@@ -1231,7 +1231,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandCudgelSlam">
-    <description>▶
+    <description>
         <p>Effettui un attacco con un manganello contro un avversario adiacente con +1 al tiro di penetrazione.</p>
         <p>Se colpisci, spingi il tuo avversario indietro fino a <stat Name="Distance" /> spazi, spingendo altre creature e sfondando muri se la loro VA è inferiore a 5 volte il tuo modificatore Forza.</p>
         <p>Gli avversari che vengono spinti vengono storditi per 1 round più un round aggiuntivo per ogni spazio spinto.</p>
@@ -1243,7 +1243,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSmashUp">
-    <description>▶
+    <description>
         <p>Per <stat Name="Duration" />, la probabilità di stordire con attacchi con manganello è del 100% e Slam non ha cooldown.</p>
         <p>Non puoi usare Demolisci se Slam è in cooldown, e usare Demolisci mette Slam in cooldown.</p>
         <p>Devi impugnare un manganello per attivare.</p>
@@ -1252,52 +1252,52 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandFlurry">
-    <description>▶
+    <description>
         <p>Effettui un attacco con ogni arto che impugna un'arma, inclusi gli arti extra concessi da mutazione o tecnologia.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandSingleWeaponFighting">
-    <description>▶Non effettui attacchi con la mano secondaria in cambio della maestria con una singola arma.</description>
+    <description>Non effettui attacchi con la mano secondaria in cambio della maestria con una singola arma.</description>
   </ability>
   <ability Command="CommandHeavyWeaponsSweep">
-    <description>▶
+    <description>
         <p>Spari <stat Name="Shots" /> colpi con la tua arma pesante, spazzando su un cono di <stat Name="ConeWidth" /> gradi. L'arma pesante viene ricaricata prima di ogni colpo.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandAggressiveStance">
-    <description>▶
+    <description>
         <p>Mentre impugni una lama lunga nella mano principale, ottieni +<stat Name="PenBonus" /> ai tuoi tiri di penetrazione ma -<stat Name="HitPenalty" /> al colpire.</p>
         <br />
         <p>Le posizioni possono influenzare anche altre abilità.</p>
       </description>
   </ability>
   <ability Command="CommandDefensiveStance">
-    <description>▶
+    <description>
         <p>Mentre impugni una lama lunga nella mano principale, ottieni +<stat Name="DVBonus" /> DV.</p>
         <br />
         <p>Le posizioni possono influenzare anche altre abilità.</p>
       </description>
   </ability>
   <ability Command="CommandDeathblow">
-    <description>▶
+    <description>
         <p>Per i prossimi <stat Name="Duration" />, Affondo e Fendente non hanno cooldown.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
   <ability Command="CommandDuelingStance">
-    <description>▶
+    <description>
         <p>Mentre impugni una lama lunga nella mano principale, ottieni +<stat Name="HitBonus" /> al colpire.</p>
         <br />
         <p>Le posizioni possono influenzare anche altre abilità.</p>
       </description>
   </ability>
   <ability Command="CommandLunge">
-    <description>▶
+    <description>
         <p>{{W|Posizione aggressiva}}: Si lancia attraverso uno spazio vuoto verso un avversario e attacca con +2 al tiro di penetrazione. Devi lanciarti attraverso lo spazio vuoto.</p>
         <br />
         <p>{{W|Posizione difensiva}}: Attacca un avversario e poi si lancia indietro di 2 spazi.</p>
@@ -1310,7 +1310,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSwipe">
-    <description>▶
+    <description>
         <p>{{W|Posizione aggressiva}}: Effettua un attacco contro tutti gli avversari adiacenti.</p>
         <br />
         <p>{{W|Posizione difensiva}}: Spinge tutte le creature adiacenti di 1 spazio e tenta di far cadere gli avversari. (Tiro salvezza Forza / Agilità; difficoltà 30)</p>
@@ -1323,7 +1323,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandPersuasionBerate">
-    <description>▶
+    <description>
         <p>Vergogni una creatura vicina, infliggendole -4 a DV, al colpire, Ego e Volontà, e -10% alla Rapidità.</p>
         <br />
         <statline Name="Duration" DisplayName="Durata" />
@@ -1332,7 +1332,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandIntimidate">
-    <description>▶
+    <description>
         <p>Terrorizzate le creature ostili adiacenti facendole fuggire da te per <stat Name="Duration" />.</p>
         <br />
         <p>Attacco mentale contro le creature con mente.</p>
@@ -1341,7 +1341,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandPersuasionMenacingStare">
-    <description>▶
+    <description>
         <p>Fissi negli occhi un avversario e lo fai fuggire nel terrore.</p>
         <br />
         <p>Attacco mentale contro le creature con mente.</p>
@@ -1351,7 +1351,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandProselytize">
-    <description>▶
+    <description>
         <p>Persuadi una creatura intelligente ad unirti.</p>
         <br />
         <p>Ego + livello del personaggio vs. MA + livello del personaggio</p>
@@ -1359,7 +1359,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandRebukeRobot">
-    <description>▶
+    <description>
         <p>Redarguisci un robot facendolo allontanare o unirsi a te.</p>
         <br />
         <p>Attacco basato sull'Ego contro un robot.</p>
@@ -1367,10 +1367,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandToggleAkimbo">
-    <description>▶Ogni volta che effettui un attacco a distanza mentre impugni più pistole, spari un colpo con ognuna di esse.</description>
+    <description>Ogni volta che effettui un attacco a distanza mentre impugni più pistole, spari un colpo con ognuna di esse.</description>
   </ability>
   <ability Command="CommandPistolEmptyTheClips">
-    <description>▶
+    <description>
         <p>Sparare con una pistola richiede solo mezzo round invece di un round completo.</p>
         <br />
         <statline Name="Duration" DisplayName="Durata" />
@@ -1378,7 +1378,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandMarkTarget">
-    <description>▶
+    <description>
         <p>Trascorri un turno ad inquadrare un bersaglio e lo marchi.</p>
         <br />
         <p>Ogni volta che spari a un bersaglio marcato con un arco o fucile, la tua agilità è trattata come se fosse 2 punti più alta ai fini della precisione.</p>
@@ -1389,7 +1389,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandDisciplineMeditate">
-    <description>▶
+    <description>
         <p>Mentre mediti, ti rigeneri tre volte più velocemente e gli effetti di stato negativi svaniscono tre volte più velocemente.</p>
         <br />
         <p>L'unica azione che puoi compiere mentre mediti è Aspettare.</p>
@@ -1402,7 +1402,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandShieldWall">
-    <description>▶
+    <description>
         <p>Per i prossimi tre round, blocchi automaticamente tutti gli attacchi mischia in arrivo.</p>
         <br />
         <p>Non può essere usato con i buckler.</p>
@@ -1410,7 +1410,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandShieldSlam">
-    <description>▶
+    <description>
         <p>Atterri un avversario con il tuo scudo e gli infliggi danni.</p>
         <br />
         <p>Ogni volta che carichi un avversario con uno scudo equipaggiato, ottieni un attacco gratuito di Colpo con Scudo contro di lui.</p>
@@ -1421,7 +1421,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandHobble">
-    <description>▶
+    <description>
         <p>Effettui un attacco con una lama corta nella mano principale, cercando un punto debole nell'armatura del tuo avversario. Se colpisci, penetri esattamente una volta e lo azzoppi.</p>
         <br />
         <statline Name="HobbleEffect" DisplayName="Effetto azzoppamento" />
@@ -1430,10 +1430,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandToggleRejoinder">
-    <description>▶Una volta per round, quando un avversario ti manca con un attacco mischia, c'è il 40% di possibilità che tu faccia un attacco gratuito con una lama corta che stai impugnando.</description>
+    <description>Una volta per round, quando un avversario ti manca con un attacco mischia, c'è il 40% di possibilità che tu faccia un attacco gratuito con una lama corta che stai impugnando.</description>
   </ability>
   <ability Command="CommandShank">
-    <description>▶
+    <description>
         <p>Effettui un attacco mischia con una lama corta nella mano principale (preferita) o nella mano secondaria. Se colpisci, l'attacco ottiene +2 ai tiri di penetrazione per ogni effetto di stato negativo di cui soffre il tuo avversario.</p>
         <br />
         <statline Name="PrimaryHandCooldown" DisplayName="Cooldown mano principale" Unit="round" />
@@ -1441,14 +1441,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandSurvivalCamp">
-    <description>▶
+    <description>
         <p>Accendi un fuoco da campo per cucinare pasti e conservare alimenti.</p>
         <br />
         <p>Non puoi accamparti mentre sei in combattimento.</p>
       </description>
   </ability>
   <ability Command="CommandMeleeCharge">
-    <description>▶
+    <description>
         <p>Carichi in avanti ed effettui un attacco mischia con +1 al tiro di penetrazione.</p>
         <br />
         <statline Name="Range" DisplayName="Raggio" Unit="spazi" />
@@ -1456,7 +1456,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandTacticsJuke">
-    <description>▶
+    <description>
         <p>Ti muovi di uno spazio senza costo d'azione, scambiando posizione se c'è una creatura nello spazio target. </p>
         <br />
         <p>Puoi scambiare posizione con creature ostili.</p>
@@ -1465,21 +1465,21 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandDeployTurret">
-    <description>▶Posiziona un'arma missilistica come torretta statica e riforniscila di munizioni.</description>
+    <description>Posiziona un'arma missilistica come torretta statica e riforniscila di munizioni.</description>
   </ability>
   <ability Command="CommandLayMine">
-    <description>▶Posiziona una granata come mina.</description>
+    <description>Posiziona una granata come mina.</description>
   </ability>
   <ability Command="CommandLayMineTimed">
-    <description>▶Posiziona una granata come bomba a orologeria.</description>
+    <description>Posiziona una granata come bomba a orologeria.</description>
   </ability>
   <ability Command="CommandRechargeObject">
-    <description>▶Ricarica una cella energetica o un condensatore con pezzi di bricolage.</description>
+    <description>Ricarica una cella energetica o un condensatore con pezzi di bricolage.</description>
   </ability>
   <ability Command="CommandReleaseVehicle">
-    <description>▶Esci dal sedile del pilota del veicolo in cui ti trovi.</description>
+    <description>Esci dal sedile del pilota del veicolo in cui ti trovi.</description>
   </ability>
   <ability Command="CommandSeatEject">
-    <description>▶Tu e i tuoi compagni seduti venite espulsi con forza dal veicolo in cui vi trovate.</description>
+    <description>Tu e i tuoi compagni seduti venite espulsi con forza dal veicolo in cui vi trovate.</description>
   </ability>
 </activatedabilities>

@@ -15,55 +15,55 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
 
 -->
 <options Lang="it" Encoding="utf-8">
-  <option ID="OptionMasterVolume" DisplayText="▶Volume principale" Category="▶Audio" />
-  <option ID="OptionSound" DisplayText="▶Effetti sonori" Category="▶Audio" />
-  <option ID="OptionSoundVolume" DisplayText="▶Volume effetti sonori" Category="▶Audio" />
-  <option ID="OptionMusic" DisplayText="▶Musica" Category="▶Audio" />
-  <option ID="OptionMusicVolume" DisplayText="▶Volume musica" Category="▶Audio" />
-  <option ID="OptionAmbient" DisplayText="▶Suoni ambientali" Category="▶Audio" />
-  <option ID="OptionAmbientVolume" DisplayText="▶Volume ambientale" Category="▶Audio" />
-  <option ID="OptionUseInterfaceSounds" DisplayText="▶Suoni interfaccia" Category="▶Audio" />
-  <option ID="OptionInterfaceVolume" DisplayText="▶Volume interfaccia" Category="▶Audio" />
-  <option ID="OptionUseCombatSounds" DisplayText="▶Suoni combattimento" Category="▶Audio" />
-  <option ID="OptionCombatVolume" DisplayText="▶Volume combattimento" Category="▶Audio" />
-  <option ID="OptionPlayFireSounds" DisplayText="▶Suoni crepitio del fuoco" Category="▶Audio" />
-  <option ID="OptionDisplayBrightness" DisplayText="▶Luminosità" Category="▶Grafica" />
-  <option ID="OptionDisplayContrast" DisplayText="▶Contrasto" Category="▶Grafica" />
-  <option ID="OptionDisplayFullscreen" DisplayText="▶Schermo intero" Category="▶Grafica" />
-  <option ID="OptionDisplayResolution" DisplayText="▶Risoluzione schermo intero" Category="▶Grafica" />
-  <option ID="OptionDisplayFramerate" DisplayText="▶Frequenza fotogrammi" Category="▶Grafica" Values="10|▶10,20|▶20,30|▶30,40|▶40,50|▶50,60|▶60,120|▶120,Unlimited|▶Illimitato,VSync|▶VSync" />
-  <option ID="OptionUseTiles" DisplayText="▶Abilita grafica a tile" Category="▶Grafica" />
-  <option ID="OptionDisplayVignette" DisplayText="▶Mostra effetto vignetta" Category="▶Grafica" />
-  <option ID="OptionDisplayScanlines" DisplayText="▶Mostra scanline" Category="▶Grafica" />
-  <option ID="OptionUseOverlayCombatEffects" DisplayText="▶Mostra animazioni combattimento" Category="▶Grafica" />
-  <option ID="OptionUseOverlayDamageText" DisplayText="▶Mostra numeri danno fluttuanti" Category="▶Grafica" />
-  <option ID="OptionUseParticleVFX" DisplayText="▶Mostra effetti visivi moderni" Category="▶Grafica" />
-  <option ID="OptionUseTextParticleVFX" DisplayText="▶Mostra effetti visivi ASCII" Category="▶Grafica" />
-  <option ID="OptionDisableFloorTextures" DisplayText="▶Disabilita texture pavimento" Category="▶Grafica" />
-  <option ID="OptionDisableBloodsplatter" DisplayText="▶Disabilita schizzi di sangue" Category="▶Grafica" />
-  <option ID="OptionDisableSmoke" DisplayText="▶Disabilita effetti fumo" Category="▶Grafica" />
-  <option ID="OptionDisableImposters" DisplayText="▶Disabilita effetti grafici moderni basati su tile" Category="▶Grafica" />
-  <option ID="OptionMainMenuBackground" DisplayText="▶Arte sfondo menu principale" Category="▶Grafica" Values="Modern|▶Moderno,Classic|▶Classico" />
-  <option ID="OptionImposterChars" DisplayText="▶Tile testo imposter" Category="▶Grafica" />
-  <option ID="OptionsKeybindings" DisplayText="▶Mappatura controlli" Category="▶Controlli" SearchKeywords="▶Assegnazioni controlli" />
-  <option ID="OptionKeyRepeatDelay" DisplayText="▶Ritardo ripetizione tasto" ConsoleDisplayText="▶Ritardo ripetizione pulsante" Category="▶Controlli" />
-  <option ID="OptionKeyRepeatRate" DisplayText="▶Frequenza ripetizione tasto" ConsoleDisplayText="▶Frequenza ripetizione pulsante" Category="▶Controlli" />
-  <option ID="OptionMouseInput" DisplayText="▶Abilita input mouse" Category="▶Controlli" />
-  <option ID="OptionMouseMovement" DisplayText="▶Abilita movimento mouse" Category="▶Controlli" />
-  <option ID="OptionMouseScrollWheel" DisplayText="▶Abilita rotella per zoom" Category="▶Controlli" />
-  <option ID="OptionCapInputBuffer" DisplayText="▶Limita il buffer di input a due comandi" Category="▶Controlli" />
-  <option ID="OptionDisableFullscreenColorEffects" DisplayText="▶Disabilita effetti colore a schermo intero (per daltonici)" Category="▶Accessibilità" />
-  <option ID="OptionAlphanumericBits" DisplayText="▶Mostra bit con alfanumerici invece di punti (per daltonici)" Category="▶Accessibilità" />
-  <option ID="OptionDisableTextAnimationEffects" DisplayText="▶Disabilita la maggior parte degli effetti lampeggianti basati su tile" Category="▶Accessibilità" />
-  <option ID="OptionDisableAllIdleTileAnimations" DisplayText="▶Disabilita tutte le animazioni idle basate su tile" Category="▶Accessibilità" />
-  <option ID="OptionDisableTextWarpEffects" DisplayText="▶Disabilita gli effetti di distorsione schermo basati su tile" Category="▶Accessibilità" />
-  <option ID="OptionDisableFullscreenWarpEffects" DisplayText="▶Disabilita gli effetti di distorsione a schermo intero" Category="▶Accessibilità" />
-  <option ID="OptionModernUI" DisplayText="▶Abilita interfaccia moderna" Category="▶Interfaccia" />
-  <option ID="OptionPrereleaseStageScale" DisplayText="▶Scala UI" Category="▶Interfaccia" Values="auto|▶auto,auto x1.25|▶auto x1.25,auto x1.5|▶auto x1.5,.5|▶.5,.75|▶.75,1.0|▶1.0,1.25|▶1.25,1.5|▶1.5,2|▶2" />
-  <option ID="OptionModernCharacterSheet" DisplayText="▶Abilita scheda personaggio moderna" Category="▶Interfaccia" />
-  <option ID="OptionCharacterSheetAdditionalScale" DisplayText="▶Percentuale scala scheda personaggio" Category="▶Interfaccia" />
-  <option ID="OptionPlayScale" DisplayText="▶Scala area di gioco" Category="▶Interfaccia" SearchKeywords="▶Adatta Copri Pixel Perfect" Values="Fit|▶Adatta,Cover|▶Copri,Pixel Perfect|▶Pixel Perfect">
-    <helptext>▶
+  <option ID="OptionMasterVolume" DisplayText="Volume principale" Category="Audio" />
+  <option ID="OptionSound" DisplayText="Effetti sonori" Category="Audio" />
+  <option ID="OptionSoundVolume" DisplayText="Volume effetti sonori" Category="Audio" />
+  <option ID="OptionMusic" DisplayText="Musica" Category="Audio" />
+  <option ID="OptionMusicVolume" DisplayText="Volume musica" Category="Audio" />
+  <option ID="OptionAmbient" DisplayText="Suoni ambientali" Category="Audio" />
+  <option ID="OptionAmbientVolume" DisplayText="Volume ambientale" Category="Audio" />
+  <option ID="OptionUseInterfaceSounds" DisplayText="Suoni interfaccia" Category="Audio" />
+  <option ID="OptionInterfaceVolume" DisplayText="Volume interfaccia" Category="Audio" />
+  <option ID="OptionUseCombatSounds" DisplayText="Suoni combattimento" Category="Audio" />
+  <option ID="OptionCombatVolume" DisplayText="Volume combattimento" Category="Audio" />
+  <option ID="OptionPlayFireSounds" DisplayText="Suoni crepitio del fuoco" Category="Audio" />
+  <option ID="OptionDisplayBrightness" DisplayText="Luminosità" Category="Grafica" />
+  <option ID="OptionDisplayContrast" DisplayText="Contrasto" Category="Grafica" />
+  <option ID="OptionDisplayFullscreen" DisplayText="Schermo intero" Category="Grafica" />
+  <option ID="OptionDisplayResolution" DisplayText="Risoluzione schermo intero" Category="Grafica" />
+  <option ID="OptionDisplayFramerate" DisplayText="Frequenza fotogrammi" Category="Grafica" Values="10|10,20|20,30|30,40|40,50|50,60|60,120|120,Unlimited|Illimitato,VSync|VSync" />
+  <option ID="OptionUseTiles" DisplayText="Abilita grafica a tile" Category="Grafica" />
+  <option ID="OptionDisplayVignette" DisplayText="Mostra effetto vignetta" Category="Grafica" />
+  <option ID="OptionDisplayScanlines" DisplayText="Mostra scanline" Category="Grafica" />
+  <option ID="OptionUseOverlayCombatEffects" DisplayText="Mostra animazioni combattimento" Category="Grafica" />
+  <option ID="OptionUseOverlayDamageText" DisplayText="Mostra numeri danno fluttuanti" Category="Grafica" />
+  <option ID="OptionUseParticleVFX" DisplayText="Mostra effetti visivi moderni" Category="Grafica" />
+  <option ID="OptionUseTextParticleVFX" DisplayText="Mostra effetti visivi ASCII" Category="Grafica" />
+  <option ID="OptionDisableFloorTextures" DisplayText="Disabilita texture pavimento" Category="Grafica" />
+  <option ID="OptionDisableBloodsplatter" DisplayText="Disabilita schizzi di sangue" Category="Grafica" />
+  <option ID="OptionDisableSmoke" DisplayText="Disabilita effetti fumo" Category="Grafica" />
+  <option ID="OptionDisableImposters" DisplayText="Disabilita effetti grafici moderni basati su tile" Category="Grafica" />
+  <option ID="OptionMainMenuBackground" DisplayText="Arte sfondo menu principale" Category="Grafica" Values="Modern|Moderno,Classic|Classico" />
+  <option ID="OptionImposterChars" DisplayText="Tile testo imposter" Category="Grafica" />
+  <option ID="OptionsKeybindings" DisplayText="Mappatura controlli" Category="Controlli" SearchKeywords="Assegnazioni controlli" />
+  <option ID="OptionKeyRepeatDelay" DisplayText="Ritardo ripetizione tasto" ConsoleDisplayText="Ritardo ripetizione pulsante" Category="Controlli" />
+  <option ID="OptionKeyRepeatRate" DisplayText="Frequenza ripetizione tasto" ConsoleDisplayText="Frequenza ripetizione pulsante" Category="Controlli" />
+  <option ID="OptionMouseInput" DisplayText="Abilita input mouse" Category="Controlli" />
+  <option ID="OptionMouseMovement" DisplayText="Abilita movimento mouse" Category="Controlli" />
+  <option ID="OptionMouseScrollWheel" DisplayText="Abilita rotella per zoom" Category="Controlli" />
+  <option ID="OptionCapInputBuffer" DisplayText="Limita il buffer di input a due comandi" Category="Controlli" />
+  <option ID="OptionDisableFullscreenColorEffects" DisplayText="Disabilita effetti colore a schermo intero (per daltonici)" Category="Accessibilità" />
+  <option ID="OptionAlphanumericBits" DisplayText="Mostra bit con alfanumerici invece di punti (per daltonici)" Category="Accessibilità" />
+  <option ID="OptionDisableTextAnimationEffects" DisplayText="Disabilita la maggior parte degli effetti lampeggianti basati su tile" Category="Accessibilità" />
+  <option ID="OptionDisableAllIdleTileAnimations" DisplayText="Disabilita tutte le animazioni idle basate su tile" Category="Accessibilità" />
+  <option ID="OptionDisableTextWarpEffects" DisplayText="Disabilita gli effetti di distorsione schermo basati su tile" Category="Accessibilità" />
+  <option ID="OptionDisableFullscreenWarpEffects" DisplayText="Disabilita gli effetti di distorsione a schermo intero" Category="Accessibilità" />
+  <option ID="OptionModernUI" DisplayText="Abilita interfaccia moderna" Category="Interfaccia" />
+  <option ID="OptionPrereleaseStageScale" DisplayText="Scala UI" Category="Interfaccia" Values="auto|auto,auto x1.25|auto x1.25,auto x1.5|auto x1.5,.5|.5,.75|.75,1.0|1.0,1.25|1.25,1.5|1.5,2|2" />
+  <option ID="OptionModernCharacterSheet" DisplayText="Abilita scheda personaggio moderna" Category="Interfaccia" />
+  <option ID="OptionCharacterSheetAdditionalScale" DisplayText="Percentuale scala scheda personaggio" Category="Interfaccia" />
+  <option ID="OptionPlayScale" DisplayText="Scala area di gioco" Category="Interfaccia" SearchKeywords="Adatta Copri Pixel Perfect" Values="Fit|Adatta,Cover|Copri,Pixel Perfect|Pixel Perfect">
+    <helptext>
         Controlla come l'area di gioco viene ridimensionata nello spazio non occupato dall'interfaccia.
 
         {{W|Fit}}: Adatta l'intera area di gioco allo schermo. Potrebbe richiedere bande nere.
@@ -71,169 +71,169 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
         {{W|Pixel Perfect}}: Ridimensiona l'area di gioco a un multiplo intero del pixel art. Massimizza la nitidezza.
       </helptext>
   </option>
-  <option ID="OptionTileScale" DisplayText="▶Scala grafica tile pixel perfect" Category="▶Interfaccia" Values="1|▶1,2|▶2,3|▶3,4|▶4,5|▶5,6|▶6,7|▶7,8|▶8" />
-  <option ID="OptionAbilityBarMode" DisplayText="▶Modalità barra abilità" Category="▶Interfaccia" Values="Full|▶Completa,Compact|▶Compatta" />
-  <option ID="OptionOverlayMinimap" DisplayText="▶Mostra minimappa" Category="▶Interfaccia" />
-  <option ID="OptionOverlayNearbyObjects" DisplayText="▶Mostra lista oggetti vicini" Category="▶Interfaccia" />
-  <option ID="OptionOverlayNearbyObjectsLocal" DisplayText="▶Lista oggetti vicini: mostra solo il contenuto della cella corrente" Category="▶Interfaccia" />
-  <option ID="OptionOverlayNearbyObjectsPools" DisplayText="▶Lista oggetti vicini: mostra pozze di liquido" Category="▶Interfaccia" />
-  <option ID="OptionOverlayNearbyObjectsPlants" DisplayText="▶Lista oggetti vicini: mostra piante" Category="▶Interfaccia" />
-  <option ID="OptionOverlayNearbyObjectsTakeable" DisplayText="▶Lista oggetti vicini: mostra solo oggetti raccoglibili" Category="▶Interfaccia" />
-  <option ID="OptionMessageLineLogScale" DisplayText="▶Dimensione font log messaggi (pt)" Category="▶Interfaccia" />
-  <option ID="OptionDockMovable" DisplayText="▶Ancora log messaggi &amp;&amp; minimappa" Category="▶Interfaccia" Values="Unset|▶Non impostato,Right|▶Destra,Left|▶Sinistra,Flip|▶Inverti" />
-  <option ID="OptionDockOpacity" DisplayText="▶Opacità sfondo ancora" Category="▶Interfaccia" />
-  <option ID="OptionMouseCursor" DisplayText="▶Aspetto cursore mouse" Category="▶Interfaccia" Values="System|▶Sistema,Default|▶Predefinito,Alternate|▶Alternativo" />
-  <option ID="OptionMouseAutoHideCursorEnabled" DisplayText="▶Nascondi automaticamente il cursore mouse quando inattivo" Category="▶Interfaccia" />
-  <option ID="OptionControllerFont" DisplayText="▶Aspetto pulsanti gamepad" Category="▶Interfaccia" Values="Auto|▶Auto,KBM|▶KBM,XBox|▶XBox,PS|▶PS,XBox Filled|▶XBox Filled,PS Filled|▶PS Filled,Switch|▶Switch" />
-  <option ID="OptionFloatingKeyboard" DisplayText="▶Mostra tastiera overlay per input su dispositivi supportati" Category="▶Interfaccia" />
-  <option ID="OptionZoomSensitivity" DisplayText="▶Sensibilità zoom" Category="▶Interfaccia" />
-  <option ID="OptionTooltipDelay" DisplayText="▶Ritardo tooltip (ms)" Category="▶Interfaccia" />
-  <option ID="Option@HPColor" DisplayText="▶Colora il glifo del personaggio in base alla salute" Category="▶Interfaccia" />
-  <option ID="Option@AlwaysHPColor" DisplayText="▶Ignora tutti gli effetti che ricolorano il glifo del personaggio, eccetto lo stato di salute" Category="▶Interfaccia" />
-  <option ID="Option@MutationColor" DisplayText="▶Permetti alle mutazioni di ricolorare il glifo del personaggio" Category="▶Interfaccia" />
-  <option ID="OptionDisplayMousableZoneTransitionBorder" DisplayText="▶Mostra frecce di transizione zona cliccabili con il mouse" Category="▶Interfaccia" />
-  <option ID="OptionShiftHidesSidebar" DisplayText="▶Shift nasconde la barra laterale" Category="▶Interfaccia" />
-  <option ID="OptionAllowFramelessZoomOut" DisplayText="▶Con zoom massimo, rimuovi la cornice UI dalla schermata di gioco principale" Category="▶Interfaccia" />
-  <option ID="OptionHighlightStairs" DisplayText="▶Evidenzia sempre le scale" Category="▶Interfaccia" />
-  <option ID="OptionLogTurnSeparator" DisplayText="▶Aggiungi un separatore di riga alla fine di ogni turno in combattimento" Category="▶Interfaccia" />
-  <option ID="OptionIndentBodyParts" DisplayText="▶Rientra le parti del corpo per attaccamento nella schermata Equipaggiamento" Category="▶Interfaccia" />
-  <option ID="OptionShowDetailedWeaponStats" DisplayText="▶Mostra penetrazione e danno dettagliati nelle denominazioni delle armi" Category="▶Interfaccia" />
-  <option ID="OptionTakeallCorpses" DisplayText="▶Raccogli cadaveri con il comando 'prendi tutto'" Category="▶Interfaccia" />
-  <option ID="OptionDropAll" DisplayText="▶Abilita l'interazione 'lascia tutto' sugli oggetti nell'inventario" Category="▶Interfaccia" />
-  <option ID="OptionNavigateInventoryAndEquipmentWithPagination" DisplayText="▶Naviga nel pannello inventario ed equipaggiamento con impaginazione sinistra/destra invece dei tasti movimento" Category="▶Interfaccia" />
-  <option ID="OptionPressingRightInInventoryEquips" DisplayText="▶Equipaggia/rimuovi l'oggetto evidenziato premendo destra o sinistra, rispettivamente, nella schermata Equipaggiamento" Category="▶Interfaccia" />
-  <option ID="OptionExpandHighlightedInventoryAndEquipmentPane" DisplayText="▶Espandi il pannello equipaggiamento o inventario quando selezionato" Category="▶Interfaccia" />
-  <option ID="OptionStatusScreenSize" DisplayText="▶Dimensione scheda personaggio" Category="▶Interfaccia" Values="Standard|▶Standard,Full Height|▶Altezza intera,Full|▶Completa" />
-  <option ID="OptionTutorialComplete" DisplayText="▶Sposta il tutorial alla fine della lista modalità di gioco" Category="▶Interfaccia" />
-  <option ID="OptionShowCollectionBadges" DisplayText="▶Mostra sigilli del collezionista nel menu principale" Category="▶Interfaccia" />
-  <option ID="OptionShowSidebarAbilities" DisplayText="▶Mostra icone abilità nella barra laterale" Category="▶Interfaccia Classica" />
-  <option ID="OptionShowCurrentCellPopup" DisplayText="▶Mostra contenuto della cella corrente in un popup" Category="▶Interfaccia Classica" />
-  <option ID="OptionShowMonsterHPHearts" DisplayText="▶Colora i cuori colpiti in base agli HP rimanenti del bersaglio" Category="▶Interfaccia Classica" />
-  <option ID="OptionShowNumberOfItems" DisplayText="▶Mostra numero di oggetti per categoria inventario" Category="▶Interfaccia Classica" />
-  <option ID="OptionLocationIntseadOfName" DisplayText="▶Mostra posizione invece del nome nella barra laterale" Category="▶Interfaccia Classica" />
-  <option ID="OptionMapDirectionsToKeypad" DisplayText="▶Mappa sempre le direzioni al tastierino numerico" Category="▶Interfaccia Classica" />
-  <option ID="OptionMapShiftDirectionToPage" DisplayText="▶Mappa Shift+direzioni ai tasti di impaginazione menu (non funziona con i tasti del tastierino)" Category="▶Interfaccia Classica" />
-  <option ID="OptionPushAZHotkeys" DisplayText="▶Passa sempre i tasti A-Z all'interfaccia classica" Category="▶Interfaccia Classica" />
-  <option ID="OptionAutoSip" DisplayText="▶Bevi automaticamente acqua fresca quando hai sete" Category="▶Automazione" />
-  <option ID="OptionAutoSipLevel" DisplayText="▶Soglia di sete per il bere automatico" Category="▶Automazione" Values="Dehydrated|▶Disidratato,Parched|▶Riarso,Thirsty|▶Assetato,Quenched|▶Dissetato,Tumescent|▶Tumescente" />
-  <option ID="OptionAutoTorch" DisplayText="▶Spegni e accendi le torce automaticamente" Category="▶Automazione" />
-  <option ID="OptionAutoDisassembleScrap" DisplayText="▶Smantella automaticamente i rottami" Category="▶Automazione" />
-  <option ID="OptionAutoexploreIgnoreEasyEnemies" DisplayText="▶Soglia di difficoltà per ignorare creature ostili" Category="▶Automazione" Values="None|▶Nessuna,Easy|▶Facile,Average|▶Media,Tough|▶Difficile,Very Tough|▶Molto difficile,Impossible|▶Impossibile" />
-  <option ID="OptionAutoexploreIgnoreDistantEnemies" DisplayText="▶Soglia di distanza per ignorare creature ostili" Category="▶Automazione" Values="None|▶Nessuna,1|▶1,2|▶2,3|▶3,5|▶5,7|▶7,10|▶10,15|▶15,20|▶20,30|▶30,40|▶40" />
-  <option ID="OptionAutoexploreAttackIgnoredAdjacentEnemies" DisplayText="▶Attacca i nemici ignorati a cui ti avvicini durante l'esplorazione automatica" Category="▶Automazione" />
-  <option ID="OptionInterruptHeldMovement" DisplayText="▶Interrompi il movimento tenuto quando ci sono nemici vicini" Category="▶Automazione" />
-  <option ID="OptionInterruptHeldMovementOnZoneTransition" DisplayText="▶Interrompi il movimento tenuto quando entri in una zona inesplorata" Category="▶Automazione" />
-  <option ID="OptionUseTextAutowalkThreatIndicator" DisplayText="▶Usa l'indicatore di interruzione autoazione testuale invece del riquadro rosso lampeggiante" Category="▶Automazione" />
-  <option ID="OptionAutoexploreChests" DisplayText="▶Cerca nei contenitori durante l'esplorazione automatica" Category="▶Automazione" />
-  <option ID="OptionDigOnMove" DisplayText="▶Scava automaticamente attraverso le pareti muovendoti verso di esse quando impugni uno strumento da scavo" Category="▶Automazione" />
-  <option ID="OptionAutosaveInterval" DisplayText="▶Salva automaticamente quando ti sposti in una zona diversa" Category="▶Automazione" Values="|▶Nessuno,1|▶1,2|▶2,3|▶3,5|▶5,7|▶7,10|▶10,15|▶15,20|▶20,30|▶30,40|▶40" />
-  <option ID="OptionAutoexploreRate" DisplayText="▶Massimo celle/sec automovimento e azioni/sec autoattacco" Category="▶Automazione" SearchKeywords="▶autoazione autoesplora framerate" Values="1|▶1,2|▶2,3|▶3,5|▶5,7|▶7,10|▶10,15|▶15,20|▶20,30|▶30,60|▶60,|▶∞" />
-  <option ID="OptionAutogetAmmo" DisplayText="▶Raccolta automatica munizioni" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetPrimitiveAmmo" DisplayText="▶Raccolta automatica munizioni primitive" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetNuggets" DisplayText="▶Raccolta automatica pepite di rame, argento e oro" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetTradeGoods" DisplayText="▶Raccolta automatica merci commerciali" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetFood" DisplayText="▶Raccolta automatica cibo" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetFreshWater" DisplayText="▶Raccolta automatica acqua fresca" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetDroppedLiquid" DisplayText="▶Raccolta automatica liquidi dai contenitori lasciati" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetSpecialItems" DisplayText="▶Raccolta automatica oggetti speciali" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetArtifacts" DisplayText="▶Raccolta automatica artefatti" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetScrap" DisplayText="▶Raccolta automatica rottami" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetBooks" DisplayText="▶Raccolta automatica libri" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetZeroWeight" DisplayText="▶Raccolta automatica oggetti senza peso" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetIfHostiles" DisplayText="▶Raccolta automatica se ci sono nemici vicini" Category="▶Raccolta automatica" />
-  <option ID="OptionAutogetFromNearby" DisplayText="▶Raccolta automatica dalle celle adiacenti" Category="▶Raccolta automatica" />
-  <option ID="OptionAskForWorldmap" DisplayText="▶Avviso prima di spostarsi sulla mappa del mondo" Category="▶Avvisi" />
-  <option ID="OptionAskAutostair" DisplayText="▶Avviso prima di camminare automaticamente verso le scale" Category="▶Avvisi" />
-  <option ID="OptionConfirmSwimming" DisplayText="▶Avviso prima di nuotare" Category="▶Avvisi" />
-  <option ID="OptionConfirmDangerousLiquid" DisplayText="▶Avviso prima di bere e muoversi in certi liquidi pericolosi" Category="▶Avvisi" />
-  <option ID="OptionAskForOneItem" DisplayText="▶Mostra lista oggetti quando raccogli da terra, anche se ce n'è solo uno" Category="▶Avvisi" />
-  <option ID="OptionDisplayHPWarning" DisplayText="▶Soglia per avviso punti ferita bassi" Category="▶Avvisi" Values="20%|▶20%,40%|▶40%,60%|▶60%,80%|▶80%,100%|▶100%,No Warning|▶Nessun avviso" />
-  <option ID="OptionDismemberAsPopup" DisplayText="▶Mostra popup quando smembri o decapiti qualcuno" Category="▶Avvisi" />
-  <option ID="OptionAbilityCooldownWarningAsMessage" DisplayText="▶Mostra avvisi abilità in ricarica nel log messaggi invece di popup" Category="▶Avvisi" />
-  <option ID="OptionShowScavengeItemAsMessage" DisplayText="▶Mostra oggetti recuperati nel log messaggi invece di popup" Category="▶Avvisi" />
-  <option ID="OptionPopupJournalNote" DisplayText="▶Mostra popup quando annoti informazioni nel tuo diario" Category="▶Avvisi" />
-  <option ID="OptionDisplayLedLevelUp" DisplayText="▶Mostra messaggi dettagliati di aumento livello per i compagni" Category="▶Avvisi" />
-  <option ID="OptionDefaultDeathToViewFinalMessages" DisplayText="▶Imposta come predefinita la selezione 'Vedi messaggi finali' nei prompt di morte in modalità Roleplay invece di 'Ricarica checkpoint'" Category="▶Avvisi" />
-  <option ID="OptionEnableMods" DisplayText="▶Abilita mod" Category="▶Mod" />
-  <option ID="OptionAllowCSMods" DisplayText="▶Permetti mod con script (le mod con script potrebbero contenere codice malevolo!)" Category="▶Mod" />
-  <option ID="OptionOutputModAssembly" DisplayText="▶Scrivi su disco gli assembly mod compilati" Category="▶Mod" />
-  <option ID="OptionHarmonyDebug" DisplayText="▶Abilita output debug Harmony" Category="▶Mod" />
-  <option ID="OptionTextBuilderDebug" DisplayText="▶Abilita analisi perdite Text Builder" Category="▶Mod">
-    <helptext>▶Quando un Text Builder non viene eliminato correttamente, viene stampato un errore con stack trace che indica dove è avvenuta la mancata eliminazione.</helptext>
+  <option ID="OptionTileScale" DisplayText="Scala grafica tile pixel perfect" Category="Interfaccia" Values="1|1,2|2,3|3,4|4,5|5,6|6,7|7,8|8" />
+  <option ID="OptionAbilityBarMode" DisplayText="Modalità barra abilità" Category="Interfaccia" Values="Full|Completa,Compact|Compatta" />
+  <option ID="OptionOverlayMinimap" DisplayText="Mostra minimappa" Category="Interfaccia" />
+  <option ID="OptionOverlayNearbyObjects" DisplayText="Mostra lista oggetti vicini" Category="Interfaccia" />
+  <option ID="OptionOverlayNearbyObjectsLocal" DisplayText="Lista oggetti vicini: mostra solo il contenuto della cella corrente" Category="Interfaccia" />
+  <option ID="OptionOverlayNearbyObjectsPools" DisplayText="Lista oggetti vicini: mostra pozze di liquido" Category="Interfaccia" />
+  <option ID="OptionOverlayNearbyObjectsPlants" DisplayText="Lista oggetti vicini: mostra piante" Category="Interfaccia" />
+  <option ID="OptionOverlayNearbyObjectsTakeable" DisplayText="Lista oggetti vicini: mostra solo oggetti raccoglibili" Category="Interfaccia" />
+  <option ID="OptionMessageLineLogScale" DisplayText="Dimensione font log messaggi (pt)" Category="Interfaccia" />
+  <option ID="OptionDockMovable" DisplayText="Ancora log messaggi &amp;&amp; minimappa" Category="Interfaccia" Values="Unset|Non impostato,Right|Destra,Left|Sinistra,Flip|Inverti" />
+  <option ID="OptionDockOpacity" DisplayText="Opacità sfondo ancora" Category="Interfaccia" />
+  <option ID="OptionMouseCursor" DisplayText="Aspetto cursore mouse" Category="Interfaccia" Values="System|Sistema,Default|Predefinito,Alternate|Alternativo" />
+  <option ID="OptionMouseAutoHideCursorEnabled" DisplayText="Nascondi automaticamente il cursore mouse quando inattivo" Category="Interfaccia" />
+  <option ID="OptionControllerFont" DisplayText="Aspetto pulsanti gamepad" Category="Interfaccia" Values="Auto|Auto,KBM|KBM,XBox|XBox,PS|PS,XBox Filled|XBox Filled,PS Filled|PS Filled,Switch|Switch" />
+  <option ID="OptionFloatingKeyboard" DisplayText="Mostra tastiera overlay per input su dispositivi supportati" Category="Interfaccia" />
+  <option ID="OptionZoomSensitivity" DisplayText="Sensibilità zoom" Category="Interfaccia" />
+  <option ID="OptionTooltipDelay" DisplayText="Ritardo tooltip (ms)" Category="Interfaccia" />
+  <option ID="Option@HPColor" DisplayText="Colora il glifo del personaggio in base alla salute" Category="Interfaccia" />
+  <option ID="Option@AlwaysHPColor" DisplayText="Ignora tutti gli effetti che ricolorano il glifo del personaggio, eccetto lo stato di salute" Category="Interfaccia" />
+  <option ID="Option@MutationColor" DisplayText="Permetti alle mutazioni di ricolorare il glifo del personaggio" Category="Interfaccia" />
+  <option ID="OptionDisplayMousableZoneTransitionBorder" DisplayText="Mostra frecce di transizione zona cliccabili con il mouse" Category="Interfaccia" />
+  <option ID="OptionShiftHidesSidebar" DisplayText="Shift nasconde la barra laterale" Category="Interfaccia" />
+  <option ID="OptionAllowFramelessZoomOut" DisplayText="Con zoom massimo, rimuovi la cornice UI dalla schermata di gioco principale" Category="Interfaccia" />
+  <option ID="OptionHighlightStairs" DisplayText="Evidenzia sempre le scale" Category="Interfaccia" />
+  <option ID="OptionLogTurnSeparator" DisplayText="Aggiungi un separatore di riga alla fine di ogni turno in combattimento" Category="Interfaccia" />
+  <option ID="OptionIndentBodyParts" DisplayText="Rientra le parti del corpo per attaccamento nella schermata Equipaggiamento" Category="Interfaccia" />
+  <option ID="OptionShowDetailedWeaponStats" DisplayText="Mostra penetrazione e danno dettagliati nelle denominazioni delle armi" Category="Interfaccia" />
+  <option ID="OptionTakeallCorpses" DisplayText="Raccogli cadaveri con il comando 'prendi tutto'" Category="Interfaccia" />
+  <option ID="OptionDropAll" DisplayText="Abilita l'interazione 'lascia tutto' sugli oggetti nell'inventario" Category="Interfaccia" />
+  <option ID="OptionNavigateInventoryAndEquipmentWithPagination" DisplayText="Naviga nel pannello inventario ed equipaggiamento con impaginazione sinistra/destra invece dei tasti movimento" Category="Interfaccia" />
+  <option ID="OptionPressingRightInInventoryEquips" DisplayText="Equipaggia/rimuovi l'oggetto evidenziato premendo destra o sinistra, rispettivamente, nella schermata Equipaggiamento" Category="Interfaccia" />
+  <option ID="OptionExpandHighlightedInventoryAndEquipmentPane" DisplayText="Espandi il pannello equipaggiamento o inventario quando selezionato" Category="Interfaccia" />
+  <option ID="OptionStatusScreenSize" DisplayText="Dimensione scheda personaggio" Category="Interfaccia" Values="Standard|Standard,Full Height|Altezza intera,Full|Completa" />
+  <option ID="OptionTutorialComplete" DisplayText="Sposta il tutorial alla fine della lista modalità di gioco" Category="Interfaccia" />
+  <option ID="OptionShowCollectionBadges" DisplayText="Mostra sigilli del collezionista nel menu principale" Category="Interfaccia" />
+  <option ID="OptionShowSidebarAbilities" DisplayText="Mostra icone abilità nella barra laterale" Category="Interfaccia Classica" />
+  <option ID="OptionShowCurrentCellPopup" DisplayText="Mostra contenuto della cella corrente in un popup" Category="Interfaccia Classica" />
+  <option ID="OptionShowMonsterHPHearts" DisplayText="Colora i cuori colpiti in base agli HP rimanenti del bersaglio" Category="Interfaccia Classica" />
+  <option ID="OptionShowNumberOfItems" DisplayText="Mostra numero di oggetti per categoria inventario" Category="Interfaccia Classica" />
+  <option ID="OptionLocationIntseadOfName" DisplayText="Mostra posizione invece del nome nella barra laterale" Category="Interfaccia Classica" />
+  <option ID="OptionMapDirectionsToKeypad" DisplayText="Mappa sempre le direzioni al tastierino numerico" Category="Interfaccia Classica" />
+  <option ID="OptionMapShiftDirectionToPage" DisplayText="Mappa Shift+direzioni ai tasti di impaginazione menu (non funziona con i tasti del tastierino)" Category="Interfaccia Classica" />
+  <option ID="OptionPushAZHotkeys" DisplayText="Passa sempre i tasti A-Z all'interfaccia classica" Category="Interfaccia Classica" />
+  <option ID="OptionAutoSip" DisplayText="Bevi automaticamente acqua fresca quando hai sete" Category="Automazione" />
+  <option ID="OptionAutoSipLevel" DisplayText="Soglia di sete per il bere automatico" Category="Automazione" Values="Dehydrated|Disidratato,Parched|Riarso,Thirsty|Assetato,Quenched|Dissetato,Tumescent|Tumescente" />
+  <option ID="OptionAutoTorch" DisplayText="Spegni e accendi le torce automaticamente" Category="Automazione" />
+  <option ID="OptionAutoDisassembleScrap" DisplayText="Smantella automaticamente i rottami" Category="Automazione" />
+  <option ID="OptionAutoexploreIgnoreEasyEnemies" DisplayText="Soglia di difficoltà per ignorare creature ostili" Category="Automazione" Values="None|Nessuna,Easy|Facile,Average|Media,Tough|Difficile,Very Tough|Molto difficile,Impossible|Impossibile" />
+  <option ID="OptionAutoexploreIgnoreDistantEnemies" DisplayText="Soglia di distanza per ignorare creature ostili" Category="Automazione" Values="None|Nessuna,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40" />
+  <option ID="OptionAutoexploreAttackIgnoredAdjacentEnemies" DisplayText="Attacca i nemici ignorati a cui ti avvicini durante l'esplorazione automatica" Category="Automazione" />
+  <option ID="OptionInterruptHeldMovement" DisplayText="Interrompi il movimento tenuto quando ci sono nemici vicini" Category="Automazione" />
+  <option ID="OptionInterruptHeldMovementOnZoneTransition" DisplayText="Interrompi il movimento tenuto quando entri in una zona inesplorata" Category="Automazione" />
+  <option ID="OptionUseTextAutowalkThreatIndicator" DisplayText="Usa l'indicatore di interruzione autoazione testuale invece del riquadro rosso lampeggiante" Category="Automazione" />
+  <option ID="OptionAutoexploreChests" DisplayText="Cerca nei contenitori durante l'esplorazione automatica" Category="Automazione" />
+  <option ID="OptionDigOnMove" DisplayText="Scava automaticamente attraverso le pareti muovendoti verso di esse quando impugni uno strumento da scavo" Category="Automazione" />
+  <option ID="OptionAutosaveInterval" DisplayText="Salva automaticamente quando ti sposti in una zona diversa" Category="Automazione" Values="|Nessuno,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40" />
+  <option ID="OptionAutoexploreRate" DisplayText="Massimo celle/sec automovimento e azioni/sec autoattacco" Category="Automazione" SearchKeywords="autoazione autoesplora framerate" Values="1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,60|60,|∞" />
+  <option ID="OptionAutogetAmmo" DisplayText="Raccolta automatica munizioni" Category="Raccolta automatica" />
+  <option ID="OptionAutogetPrimitiveAmmo" DisplayText="Raccolta automatica munizioni primitive" Category="Raccolta automatica" />
+  <option ID="OptionAutogetNuggets" DisplayText="Raccolta automatica pepite di rame, argento e oro" Category="Raccolta automatica" />
+  <option ID="OptionAutogetTradeGoods" DisplayText="Raccolta automatica merci commerciali" Category="Raccolta automatica" />
+  <option ID="OptionAutogetFood" DisplayText="Raccolta automatica cibo" Category="Raccolta automatica" />
+  <option ID="OptionAutogetFreshWater" DisplayText="Raccolta automatica acqua fresca" Category="Raccolta automatica" />
+  <option ID="OptionAutogetDroppedLiquid" DisplayText="Raccolta automatica liquidi dai contenitori lasciati" Category="Raccolta automatica" />
+  <option ID="OptionAutogetSpecialItems" DisplayText="Raccolta automatica oggetti speciali" Category="Raccolta automatica" />
+  <option ID="OptionAutogetArtifacts" DisplayText="Raccolta automatica artefatti" Category="Raccolta automatica" />
+  <option ID="OptionAutogetScrap" DisplayText="Raccolta automatica rottami" Category="Raccolta automatica" />
+  <option ID="OptionAutogetBooks" DisplayText="Raccolta automatica libri" Category="Raccolta automatica" />
+  <option ID="OptionAutogetZeroWeight" DisplayText="Raccolta automatica oggetti senza peso" Category="Raccolta automatica" />
+  <option ID="OptionAutogetIfHostiles" DisplayText="Raccolta automatica se ci sono nemici vicini" Category="Raccolta automatica" />
+  <option ID="OptionAutogetFromNearby" DisplayText="Raccolta automatica dalle celle adiacenti" Category="Raccolta automatica" />
+  <option ID="OptionAskForWorldmap" DisplayText="Avviso prima di spostarsi sulla mappa del mondo" Category="Avvisi" />
+  <option ID="OptionAskAutostair" DisplayText="Avviso prima di camminare automaticamente verso le scale" Category="Avvisi" />
+  <option ID="OptionConfirmSwimming" DisplayText="Avviso prima di nuotare" Category="Avvisi" />
+  <option ID="OptionConfirmDangerousLiquid" DisplayText="Avviso prima di bere e muoversi in certi liquidi pericolosi" Category="Avvisi" />
+  <option ID="OptionAskForOneItem" DisplayText="Mostra lista oggetti quando raccogli da terra, anche se ce n'è solo uno" Category="Avvisi" />
+  <option ID="OptionDisplayHPWarning" DisplayText="Soglia per avviso punti ferita bassi" Category="Avvisi" Values="20%|20%,40%|40%,60%|60%,80%|80%,100%|100%,No Warning|Nessun avviso" />
+  <option ID="OptionDismemberAsPopup" DisplayText="Mostra popup quando smembri o decapiti qualcuno" Category="Avvisi" />
+  <option ID="OptionAbilityCooldownWarningAsMessage" DisplayText="Mostra avvisi abilità in ricarica nel log messaggi invece di popup" Category="Avvisi" />
+  <option ID="OptionShowScavengeItemAsMessage" DisplayText="Mostra oggetti recuperati nel log messaggi invece di popup" Category="Avvisi" />
+  <option ID="OptionPopupJournalNote" DisplayText="Mostra popup quando annoti informazioni nel tuo diario" Category="Avvisi" />
+  <option ID="OptionDisplayLedLevelUp" DisplayText="Mostra messaggi dettagliati di aumento livello per i compagni" Category="Avvisi" />
+  <option ID="OptionDefaultDeathToViewFinalMessages" DisplayText="Imposta come predefinita la selezione 'Vedi messaggi finali' nei prompt di morte in modalità Roleplay invece di 'Ricarica checkpoint'" Category="Avvisi" />
+  <option ID="OptionEnableMods" DisplayText="Abilita mod" Category="Mod" />
+  <option ID="OptionAllowCSMods" DisplayText="Permetti mod con script (le mod con script potrebbero contenere codice malevolo!)" Category="Mod" />
+  <option ID="OptionOutputModAssembly" DisplayText="Scrivi su disco gli assembly mod compilati" Category="Mod" />
+  <option ID="OptionHarmonyDebug" DisplayText="Abilita output debug Harmony" Category="Mod" />
+  <option ID="OptionTextBuilderDebug" DisplayText="Abilita analisi perdite Text Builder" Category="Mod">
+    <helptext>Quando un Text Builder non viene eliminato correttamente, viene stampato un errore con stack trace che indica dove è avvenuta la mancata eliminazione.</helptext>
   </option>
-  <option ID="OptionCheckMemory" DisplayText="▶Controlla l'uso della memoria e mostra un avviso quando è alta" Category="▶Prestazioni" />
-  <option ID="OptionCacheEarly" DisplayText="▶Svuota le zone nella cache in anticipo (per ambienti con poca memoria)" Category="▶Prestazioni" />
-  <option ID="OptionCollectEarly" DisplayText="▶Esegui garbage collection dopo ogni svuotamento zone (per ambienti con poca memoria)" Category="▶Prestazioni" />
-  <option ID="OptionDisableFloorTextureObjects" DisplayText="▶Non generare oggetti texture pavimento" Category="▶Prestazioni" />
-  <option ID="OptionThrottleAnimation" DisplayText="▶Limita le animazioni (per ambienti con CPU lenta)" Category="▶Prestazioni" />
-  <option ID="OptionDrawStepImmediately" DisplayText="▶Renderizza un fotogramma subito dopo il movimento (per ambienti con CPU lenta)" Category="▶Prestazioni" />
-  <option ID="OptionShowAdvancedOptions" DisplayText="▶Mostra opzioni avanzate" Category="▶Impostazioni app" />
-  <option ID="OptionMusicBackground" DisplayText="▶Mantieni Caves of Qud attivo in background" Category="▶Impostazioni app" />
-  <option ID="OptionSessionBackups" DisplayText="▶Numero di salvataggi di backup rotativi" Category="▶Impostazioni app" Values="None|▶Nessuno,1|▶1,2|▶2,3|▶3,5|▶5,7|▶7,10|▶10,15|▶15,20|▶20,30|▶30,40|▶40">
-    <helptext>▶
+  <option ID="OptionCheckMemory" DisplayText="Controlla l'uso della memoria e mostra un avviso quando è alta" Category="Prestazioni" />
+  <option ID="OptionCacheEarly" DisplayText="Svuota le zone nella cache in anticipo (per ambienti con poca memoria)" Category="Prestazioni" />
+  <option ID="OptionCollectEarly" DisplayText="Esegui garbage collection dopo ogni svuotamento zone (per ambienti con poca memoria)" Category="Prestazioni" />
+  <option ID="OptionDisableFloorTextureObjects" DisplayText="Non generare oggetti texture pavimento" Category="Prestazioni" />
+  <option ID="OptionThrottleAnimation" DisplayText="Limita le animazioni (per ambienti con CPU lenta)" Category="Prestazioni" />
+  <option ID="OptionDrawStepImmediately" DisplayText="Renderizza un fotogramma subito dopo il movimento (per ambienti con CPU lenta)" Category="Prestazioni" />
+  <option ID="OptionShowAdvancedOptions" DisplayText="Mostra opzioni avanzate" Category="Impostazioni app" />
+  <option ID="OptionMusicBackground" DisplayText="Mantieni Caves of Qud attivo in background" Category="Impostazioni app" />
+  <option ID="OptionSessionBackups" DisplayText="Numero di salvataggi di backup rotativi" Category="Impostazioni app" Values="None|Nessuno,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40">
+    <helptext>
       Quando carichi un salvataggio dal menu principale, i backup rotativi dei salvataggi caricati verranno mantenuti nella tua cartella dati (&lt;...&gt;/CavesOfQud/Local/Session) fino a questo numero.
       </helptext>
   </option>
-  <option ID="OptionAnalytics" DisplayText="▶Invia statistiche di gioco anonime" Category="▶Impostazioni app" />
-  <option ID="OptionDisableSteamInputWarning" DisplayText="▶Disabilita avviso input" Category="▶Impostazioni app" />
-  <option ID="OptionDisablePermadeath" DisplayText="▶Non eliminare i salvataggi della modalità Classica alla morte" Category="▶Debug" />
-  <option ID="OptionAllowSaveLoad" DisplayText="▶Abilita salvataggio e caricamento" Category="▶Debug" />
-  <option ID="OptionAllowReallydie" DisplayText="▶Chiedi conferma alla morte" Category="▶Debug" />
-  <option ID="OptionEnableSeed" DisplayText="▶Abilita semi del mondo (sperimentale)" Category="▶Debug" />
-  <option ID="OptionEnablePrereleaseContent" DisplayText="▶Abilita contenuto non finito e non supportato" Category="▶Debug" />
-  <option ID="OptionDisableDefectLimit" DisplayText="▶Permetti alle creature di avere più difetti " Category="▶Debug" />
-  <option ID="OptionEnableColorTextInput" DisplayText="▶Abilita menu colori per input testo" Category="▶Debug" />
-  <option ID="OptionDisableAchievements" DisplayText="▶Disabilita achievement" Category="▶Debug" />
-  <option ID="OptionShowQuickstart" DisplayText="▶Mostra opzione avvio rapido durante la creazione del personaggio" Category="▶Debug" />
-  <option ID="OptionDisablePlayerbrain" DisplayText="▶Disabilita il dirottamento cerebrale sui personaggi controllati dal giocatore" Category="▶Debug" />
-  <option ID="OptionDisableZoneCaching2" DisplayText="▶Disabilita cache zone" Category="▶Debug" />
-  <option ID="OptionDisableTryLimit" DisplayText="▶Disabilita limite sui tentativi di costruzione zona" Category="▶Debug" />
-  <option ID="OptionEnableWishRegionNames" DisplayText="▶Pregenerare i nomi delle zone per il supporto ai desideri" Category="▶Debug" />
-  <option ID="OptionGivesRepShowsCurrentRep" DisplayText="▶Mostra reputazione con le fazioni di una creatura quando la guardi" Category="▶Debug" />
-  <option ID="OptionDebugShowConversationNode" DisplayText="▶Mostra i nomi XML delle conversazioni e dei nodi durante la conversazione" Category="▶Debug" />
-  <option ID="OptionDebugShowFullZoneDuringBuild" DisplayText="▶Mostra l'ID zona completo durante la creazione della zona" Category="▶Debug" />
-  <option ID="OptionDebugDamagePenetrations" DisplayText="▶Mostra testo debug penetrazione danno" Category="▶Debug" />
-  <option ID="OptionDebugSavingThrows" DisplayText="▶Mostra testo debug tiro salvezza" Category="▶Debug" />
-  <option ID="OptionDebugGetLostChance" DisplayText="▶Mostra testo debug probabilità di perdersi" Category="▶Debug" />
-  <option ID="OptionDebugStatShift" DisplayText="▶Mostra testo debug per variazioni statistiche" Category="▶Debug" />
-  <option ID="OptionDebugEncounterChance" DisplayText="▶Mostra probabilità debug degli incontri" Category="▶Debug" />
-  <option ID="OptionDebugTravelSpeed" DisplayText="▶Mostra testo debug velocità di viaggio" Category="▶Debug" />
-  <option ID="OptionDebugInternals" DisplayText="▶Mostra informazioni debug sugli oggetti" Category="▶Debug" />
-  <option ID="OptionDebugAttitude" DisplayText="▶Mostra informazioni attitudine sugli oggetti" Category="▶Debug" />
-  <option ID="OptionShowOverlandEncounters" DisplayText="▶Indica incontri speciali sulla mappa del mondo" Category="▶Debug" />
-  <option ID="OptionShowOverlandRegions" DisplayText="▶Indica biomi sulla mappa del mondo" Category="▶Debug" />
-  <option ID="OptionDrawPopulationHintMaps" DisplayText="▶Disegna mappe di suggerimento posizionamento popolazione durante la costruzione delle zone" Category="▶Debug" />
-  <option ID="OptionDrawInfluenceMaps" DisplayText="▶Disegna regioni di posizionamento popolazione durante la costruzione delle zone" Category="▶Debug" />
-  <option ID="OptionDrawPathfinder" DisplayText="▶Disegna il pathfinding delle creature " Category="▶Debug" />
-  <option ID="OptionDrawPathfinderHalt" DisplayText="▶Attendi un tasto durante il disegno del pathfinding" Category="▶Debug" />
-  <option ID="OptionDrawNavigationWeightMaps" DisplayText="▶Disegna le mappe di peso di navigazione ad ogni passo" Category="▶Debug" />
-  <option ID="OptionDrawCASystems" DisplayText="▶Disegna gli automi cellulari quando usati nella generazione della mappa" Category="▶Debug" />
-  <option ID="OptionShowReachable" DisplayText="▶Disegna le mappe di raggiungibilità durante la generazione delle zone" Category="▶Debug" />
-  <option ID="OptionDrawZoneSemantics" DisplayText="▶Disegna informazioni tag semantici durante la costruzione delle zone" Category="▶Debug" />
-  <option ID="OptionDrawFloodVis" DisplayText="▶Disegna il flood fill di visibilità" Category="▶Debug" />
-  <option ID="OptionDrawFloodAud" DisplayText="▶Disegna il flood fill di udibilità" Category="▶Debug" />
-  <option ID="OptionDrawFloodOlf" DisplayText="▶Disegna il flood fill olfattivo" Category="▶Debug" />
-  <option ID="OptionDrawArcs" DisplayText="▶Disegna la cronologia degli archi elettrici degli ultimi turni" Category="▶Debug" />
-  <option ID="OptionWriteSoundsToLog" DisplayText="▶Scrivi i nomi dei file audio riprodotti nel log messaggi" Category="▶Debug" />
-  <option ID="OptionDisableSoundPreload" DisplayText="▶Disabilita il precaricamento dei suoni" Category="▶Debug" />
-  <option ID="OptionInventoryConsistencyCheck" DisplayText="▶Esegui controlli di coerenza inventario" Category="▶Debug" />
-  <option ID="OptionShowErrorPopups" DisplayText="▶Mostra popup di errore" Category="▶Debug" />
-  <option ID="OptionDisableBindConflictChecking" DisplayText="▶Disabilita il controllo dei conflitti durante la riassegnazione dei controlli" Category="▶Debug" />
-  <option ID="OptionBugDeckKeyboardShift" DisplayText="▶Abilita soluzione alternativa per il bug del tasto shift su Steam Deck" Category="▶Debug" />
-  <option ID="OptionDebugTranslations" DisplayText="▶Mostra opzioni Debug (Traduzione)" Category="▶Debug">
-    <helptext>▶Un gruppo di opzioni debug per stringhe e traduzioni.</helptext>
+  <option ID="OptionAnalytics" DisplayText="Invia statistiche di gioco anonime" Category="Impostazioni app" />
+  <option ID="OptionDisableSteamInputWarning" DisplayText="Disabilita avviso input" Category="Impostazioni app" />
+  <option ID="OptionDisablePermadeath" DisplayText="Non eliminare i salvataggi della modalità Classica alla morte" Category="Debug" />
+  <option ID="OptionAllowSaveLoad" DisplayText="Abilita salvataggio e caricamento" Category="Debug" />
+  <option ID="OptionAllowReallydie" DisplayText="Chiedi conferma alla morte" Category="Debug" />
+  <option ID="OptionEnableSeed" DisplayText="Abilita semi del mondo (sperimentale)" Category="Debug" />
+  <option ID="OptionEnablePrereleaseContent" DisplayText="Abilita contenuto non finito e non supportato" Category="Debug" />
+  <option ID="OptionDisableDefectLimit" DisplayText="Permetti alle creature di avere più difetti " Category="Debug" />
+  <option ID="OptionEnableColorTextInput" DisplayText="Abilita menu colori per input testo" Category="Debug" />
+  <option ID="OptionDisableAchievements" DisplayText="Disabilita achievement" Category="Debug" />
+  <option ID="OptionShowQuickstart" DisplayText="Mostra opzione avvio rapido durante la creazione del personaggio" Category="Debug" />
+  <option ID="OptionDisablePlayerbrain" DisplayText="Disabilita il dirottamento cerebrale sui personaggi controllati dal giocatore" Category="Debug" />
+  <option ID="OptionDisableZoneCaching2" DisplayText="Disabilita cache zone" Category="Debug" />
+  <option ID="OptionDisableTryLimit" DisplayText="Disabilita limite sui tentativi di costruzione zona" Category="Debug" />
+  <option ID="OptionEnableWishRegionNames" DisplayText="Pregenerare i nomi delle zone per il supporto ai desideri" Category="Debug" />
+  <option ID="OptionGivesRepShowsCurrentRep" DisplayText="Mostra reputazione con le fazioni di una creatura quando la guardi" Category="Debug" />
+  <option ID="OptionDebugShowConversationNode" DisplayText="Mostra i nomi XML delle conversazioni e dei nodi durante la conversazione" Category="Debug" />
+  <option ID="OptionDebugShowFullZoneDuringBuild" DisplayText="Mostra l'ID zona completo durante la creazione della zona" Category="Debug" />
+  <option ID="OptionDebugDamagePenetrations" DisplayText="Mostra testo debug penetrazione danno" Category="Debug" />
+  <option ID="OptionDebugSavingThrows" DisplayText="Mostra testo debug tiro salvezza" Category="Debug" />
+  <option ID="OptionDebugGetLostChance" DisplayText="Mostra testo debug probabilità di perdersi" Category="Debug" />
+  <option ID="OptionDebugStatShift" DisplayText="Mostra testo debug per variazioni statistiche" Category="Debug" />
+  <option ID="OptionDebugEncounterChance" DisplayText="Mostra probabilità debug degli incontri" Category="Debug" />
+  <option ID="OptionDebugTravelSpeed" DisplayText="Mostra testo debug velocità di viaggio" Category="Debug" />
+  <option ID="OptionDebugInternals" DisplayText="Mostra informazioni debug sugli oggetti" Category="Debug" />
+  <option ID="OptionDebugAttitude" DisplayText="Mostra informazioni attitudine sugli oggetti" Category="Debug" />
+  <option ID="OptionShowOverlandEncounters" DisplayText="Indica incontri speciali sulla mappa del mondo" Category="Debug" />
+  <option ID="OptionShowOverlandRegions" DisplayText="Indica biomi sulla mappa del mondo" Category="Debug" />
+  <option ID="OptionDrawPopulationHintMaps" DisplayText="Disegna mappe di suggerimento posizionamento popolazione durante la costruzione delle zone" Category="Debug" />
+  <option ID="OptionDrawInfluenceMaps" DisplayText="Disegna regioni di posizionamento popolazione durante la costruzione delle zone" Category="Debug" />
+  <option ID="OptionDrawPathfinder" DisplayText="Disegna il pathfinding delle creature " Category="Debug" />
+  <option ID="OptionDrawPathfinderHalt" DisplayText="Attendi un tasto durante il disegno del pathfinding" Category="Debug" />
+  <option ID="OptionDrawNavigationWeightMaps" DisplayText="Disegna le mappe di peso di navigazione ad ogni passo" Category="Debug" />
+  <option ID="OptionDrawCASystems" DisplayText="Disegna gli automi cellulari quando usati nella generazione della mappa" Category="Debug" />
+  <option ID="OptionShowReachable" DisplayText="Disegna le mappe di raggiungibilità durante la generazione delle zone" Category="Debug" />
+  <option ID="OptionDrawZoneSemantics" DisplayText="Disegna informazioni tag semantici durante la costruzione delle zone" Category="Debug" />
+  <option ID="OptionDrawFloodVis" DisplayText="Disegna il flood fill di visibilità" Category="Debug" />
+  <option ID="OptionDrawFloodAud" DisplayText="Disegna il flood fill di udibilità" Category="Debug" />
+  <option ID="OptionDrawFloodOlf" DisplayText="Disegna il flood fill olfattivo" Category="Debug" />
+  <option ID="OptionDrawArcs" DisplayText="Disegna la cronologia degli archi elettrici degli ultimi turni" Category="Debug" />
+  <option ID="OptionWriteSoundsToLog" DisplayText="Scrivi i nomi dei file audio riprodotti nel log messaggi" Category="Debug" />
+  <option ID="OptionDisableSoundPreload" DisplayText="Disabilita il precaricamento dei suoni" Category="Debug" />
+  <option ID="OptionInventoryConsistencyCheck" DisplayText="Esegui controlli di coerenza inventario" Category="Debug" />
+  <option ID="OptionShowErrorPopups" DisplayText="Mostra popup di errore" Category="Debug" />
+  <option ID="OptionDisableBindConflictChecking" DisplayText="Disabilita il controllo dei conflitti durante la riassegnazione dei controlli" Category="Debug" />
+  <option ID="OptionBugDeckKeyboardShift" DisplayText="Abilita soluzione alternativa per il bug del tasto shift su Steam Deck" Category="Debug" />
+  <option ID="OptionDebugTranslations" DisplayText="Mostra opzioni Debug (Traduzione)" Category="Debug">
+    <helptext>Un gruppo di opzioni debug per stringhe e traduzioni.</helptext>
   </option>
-  <option ID="OptionStripUIColorText" DisplayText="▶Rimuovi la formattazione colore dal testo UI" Category="▶Debug (Traduzione)">
-    <helptext>▶Rimuove la formattazione colore da tutte le stringhe UI.</helptext>
+  <option ID="OptionStripUIColorText" DisplayText="Rimuovi la formattazione colore dal testo UI" Category="Debug (Traduzione)">
+    <helptext>Rimuove la formattazione colore da tutte le stringhe UI.</helptext>
   </option>
-  <option ID="OptionDebugStringTable" DisplayText="▶Mostra l'ID della tabella stringhe invece del testo tradotto" Category="▶Debug (Traduzione)">
-    <helptext>▶Mostra indicatori aggiuntivi S: T: sulle stringhe tradotte invece della traduzione</helptext>
+  <option ID="OptionDebugStringTable" DisplayText="Mostra l'ID della tabella stringhe invece del testo tradotto" Category="Debug (Traduzione)">
+    <helptext>Mostra indicatori aggiuntivi S: T: sulle stringhe tradotte invece della traduzione</helptext>
   </option>
-  <option ID="OptionDebugStringTableMisses" DisplayText="▶Registra le mancate corrispondenze nella tabella stringhe come errori in Player.log" Category="▶Debug (Traduzione)" />
-  <option ID="OptionDebugStringTableLoadingChecks" DisplayText="▶Abilita controlli aggiuntivi di caricamento XML stringhe" Category="▶Debug (Traduzione)">
-    <helptext>▶Registra avvisi durante il caricamento dello XML stringhe se la stringa non è presente in Strings-example.xml</helptext>
+  <option ID="OptionDebugStringTableMisses" DisplayText="Registra le mancate corrispondenze nella tabella stringhe come errori in Player.log" Category="Debug (Traduzione)" />
+  <option ID="OptionDebugStringTableLoadingChecks" DisplayText="Abilita controlli aggiuntivi di caricamento XML stringhe" Category="Debug (Traduzione)">
+    <helptext>Registra avvisi durante il caricamento dello XML stringhe se la stringa non è presente in Strings-example.xml</helptext>
   </option>
-  <option ID="OptionDebugExampleLanguage" DisplayText="▶Abilita la selezione della lingua di esempio" Category="▶Debug (Traduzione)">
-    <helptext>▶Abilita la selezione dei file lingua di esempio dal selettore lingua.</helptext>
+  <option ID="OptionDebugExampleLanguage" DisplayText="Abilita la selezione della lingua di esempio" Category="Debug (Traduzione)">
+    <helptext>Abilita la selezione dei file lingua di esempio dal selettore lingua.</helptext>
   </option>
 </options>

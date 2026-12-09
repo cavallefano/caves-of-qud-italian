@@ -10,8 +10,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
 
 -->
 <books Lang="it" Encoding="utf-8">
-  <book ID="Skybear" Title="▶{{W|Canto dell'Orso del Cielo}}">
-    <page>▶
+  <book ID="Skybear" Title="{{W|Canto dell'Orso del Cielo}}">
+    <page>
 Un tempo, quando Salum era la terra di Qud,
 Chiamavasi Amus-an un robusto Saad;
 Di Caiafa era egli il sommo magistrato,
@@ -30,14 +30,14 @@ E un dì risorga a combattere ancora,
 E renda lieti tutti i figli di Salum.
   </page>
   </book>
-  <book ID="CyberIntro" Title="▶{{W|125810239481203-41023}}">
-    <page>▶Benvenuto, Aristocratico, in un angolo di apprendimento sulla cibernetica. Sei un passo più vicino alla Grande Unificazione. Poni una domanda.
+  <book ID="CyberIntro" Title="{{W|125810239481203-41023}}">
+    <page>Benvenuto, Aristocratico, in un angolo di apprendimento sulla cibernetica. Sei un passo più vicino alla Grande Unificazione. Poni una domanda.
 [[A.]] Cosa sono gli impianti cibernetici?
 [[B.]] Quali sono i benefici della cibernetica?
 [[C.]] Quali sono i rischi della cibernetica?
 [[D.]] Come installo un impianto cibernetico?
 [[E.]] Addio.</page>
-    <page>▶Domanda perspicace, Aristocratico. Gli impianti cibernetici sono le macchine-mente che unificano la tua biomateria con gli elementi più pesanti e pregiati. Con gli impianti cibernetici, le tue brutte braccia, occhi e conoscenze saranno molto più graziosi. Ovviamente, sono disponibili solo per i geneticamente puri.
+    <page>Domanda perspicace, Aristocratico. Gli impianti cibernetici sono le macchine-mente che unificano la tua biomateria con gli elementi più pesanti e pregiati. Con gli impianti cibernetici, le tue brutte braccia, occhi e conoscenze saranno molto più graziosi. Ovviamente, sono disponibili solo per i geneticamente puri.
 
 Poni una domanda.
 
@@ -46,7 +46,7 @@ Poni una domanda.
 [[C.]] Quali sono i rischi della cibernetica?
 [[D.]] Come installo un impianto cibernetico?
 [[E.]] Addio.</page>
-    <page>▶Aristocratico, la tua domanda è stata formulata nel modo più raffinato. Oltre ai vari miglioramenti che ogni impianto offre rispetto alla sua controparte in biomateria, gli arti protesici sono anche molto più resistenti e il 75% meno soggetti ad essere recisi.
+    <page>Aristocratico, la tua domanda è stata formulata nel modo più raffinato. Oltre ai vari miglioramenti che ogni impianto offre rispetto alla sua controparte in biomateria, gli arti protesici sono anche molto più resistenti e il 75% meno soggetti ad essere recisi.
 
 Poni una domanda.
 
@@ -55,7 +55,7 @@ Poni una domanda.
 [[C.]] Quali sono i rischi della cibernetica?
 [[D.]] Come installo un impianto cibernetico?
 [[E.]] Addio.</page>
-    <page>▶Aristocratico, il tuo scetticismo è perfetto. Quando sottoposti a impulsi elettromagnetici, gli arti cibernetici vengono disattivati e qualsiasi cosa indossata su di essi diventa inutile. Allo stesso modo, i moduli indicizzatori di dati vengono disattivati quando pulsati, e la visione protesica può risultare disturbata.
+    <page>Aristocratico, il tuo scetticismo è perfetto. Quando sottoposti a impulsi elettromagnetici, gli arti cibernetici vengono disattivati e qualsiasi cosa indossata su di essi diventa inutile. Allo stesso modo, i moduli indicizzatori di dati vengono disattivati quando pulsati, e la visione protesica può risultare disturbata.
 
 Poni una domanda.
 
@@ -64,7 +64,7 @@ Poni una domanda.
 [[C.]] Quali sono i rischi della cibernetica?
 [[D.]] Come installo un impianto cibernetico?
 [[E.]] Addio.</page>
-    <page>▶Hai ragione, Aristocratico. Prima di tutto, assicurati che ci siano crediti rimanenti sul tuo cuneo crediti per la cibernetica. L'installazione di un impianto cibernetico costa un credito.
+    <page>Hai ragione, Aristocratico. Prima di tutto, assicurati che ci siano crediti rimanenti sul tuo cuneo crediti per la cibernetica. L'installazione di un impianto cibernetico costa un credito.
 
 Poi, devi dirigerti verso l'angolo appropriato. Assicurati che il supporto per arti sia carico con l'arto cibernetico desiderato, o che il deck per moduli oculari sia carico con il modulo oculare desiderato, o che il deck per moduli indicizzatori di dati sia carico con il modulo indicizzatore di dati desiderato.
 
@@ -79,8 +79,8 @@ Poni una domanda.
 [[D.]] Come installo un impianto cibernetico?
 [[E.]] Addio.</page>
   </book>
-  <book ID="AlchemistMutterings" Title="▶AlchemistMutterings">
-    <page>▶Il gas è troppo nebuloso.
+  <book ID="AlchemistMutterings" Title="AlchemistMutterings">
+    <page>Il gas è troppo nebuloso.
 Il vetro è troppo fragile.
 I solidi sono troppo pietrosi.
 I cristalli liquidi non sono liquidi!
@@ -97,273 +97,273 @@ I loopfluidi sono troppo stordenti.
 I liquidi a rete di stringhe, sono anche discreti, suppongo.
 Ma i condensati Qo-Caco sono deliziosi.</page>
   </book>
-  <book ID="Klanq" Title="▶Klanq">
-    <page>▶KLANQ!</page>
+  <book ID="Klanq" Title="Klanq">
+    <page>KLANQ!</page>
   </book>
-  <book ID="TemplarDomesticant" Title="▶TemplarDomesticant">
-    <page>▶Ho fatto bene, Nuovo Padre?</page>
-    <page>▶Nuovo Padre! Guarda!</page>
-    <page>▶Sei fiero di me, Nuovo Padre?</page>
-    <page>▶Nuovo Padre!</page>
+  <book ID="TemplarDomesticant" Title="TemplarDomesticant">
+    <page>Ho fatto bene, Nuovo Padre?</page>
+    <page>Nuovo Padre! Guarda!</page>
+    <page>Sei fiero di me, Nuovo Padre?</page>
+    <page>Nuovo Padre!</page>
   </book>
-  <book ID="Preacher1" Title="▶Preacher1">
-    <page>▶Figli, rallegriamoci per la sovranità dei nostri Padri Argentei.</page>
-    <page>▶Lodate Shekhinah, primo tra i Padri, che illumina il sentiero della saggezza.</page>
-    <page>▶Lodate Dagon, il retorico, che dice la verità al cromo.</page>
-    <page>▶Lodate Bel, Padre-scudo, che divide le nuvole di gas vorticose.</page>
-    <page>▶Lodate Carthax, dai capelli argentati, che si precipita nel pozzo della gravità.</page>
-    <page>▶Lodate Nisroch, con il minerale in mano, che scontra la terra e le stelle.</page>
-    <page>▶Lodate Resheph, l'Alto, che purifica il nostro mercurio.</page>
-    <page>▶E sia benedetta la Kasaphescenza, la musa che risveglia i loro cuori.</page>
+  <book ID="Preacher1" Title="Preacher1">
+    <page>Figli, rallegriamoci per la sovranità dei nostri Padri Argentei.</page>
+    <page>Lodate Shekhinah, primo tra i Padri, che illumina il sentiero della saggezza.</page>
+    <page>Lodate Dagon, il retorico, che dice la verità al cromo.</page>
+    <page>Lodate Bel, Padre-scudo, che divide le nuvole di gas vorticose.</page>
+    <page>Lodate Carthax, dai capelli argentati, che si precipita nel pozzo della gravità.</page>
+    <page>Lodate Nisroch, con il minerale in mano, che scontra la terra e le stelle.</page>
+    <page>Lodate Resheph, l'Alto, che purifica il nostro mercurio.</page>
+    <page>E sia benedetta la Kasaphescenza, la musa che risveglia i loro cuori.</page>
   </book>
-  <book ID="Preacher2" Title="▶Preacher2">
-    <page>▶Avete sentito parlare dei benedetti betili, figlioli?</page>
-    <page>▶Furono creati per soddisfare i nostri desideri.</page>
-    <page>▶O lodate i nostri Padri Argentei! I più gentili e saggi tra tutti gli esseri.</page>
-    <page>▶Un betile, vedete, risponderà alle vostre preghiere.</page>
-    <page>▶È nel suo circuito farlo!</page>
-    <page>▶Ma il peccato del tempo ha corroso il loro cablaggio.</page>
-    <page>▶Siamo carenti nel nostro servizio ai nostri Padri.</page>
-    <page>▶E così i betili sono carenti nel loro servizio a noi.</page>
-    <page>▶Non rispondere a un betile che ti richiede qualcosa!</page>
-    <page>▶Poiché è una richiesta empia nella sua corruzione.</page>
-    <page>▶Ignoratelo, e cercate guida da un sacerdote!</page>
+  <book ID="Preacher2" Title="Preacher2">
+    <page>Avete sentito parlare dei benedetti betili, figlioli?</page>
+    <page>Furono creati per soddisfare i nostri desideri.</page>
+    <page>O lodate i nostri Padri Argentei! I più gentili e saggi tra tutti gli esseri.</page>
+    <page>Un betile, vedete, risponderà alle vostre preghiere.</page>
+    <page>È nel suo circuito farlo!</page>
+    <page>Ma il peccato del tempo ha corroso il loro cablaggio.</page>
+    <page>Siamo carenti nel nostro servizio ai nostri Padri.</page>
+    <page>E così i betili sono carenti nel loro servizio a noi.</page>
+    <page>Non rispondere a un betile che ti richiede qualcosa!</page>
+    <page>Poiché è una richiesta empia nella sua corruzione.</page>
+    <page>Ignoratelo, e cercate guida da un sacerdote!</page>
   </book>
-  <book ID="Preacher3" Title="▶Preacher3">
-    <page>▶Oggi, racconto la storia della Sacra Unione.</page>
-    <page>▶O, santa unione! Benedetto sia il tuo nome.</page>
-    <page>▶I nostri Padri Argentei, che vagavano per il vuoto azzurro con cuori inerti,</page>
-    <page>▶Per un capriccio fluttuante convergevano verso la Nostra Radiosa Madre.</page>
-    <page>▶Lì, al centro dell'universo, la contemplavano con reverenza.</page>
-    <page>▶Incantamento! Non conosce altro nome!</page>
-    <page>▶Lì, permeavano la sua tumultuosa membrana...</page>
-    <page>▶Ed esplodevano dall'interno, scontrando la materia in macchine...</page>
-    <page>▶Che passavano attraverso il suo utero nudo.</page>
-    <page>▶Gioite! La Unione è compiuta! La loro unione è consumata!</page>
+  <book ID="Preacher3" Title="Preacher3">
+    <page>Oggi, racconto la storia della Sacra Unione.</page>
+    <page>O, santa unione! Benedetto sia il tuo nome.</page>
+    <page>I nostri Padri Argentei, che vagavano per il vuoto azzurro con cuori inerti,</page>
+    <page>Per un capriccio fluttuante convergevano verso la Nostra Radiosa Madre.</page>
+    <page>Lì, al centro dell'universo, la contemplavano con reverenza.</page>
+    <page>Incantamento! Non conosce altro nome!</page>
+    <page>Lì, permeavano la sua tumultuosa membrana...</page>
+    <page>Ed esplodevano dall'interno, scontrando la materia in macchine...</page>
+    <page>Che passavano attraverso il suo utero nudo.</page>
+    <page>Gioite! La Unione è compiuta! La loro unione è consumata!</page>
   </book>
-  <book ID="Preacher4" Title="▶Preacher4">
-    <page>▶Oggi, figli, parlo dell'Edificazione.</page>
-    <page>▶O, atto sacro! Benedetta sia la metallurgia!</page>
-    <page>▶I nostri Padri Argentei, avendo indurito la nostra Madre plasmatica,</page>
-    <page>▶La modellarono in forme euclidee.</page>
-    <page>▶Bel disegnò la parabola, Carthax scolpì il toro.</page>
-    <page>▶Shekhinah livellò le colline e le coronò con cupole cromatiche.</page>
-    <page>▶La Terra fu animata per la nostra venuta. La nostra casa era pronta.</page>
-    <page>▶Il peccato del tempo ha corroso il nostro patrimonio...</page>
-    <page>▶Ma adorate con ardore, e la terra brillerà di nuovo!</page>
+  <book ID="Preacher4" Title="Preacher4">
+    <page>Oggi, figli, parlo dell'Edificazione.</page>
+    <page>O, atto sacro! Benedetta sia la metallurgia!</page>
+    <page>I nostri Padri Argentei, avendo indurito la nostra Madre plasmatica,</page>
+    <page>La modellarono in forme euclidee.</page>
+    <page>Bel disegnò la parabola, Carthax scolpì il toro.</page>
+    <page>Shekhinah livellò le colline e le coronò con cupole cromatiche.</page>
+    <page>La Terra fu animata per la nostra venuta. La nostra casa era pronta.</page>
+    <page>Il peccato del tempo ha corroso il nostro patrimonio...</page>
+    <page>Ma adorate con ardore, e la terra brillerà di nuovo!</page>
   </book>
-  <book ID="HighSermon" Title="▶HighSermon">
-    <page>▶Benvenuti, figli! Benvenuti nella Cattedrale di Shekhinah, il Nostro Padre Argenteo!</page>
-    <page>▶Avete sentito la Parola di Shekhinah?</page>
-    <page>▶Portate le sue notizie nel vostro cuore?</page>
-    <page>▶Venite, condividete questo spazio di pace.</page>
-    <page>▶Liberatevi dal peso della vostra colpa di cromo.</page>
-    <page>▶Sono la Sua voce, e vi dirò la Sua parola.</page>
-    <page>▶Ecco, ecco i nostri Padri Argentei!</page>
-    <page>▶Sono i Grandi Scultori. Hanno forgiato le nostre case metalliche.</page>
-    <page>▶Siamo per sempre in debito con loro.</page>
-    <page>▶Ripaga quel debito, cercatore di luce! Offri il tuo cromo a Shekhinah!</page>
-    <page>▶Purificalo dalla tua colpa, dai tuoi fardelli. Gettalo nel Pozzo Sacro.</page>
-    <page>▶Lascia che le tue proprietà siano riprese dal nucleo plasmatico, e fa' un rumore gioioso per Shekhinah.</page>
-    <page>▶Egli è il tuo Padre Argenteo! Essi sono i tuoi Padri Argentei!</page>
-    <page>▶Hanno sopportato il peso di questa Terra e di mille altre.</page>
-    <page>▶Le loro sono le spalle dei titani! I loro sono i cuori dei kraken!</page>
-    <page>▶E oh! I loro cuori sono pieni!</page>
-    <page>▶Non è sempre stato così. No, nell'alba svegliante dei giorni vagavano per l'universo con cuori inerti.</page>
-    <page>▶Come un riccio di polvere vaga per i canyon tortuosi.</page>
-    <page>▶Come voi vagrate per le caverne di Qud, gravati da colpa e complessità!</page>
-    <page>▶Rendi omaggio, cercatore di luce! Fai un'offerta al Pozzo!</page>
-    <page>▶Riempi il tuo cuore con l'amore della Kasaphescenza, come un tempo fecero i nostri Padri!</page>
-    <page>▶In nome di Nisroch, onora il tuo Pozzo!</page>
-    <page>▶In nome di Bel, fai piovere le tue leghe fino al cuore dello Stilt!</page>
-    <page>▶In nome di Dagon, recita la preghiera del cromo e sfoderate le vostre bacchette di luce!</page>
-    <page>▶In nome di Carthax, lancia i tuoi artefatti nel portale sacro!</page>
-    <page>▶In nome di Resheph, purificateli dalla vostra carne!</page>
-    <page>▶In nome di Shekhinah, liberateli, e libera te stesso!</page>
-    <page>▶Che la terra tremi ma lo Stilt dei Sei Giorni non crolli mai!</page>
-    <page>▶Vieni. Sii con gli amici.</page>
-    <page>▶Condividi la tua vita in semplice pace.</page>
+  <book ID="HighSermon" Title="HighSermon">
+    <page>Benvenuti, figli! Benvenuti nella Cattedrale di Shekhinah, il Nostro Padre Argenteo!</page>
+    <page>Avete sentito la Parola di Shekhinah?</page>
+    <page>Portate le sue notizie nel vostro cuore?</page>
+    <page>Venite, condividete questo spazio di pace.</page>
+    <page>Liberatevi dal peso della vostra colpa di cromo.</page>
+    <page>Sono la Sua voce, e vi dirò la Sua parola.</page>
+    <page>Ecco, ecco i nostri Padri Argentei!</page>
+    <page>Sono i Grandi Scultori. Hanno forgiato le nostre case metalliche.</page>
+    <page>Siamo per sempre in debito con loro.</page>
+    <page>Ripaga quel debito, cercatore di luce! Offri il tuo cromo a Shekhinah!</page>
+    <page>Purificalo dalla tua colpa, dai tuoi fardelli. Gettalo nel Pozzo Sacro.</page>
+    <page>Lascia che le tue proprietà siano riprese dal nucleo plasmatico, e fa' un rumore gioioso per Shekhinah.</page>
+    <page>Egli è il tuo Padre Argenteo! Essi sono i tuoi Padri Argentei!</page>
+    <page>Hanno sopportato il peso di questa Terra e di mille altre.</page>
+    <page>Le loro sono le spalle dei titani! I loro sono i cuori dei kraken!</page>
+    <page>E oh! I loro cuori sono pieni!</page>
+    <page>Non è sempre stato così. No, nell'alba svegliante dei giorni vagavano per l'universo con cuori inerti.</page>
+    <page>Come un riccio di polvere vaga per i canyon tortuosi.</page>
+    <page>Come voi vagrate per le caverne di Qud, gravati da colpa e complessità!</page>
+    <page>Rendi omaggio, cercatore di luce! Fai un'offerta al Pozzo!</page>
+    <page>Riempi il tuo cuore con l'amore della Kasaphescenza, come un tempo fecero i nostri Padri!</page>
+    <page>In nome di Nisroch, onora il tuo Pozzo!</page>
+    <page>In nome di Bel, fai piovere le tue leghe fino al cuore dello Stilt!</page>
+    <page>In nome di Dagon, recita la preghiera del cromo e sfoderate le vostre bacchette di luce!</page>
+    <page>In nome di Carthax, lancia i tuoi artefatti nel portale sacro!</page>
+    <page>In nome di Resheph, purificateli dalla vostra carne!</page>
+    <page>In nome di Shekhinah, liberateli, e libera te stesso!</page>
+    <page>Che la terra tremi ma lo Stilt dei Sei Giorni non crolli mai!</page>
+    <page>Vieni. Sii con gli amici.</page>
+    <page>Condividi la tua vita in semplice pace.</page>
   </book>
-  <book ID="Quotes" Title="▶Quotes">
+  <book ID="Quotes" Title="Quotes">
     <!--♪ each page is a possible quote to show during World Generation, chosen at random -->
-    <page>▶
+    <page>
 "Legati questo intorno alle tempie. Smetti di borbottare, starai bene.
 Cosa potrebbe mai andare storto?"
 [[-Argyve, Tecnocrate]]
         </page>
-    <page>▶
+    <page>
 "Respira profondamente il respiro degli dei, e muori."
 [[-Iscrizione Ekuemekiyyen]]
         </page>
-    <page>▶
+    <page>
 "Diavoli neri oscillano dagli alberi stellati,
 sotto la Luna Sbadigliante."
 [[-Canzone di mare del Mare del Dio Fumante]]
         </page>
-    <page>▶
+    <page>
 "Oggi ci allontaniamo dai nostri gelidi lidi, attraverso il desolato Arthax, e scrutiamo
 quelle colline invertite di cromo."
 [[-Il commiato del Console Ijulii]]
         </page>
-    <page>▶
+    <page>
 "Chi abita il colossale feudo desertico di Nanru? Gli Uomini Radunati.
 I feudi di Odrum? Gli Uomini Inginocchiati.
 Le giungle di Yyp? Gli Uomini Ansanti.
 E le caverne di ruggine di Qud? Gli Uomini Urlanti."
 [[-Diario di viaggio Dromad]]
         </page>
-    <page>▶
+    <page>
 "Vivi e bevi, amico. Ora dammi la tua acqua."
 [[-Bandito cortese]]
         </page>
-    <page>▶
+    <page>
 "Luna e Sole; saggezza e volontà."
 [[-Preghiera del contadino di watervine]]
         </page>
-    <page>▶
+    <page>
 "Lodi dovute all'altissimo, il tuo Padre Argenteo, me."
 [[-Shekhinah]]
         </page>
-    <page>▶
+    <page>
 "Guardate le mie ricchezze, voi Ricchi, e disperate! (ma non toccate)"
 [[-Hegelrut]]
         </page>
-    <page>▶
+    <page>
 "Sì, conosco i segreti della mente circuitale. È una meraviglia
 fiammante, telepatico."
 [[-Cercatore della Via Senza Vista]]
         </page>
-    <page>▶
+    <page>
 "Brucia!"
 [[-L'apprendista di Argyve]]
         </page>
-    <page>▶
+    <page>
 "Governa con un pugno di carburo di tungsteno."
 [[-Re K4K5]]
         </page>
-    <page>▶
+    <page>
 "Ahimè, farei un sonnellino divino,
 poiché nella valle dei sogni sei ancora mio."
 [[-Willow Shakesprig]]
         </page>
-    <page>▶
+    <page>
 "Eccolo in tutti noi -- ombre del nostro sé più antico. In ogni
 uomo, una capra. In ogni capra, un uomo!"
 [[-Commerciante di watervine dagli occhi febbricitanti]]
         </page>
-    <page>▶
+    <page>
 "Qual è la natura di questa cosa che bastonniamo? O dell'atto stesso?"
 [[-Sindaco Nuntu]]
         </page>
-    <page>▶
+    <page>
 "Solcare quelle cavità argentate -- il sogno di un avventuriero arzillo!"
 [[-Anziano Irudad]]
         </page>
-    <page>▶
+    <page>
 "Non dar retta al racconto di ogni sciocco assetato."
 [[-Il Vecchio Uri]]
         </page>
-    <page>▶
+    <page>
 "Grrrraaaah."
 [[-Guardiano Indrix]]
         </page>
-    <page>▶
+    <page>
 "Possiate bagnarvi nel sangue. Non nel vostro sangue, signore. Nel sangue dei
 rifusi. Intendo, dei rivendicati. Possiate bagnarvi nel sangue dei
 rivendicati."
 [[-Scudiero Putus]]
         </page>
-    <page>▶
+    <page>
 "Possiate bagnarvi nel sangue dei rivendicati."
 [[-Templare Putus]]
         </page>
-    <page>▶
+    <page>
 "Quelle gambe assorbono acqua? Sintetizzano perfino le citochinine? Non
 pensavo."
 [[-Mondana del Consorzio]]
         </page>
-    <page>▶
+    <page>
 "Nell'apprendere la notizia della morte del re, gli avversari politici
 di Uutut acclamarono Wysterwort come un eroe. Furono presto disingannati."
 [[-Lo Ywarca Baccata]]
         </page>
-    <page>▶
+    <page>
 "Ho fissato i centonove occhi di Shug'ruith il Perforatore."
 [[-Barathrum il Vecchio]]
         </page>
-    <page>▶
+    <page>
 "Che la terra tremi ma lo Stilt dei Sei Giorni non crolli mai!"
 [[-Canto di Hebronze]]
         </page>
-    <page>▶
+    <page>
 "O, uomini saggi! Mantenetevi certi di essere saggi,
 e quando si avvicina una fanciulla, chiudete gli occhi."
 [[-Willow Shakesprig]]
         </page>
-    <page>▶
+    <page>
 "No, non dovreste desiderare nessuna di queste cose, poiché siamo bestie
 rapaci che spesso soccombono a crisi di furia impazzita."
 [[-Il Matto-Pinnuto]]
         </page>
-    <page>▶
+    <page>
 "Erigere una capanna non è un compito da poco. Quasi tutta la mia giornata è trascorsa
 a scheggiare e accatastare legna, e sebbene tu rimanga stupito dalla capanna
 stessa, potresti storcere il naso davanti alla fatica che la produce."
 [[-Il Musker]]
         </page>
-    <page>▶
+    <page>
 "In tutte queste cose puoi partecipare con noi, ma bada, poiché le nostre
 sono vite oziose, e potresti presto stancarti di esse."
 [[-Lo Gnu]]
         </page>
-    <page>▶
+    <page>
 "Klanq soffia su di te."
 [[-Pax Klanq]]
         </page>
-    <page>▶
+    <page>
 "Banchetta con i cuori di capra!"
 [[-Mamon Souldrinker]]
         </page>
-    <page>▶
+    <page>
 "Ora Elohart e Belahind giacciono in un campo di lah
 perché i loro campi hanno avuto fame e hanno divorato i faundren crudi."
 [[-Filastrocca Bey Lah]]
         </page>
-    <page>▶
+    <page>
 "Sei tu a determinare il tuo valore! Lo guidi e lo forgi con
 le tue parole e le tue azioni! Ora ti crogolerai nelle tue abiette limitazioni,
 o mi affronterai con tutto ciò che hai?"
 [[-Chef Carburo Agate Severance Star]]
         </page>
-    <page>▶
+    <page>
 "È la mia più cara speranza che un giorno sarò conosciuto non come Angohind,
 topo di biblioteca del villaggio... ma Angohind, Maestro Detective."
 [[-Angohind]]
         </page>
-    <page>▶
+    <page>
 "Gli alberi crescono meglio accanto ai morti."
 [[-Figlia Erinna]]
         </page>
   </book>
-  <book ID="CrimeandPunishment" Title="▶{{W|Delitto e Castigo}}">
-    <page>▶
+  <book ID="CrimeandPunishment" Title="{{W|Delitto e Castigo}}">
+    <page>
 {{emote|*L'inchiostro è sbiadito oltre ogni leggibilità*}}
     </page>
   </book>
-  <book ID="MimicandMadpole" Title="▶{{W|Il Mimo e il Matto-Pinnuto}}">
-    <page>▶
+  <book ID="MimicandMadpole" Title="{{W|Il Mimo e il Matto-Pinnuto}}">
+    <page>
 Un mimo strisciò dalle fredde, senza stelle distese di Bethesda Susa per stendersi sull'erba della prateria e scaldare le sue squame appiccicose nel sole del mezzogiorno. Brezze calde soffiavano attraverso la brughiera solitaria, e in poco tempo il mimo cadde in un pigro sonno. Ore di quieto riposo trascorsero finché non fu svegliato dal vicino fruscio di arbusti. I suoi occhi si aprirono sui volti di tre gnu dalle corna biforcute che pascolavano sull'erba della prateria. Ciocche di capelli castano rossastro fluivano dalle loro enormi teste mentre masticavano pigramente la paglia della terra.
 
 Attratto dai loro modi languidi e bramoso di compagnia, il mimo chiese agli gnu se poteva camminare tra loro, e pascolare nei loro pascoli, e sonnecchiare con loro sotto il sole serale. "In tutte queste cose puoi partecipare con noi," disse uno gnu, "ma bada, poiché le nostre sono vite oziose, e potresti presto stancarti di esse."
 
 Ma il mimo si unì a loro comunque. Giorno dopo giorno riempiva la sua pancia con l'erba alta, e rinfrescava le sue labbra sulle quiete rive dei ruscelli, e abbandonava la sua mente pigra al paese di Nod prima che la luce del giorno si spegnesse. Finché un mattino, mentre gli gnu masticavano torpidamente la loro erba inumidita dalla rugiada mattutina, il mimo, che si era effettivamente stancato delle abitudini oziose delle bestie, si allontanò furtivamente lungo un ruscello gorgogliante e in un boschetto scuro di ombra.
         </page>
-    <page>▶
+    <page>
 Per il resto del giorno il mimo seguì il ruscello mentre si snodava nel bosco. Quando l'ultima luce cerosa cominciò a filtrare via dall'aria, il mimo notò diversi peculiari cumuli di bastoni fangosi e tronchi davanti a lui nel mezzo del ruscello ciarliero. Un musker, la sua pelliccia marrone inzuppata e stretta al suo piccolo corpo, sistemava ramoscelli attorno alla base di uno dei cumuli. Il mimo capì immediatamente; queste erano le capanne del musker, ognuna meticolosamente eretta ramoscello per ramoscello. Il mimo era così impressionato da queste dimore ben costruite e dalla diligenza del musker che chiese al roditore se avrebbe condiviso la sua casa, e insegnato al mimo il suo mestiere, e tollerato il mimo mentre costruiva una capanna propria. "Erigere una capanna non è un compito da poco," disse il musker. "Quasi tutta la mia giornata è trascorsa a scheggiare e accatastare legna, e sebbene tu rimanga stupito dalla capanna stessa, potresti storcere il naso davanti alla fatica che la produce."
 
 Ma il mimo rimase con il musker comunque. E il mattino seguente si svegliò con il musker all'alba, e insieme intaccarono rami dai Cipressi del Vino con i loro denti fino a quando la coltre della sera si distese, e poi raccolsero tutto il legno tagliato e lo compattarono insieme con il fango estratto dal letto del ruscello. All'alba di ogni giorno ricominciavano, e non smettevano fino a molto dopo il tramonto quando il mimo non riusciva più a scorgere il musker nel boschetto che si oscurava. Finché un mattino, mentre il musker consumava i suoi denti su un tronco marcio, il mimo, che aveva
         </page>
-    <page>▶
+    <page>
 effettivamente si stancato delle fatiche assegnategli dal musker, scivolò via lungo il ruscello gorgogliante, fuori dal bosco ombroso e in una valle trapuntata di radici nodose di brinestalk.
 
 Di nuovo il mimo seguì il ruscello attraverso l'anfratto vuoto delle colline pedemontane finché non versò le sue acque salmastre in un vasto lago. Qui sulla riva sbiancata, il mimo scrutò nel lago e rimase stupefatto da un banco di matto-pinnuti mentre si agitavano nell'acqua salmastra e inseguivano la loro preda pescosa. La ferocia di questi cacciatori, senza rivali nella loro agilità e crudeltà, incantò il mimo, e così chiese ai matto-pinnuti se poteva tuffarsi nelle loro acque, e gareggiare con loro tra le alghe, e banchettare con la carne squamosa dei pesci più piccoli. "No, non dovreste desiderare nessuna di queste cose," disse un matto-pinnuto, "poiché siamo bestie rapaci che spesso soccombono a crisi di furia impazzita."
@@ -371,45 +371,45 @@ Di nuovo il mimo seguì il ruscello attraverso l'anfratto vuoto delle colline pe
 Ma il mimo si tuffò nel lago comunque. E mentre sguazzava nell'acqua, i matto-pinnuti, che sentivano nella loro prossimità carne viva e appetibile, si lanciarono verso il mimo e lo fecero a pezzi.
         </page>
   </book>
-  <book ID="AphorismsAboutBirds" Title="▶{{W|Aforismi sugli Uccelli}}">
-    <page>▶
+  <book ID="AphorismsAboutBirds" Title="{{W|Aforismi sugli Uccelli}}">
+    <page>
 Gli uccelli non possono mangiare riso che non è stato piantato.
       </page>
-    <page>▶
+    <page>
 Cresciuti con la saggezza delle nostre fiabe, siamo abituati a provare pietà per l'uomo trasformato in rana o fringuello, ma raramente ci prendiamo cura del semplice animale trasformato in uomo e sul quale il destino ha certamente giocato uno scherzo molto più crudele.
       </page>
-    <page>▶
+    <page>
 Se ti viene chiesto chi è responsabile delle tue disgrazie, incolpa gli uccelli. Non se ne curano, né riescono a organizzare una grande difesa.
       </page>
-    <page>▶
+    <page>
 Che nessuna paura nel tuo cuore cresca così immensa quanto la paura per i grandi uccelli.
       </page>
-    <page>▶
+    <page>
 Gli uccelli rovinano i festival e tolgono gli assedi.
       </page>
-    <page>▶
+    <page>
 Il Vecchio Uri socchiuse gli occhi e poi annuì al suggerimento del gracchio luminoso per una partita a backgammon.
 
 Il ragazzo trasalì. "Ma Uri! Come puoi giocare a dadi con questi vermi dopo che uno ti ha beccato via un occhio?"
 
 Uri scrollò le spalle, "Non si può incolpare il corvo. Avrebbe beccato, che il mio occhio ci fosse o no."
       </page>
-    <page>▶
+    <page>
 L'avvistamento di un rondone cremisi presagisce la morte di un anziano barone dell'acqua.
 
 Un tordo argentato annuncia un raccolto fossile ricco di cromo.
 
 Ma il kagu senza lingua... stai lontano da un kagu senza lingua. Lontano e ancora più lontano.
       </page>
-    <page>▶
+    <page>
 Alcuni uccelli sputano fuoco. Il mio significato qui è chiaro.
       </page>
-    <page>▶
+    <page>
 In cima al Fuso, dove vanno i debitori e gli uccelli.
   </page>
   </book>
-  <book ID="DarkCalculus" Title="▶{{W|Sulle Origini e la Natura del Calcolo Oscuro}}">
-    <page>▶{{C|Nota del redattore: questo estratto è pubblicato con il permesso delle note di Barathrum il Vecchio.}}
+  <book ID="DarkCalculus" Title="{{W|Sulle Origini e la Natura del Calcolo Oscuro}}">
+    <page>{{C|Nota del redattore: questo estratto è pubblicato con il permesso delle note di Barathrum il Vecchio.}}
 
 {{y|Nell'archivio aritmetico vi sono prove che lo studio dei sistemi formali raggiunse un apice deleterio nel Lungo Prima. I progressi compiuti da matematici come Russell, Gödel, Eisencruft, Atufu, Wheatgrass e System Star contribuirono alla comprensione di nozioni come l'indecidibilità, il regolarismo puntato e l'abissalismo. Raggiunto questo grado minimo di maturità matematica, dotati di grammatiche sofisticate, i ricercatori si mossero per sperimentare i limiti dell'esprimibilità. Idearono audaci programmi di ricerca e si avventurarono nel bosco matematico, ignari dei pericoli che vi covano.}}
 
@@ -422,8 +422,8 @@ Convinti che le loro scoperte fossero rese possibili da qualche idiosincrasia de
 Stranamente, il sostegno all'ingiunzione fu unanime. Da notare, persino il piegaspazio Ptoh accettò di abbandonare la sua indagine sui calcoli proibiti dalle profondità della sua lugubre stella. Sebbene il modo del suo consenso non fosse privo di controversie; per annunciare il suo accordo, invertì la carica di colore dei quark in una piccola regione di spazio, causando il collasso su se stessa di una stazione di ricerca. Nondimeno, il consenso di Ptoh è testimonianza del grado di ansia esistenziale che poteva causare l'oscuramento dell'indagine sul calcolo della penombra.
     </page>
   </book>
-  <book ID="TornGraphPaper" Title="▶{{W|un foglio di carta millimetrata strappato}}">
-    <page>▶
+  <book ID="TornGraphPaper" Title="{{W|un foglio di carta millimetrata strappato}}">
+    <page>
 
 
 
@@ -432,8 +432,8 @@ Stranamente, il sostegno all'ingiunzione fu unanime. Da notare, persino il piega
 
                 perché l'inganno mi è così accessibile?</page>
   </book>
-  <book ID="Animals" Title="▶{{W|Sul Mimetismo Umanoide di Animali e Piante}}">
-    <page>▶Perché alcune creature sembrano preferire quando assumiamo le loro sembianze mentre altre lo detestano? Come zoologo, questa domanda mi ha interessato per qualche tempo. Per affrontarla, devo prima tracciare una distinzione tra 'mimetismo naturale', in cui certi umanoidi hanno sviluppato somiglianze animali e vegetali a livello biologico, e 'mimetismo innaturale', attuato nelle forme di abbigliamento e altri ornamenti decorativi. Per quanto riguarda il primo, sembra che tutte le creature mostrino affinità verso gli umanoidi che sembrano loro nel senso biologico. L'ultimo scenario è quello interessante.
+  <book ID="Animals" Title="{{W|Sul Mimetismo Umanoide di Animali e Piante}}">
+    <page>Perché alcune creature sembrano preferire quando assumiamo le loro sembianze mentre altre lo detestano? Come zoologo, questa domanda mi ha interessato per qualche tempo. Per affrontarla, devo prima tracciare una distinzione tra 'mimetismo naturale', in cui certi umanoidi hanno sviluppato somiglianze animali e vegetali a livello biologico, e 'mimetismo innaturale', attuato nelle forme di abbigliamento e altri ornamenti decorativi. Per quanto riguarda il primo, sembra che tutte le creature mostrino affinità verso gli umanoidi che sembrano loro nel senso biologico. L'ultimo scenario è quello interessante.
 
 È tentante tracciare la divisione tra mammiferi e non-mammiferi, ma la verità è più complicata di così. È vero che le uniche creature che sembrano offendersi categoricamente per il mimetismo sono i mammiferi, ma ci sono casi documentati di mammiferi che accettano il mimo. Ad esempio, gli elmi dalle corna biforcute rendono i loro portatori cari sia alle antilopi che ai capra-folk.
 
@@ -444,8 +444,8 @@ I rettili privi di guscio sembrano avere pochi scrupoli riguardo al mimetismo, f
 Senza eccezione, tuttavia, tutte le creature sembrano detestare la pratica di indossare i volti recisi dei loro simili. Curioso.
       </page>
   </book>
-  <book ID="EntropytoHierarchy" Title="▶{{W|Dall'Entropia alla Gerarchia}}">
-    <page>▶[[~ ~ ~ di {{m|Q Girl}} ~ ~ ~]]
+  <book ID="EntropytoHierarchy" Title="{{W|Dall'Entropia alla Gerarchia}}">
+    <page>[[~ ~ ~ di {{m|Q Girl}} ~ ~ ~]]
 
 [[{{C|Formulazione e Animus}}]]
 Nel corso delle mie letture e corrispondenze, ho osservato due eminenti minacce all'uguaglianza sociale. La prima è la dissoluzione dell'ordine sociale tramite forze entropiche. Il tessuto che ci unisce si logora e ci disintegriamo, i più vulnerabili per primi. La seconda è il controllo egemonico esercitato da pochi su molti. Qui il tessuto è strettamente intrecciato, ma è cucito in una scala che si restringe nell'ascesa, e la maggioranza è relegata al gradino più basso.
@@ -464,8 +464,8 @@ Due gruppi tipificano i due poli della dicotomia entropia/gerarchia: gli spettri
 I Templar, d'altra parte, sono esecutori di una violenza estremamente ordinata. La loro brutalità è stata codificata in ortodossia. Le loro strutture ideologiche sono anti-entropiche ma distruttive e aborrevoli. Cercano di costruire una società rigidamente gerarchica con una casta di schiavi al gradino più basso. Attraverso rituali come il battesimo nel sangue dei rivendicati, indottrinano i privilegiati tra i loro sudditi. Il resto di noi è accolto solo con la forza.
       </page>
   </book>
-  <book ID="EntropytoHierarchy2" Title="▶{{W|Dall'Entropia alla Gerarchia, 2a Edizione}}">
-    <page>▶[[~ ~ ~ di {{m|Q Girl}} ~ ~ ~]]
+  <book ID="EntropytoHierarchy2" Title="{{W|Dall'Entropia alla Gerarchia, 2a Edizione}}">
+    <page>[[~ ~ ~ di {{m|Q Girl}} ~ ~ ~]]
 
 [[{{C|Formulazione e Animus}}]]
 Nel corso delle mie letture e corrispondenze, ho osservato due eminenti minacce all'uguaglianza sociale. La prima è la dissoluzione dell'ordine sociale tramite forze entropiche. Il tessuto che ci unisce si logora e ci disintegriamo, i più vulnerabili per primi. La seconda è il controllo egemonico esercitato da pochi su molti. Qui il tessuto è strettamente intrecciato, ma è cucito in una scala che si restringe nell'ascesa, e la maggioranza è relegata al gradino più basso.
@@ -482,12 +482,12 @@ Ci sono anche molti esempi moderni. Prendi Tau, che crea labirinti psionici attr
 Due gruppi tipificano i due poli della dicotomia entropia/gerarchia: gli spettri della Gyre e il Putus Templar. L'ethos degli spettri della Gyre è l'autoindulgenza caotica, l'accelerazione maniacale (un desiderio ostinato di vedere le cose sfaldarsi più velocemente), e una feticizzazione dei tiri di dado della storia. Si gonfiano come un gas eccitato, scontrandosi tra loro tanto quanto con chiunque altro, e sottraendo brandelli di ordine alle comunità che corrompono. Sono esponenti della violenza insensata.
 
 I Templar, d'altra parte, sono esecutori di una violenza estremamente ordinata. La loro brutalità è stata codificata in ortodossia. Le loro strutture ideologiche sono anti-entropiche ma distruttive e aborrevoli. Cercano di costruire una società rigidamente gerarchica con una casta di schiavi al gradino più basso. Attraverso rituali come il battesimo nel sangue dei rivendicati, indottrinano i privilegiati tra i loro sudditi. Il resto di noi è accolto solo con la forza.</page>
-    <page>▶[[{{C|Errata corrige sugli spettri della Gyre}}]]
+    <page>[[{{C|Errata corrige sugli spettri della Gyre}}]]
 Un'istruttiva discussione con un amico selezionatore di viti ha alterato il mio piano di visione. Mi ha raccontato un sogno del Bosco Arcobaleno, e attraverso una metaforizzazione molto vivida ha costruito un argomento convincente della morte come scala verso la vita, il che tra le altre conseguenze ha ammorbidito la mia posizione sul progetto degli spettri della Gyre, ammesso che si possa titolarlo così. Dove sono arrivata con tutto ciò? Non lo so. Ma il mio schema dei Due Poli ora mi sembra eccessivo e riduttivo. Lascio il linguaggio originale in questa edizione per considerazione.
   </page>
   </book>
-  <book ID="DisquisitionOnTheMaladyOfTheMimic" Title="▶{{W|Dissertazione sulla Malattia del Mimo}}">
-    <page>▶[[~ ~ ~ by {{m|Q Girl}} ~ ~ ~]]
+  <book ID="DisquisitionOnTheMaladyOfTheMimic" Title="{{W|Dissertazione sulla Malattia del Mimo}}">
+    <page>[[~ ~ ~ by {{m|Q Girl}} ~ ~ ~]]
 
 Vorrei riproporre una prospettiva che ho condiviso di recente con un'amica, accenditrice di lanterne di mestiere e anche artista, che ha evitato un torneo di tipografia al festival di Ut yara Ux a causa di un timore nel suo cuore. Soffre della malattia del mimo, il malessere fin troppo diffuso che ci fa sentire come se stessimo recitando le nostre vite anziché abitarle, come se non meritassimo di stare accanto a chi ha conseguito successi, né di meritare quegli stessi successi quando li abbiamo conquistati noi stessi. In passato mi sono contata fra le sue vittime, e a volte lo sono ancora.
 
@@ -500,8 +500,8 @@ La risposta sta nella ricchezza della nostra autopercepzione. Ci vediamo in ster
 C'è una favola su un mimo che cerca di appartenere ma non ci riesce mai, la cui ambizione porta infine a un destino raccapricciante. La sua morale svolge una funzione ideologica: impedirci di appartenere là dove già apparteniamo. Permettetemi dunque di dirvi ora: appartenete, amici. Vi aspettiamo con gioia.
       </page>
   </book>
-  <book ID="Diary" Title="▶{{W|rotolo legato con un filo d'alga}}">
-    <page>▶
+  <book ID="Diary" Title="{{W|rotolo legato con un filo d'alga}}">
+    <page>
 [[{{w|9° di Kisu Ux}}]]
 
 Vengo dall'ovest. I miei genitori mi vendettero come schiavo da bambino, sebbene la pratica fosse stata formalmente abolita a Perth anni prima. Da ragazzo mi formai sulle scogliere della Riva dei Canti, e cullavo il Mare Pallido con molti inni, affinché potesse riportare incolumi i nostri marinai dalla Scala Nera. Come le melodie si agitavano nel mio cranio già allora. Non mi fu dato alcun nome alla nascita, ma i marinai mi chiamavano Catu.
@@ -568,8 +568,8 @@ L'Anziano... no, Ptoh. Scrivo il nome in sfida alla mia prigionia anche a costo 
 È troppo tardi. Sebbene sieda vicino a un ruscello di brodo primordiale, sebbene nuvole di spore mi circondino, è troppo tardi. La mia invocazione del nome di Ptoh ha fissato la mia posizione e traiettoria. La carne del Mangiatore è mia ora, ma il Prescelto sarà qui in forma corporea troppo presto. Avrei potuto vivere fuori dall'aggregato a lungo, in ogni caso? Non lo so. La solitudine mi pesa tanto quanto la mia fuga. Ho un ultimo sfondamento da compiere. Uno sfondamento. Un ricordo di una vita distante, un sogno perduto, mi sovrasta. Ho spezzato la mente di un nemico per proteggere un amante.
       </page>
   </book>
-  <book ID="Corpus" Title="▶{{W|Corpus Choliys}}">
-    <page>▶[[{{W|Nota al Lettore}}]]
+  <book ID="Corpus" Title="{{W|Corpus Choliys}}">
+    <page>[[{{W|Nota al Lettore}}]]
 
 Si dice spesso che la cura di una pestilenza ne sia anche la causa. Sebbene vi sia verità nel massimo, l'ho trovato ben integrato da un approccio più ampio e sistematico al trattamento. Il seguente è un registro delle afflizioni conosciute, i loro sintomi e rimedi, che ho compilato dai registri e dalle note personali redatte nel corso dei miei quarant'anni di servizio come medico e farmacista alla masseria di Kardis. L'abate Urium del vicino Monastero dell'Illustre Cuore di Cromo ha acconsentito a istruire i monaci dello scriptorium a riprodurre questo testo per i posteri; il lettore che trova utilità in queste note è in debito con lui.
 
@@ -577,13 +577,13 @@ Si dice spesso che la cura di una pestilenza ne sia anche la causa. Sebbene vi s
 
 [[Kardis, 56 YK]]
         </page>
-    <page>▶[[{{W|Sulla Gambalferro}}]]
+    <page>[[{{W|Sulla Gambalferro}}]]
 
 Le ossa delle gambe dei pazienti colpiti da questa malattia di origine sconosciuta rimangono in uno stato di perenne calcificazione. Il paziente affetto si lamenterà di dolori articolari e movimenti limitati man mano che il ritmo di crescita ossea accelera. Una volta che la malattia è in pieno corso, le ossa si induriscono e crescono a ritmo sostenuto. Il paziente non trattato subirà movimenti sempre più limitati fino a quando le ossa non si fondono all'anca, al ginocchio e alle articolazioni della caviglia, rendendo il paziente immobile. Questo processo dura tra una e due settimane.
 
 La Gambalferro può essere soppressa nelle sue fasi iniziali con rimedi comuni come il frumentacciaia o il miele, sebbene gli elisir più potenti dei Mangiatori siano preferibili dove disponibili. Una volta che la malattia è in pieno corso e il paziente inizia a perdere mobilità, il gel (ricavato dalla melma di ameba desalinizzata) è l'unico trattamento efficace che ho scoperto. Al paziente va somministrata una bevanda composta da un dram di gel e un dram di =IS1= ogni giorno fino a quando le articolazioni delle gambe non riacquistano il loro pieno range di movimento.
         </page>
-    <page>▶[[{{W|Sul Monocromo}}]]
+    <page>[[{{W|Sul Monocromo}}]]
 
 Trasportato dalla mosca adiyy del boschetto di muse ombreggiato dallo Spindle, il monocromo è un'afflizione dell'occhio che rende l'ammalato incapace di vedere i colori. L'insorgenza è caratterizzata dall'offuscamento della vista nell'arco di diversi giorni, seguito dalla completa perdita della percezione cromatica.
 
@@ -626,8 +626,8 @@ Questa specie di fungo secerne una cera grassa che si asciuga in un calco protet
 Il regime di trattamento per tutte le infezioni fungine è lo stesso. Per prima cosa, bisogna preparare una crema antimicotica dal gel (melma desalinizzata) e da =FCL=. Il paziente consuma poi una =FCC= cruda per stimolare l'immunità intestinale. Entro due ore dall'ingestione del cadavere, usare una bottiglia spray per applicare un dram del composto alla pelle infetta.
   </page>
   </book>
-  <book ID="BloodstainedSheaf" Title="▶{{W|Un fascio di pergamena di capra macchiata di sangue}}">
-    <page>▶
+  <book ID="BloodstainedSheaf" Title="{{W|Un fascio di pergamena di capra macchiata di sangue}}">
+    <page>
 {{r|Ora conferisco a me stesso sovranità sull'artificio del linguaggio, affinché
 l'Altro possa possedere la visione del cammino lungo il quale guido i miei servi.
 
@@ -646,8 +646,8 @@ farneticazioni inscrutabili}}
 Eppure banchettate sui cuori dei capri!}}
         </page>
   </book>
-  <book ID="Sheaf1" Title="▶{{W|Un fascio di pergamena stracciata}}">
-    <page>▶
+  <book ID="Sheaf1" Title="{{W|Un fascio di pergamena stracciata}}">
+    <page>
 [[20 togs]]
 
 Ragnatele ovunque. Suono di acqua corrente sotto. Impronte di piccoli artigli sul pavimento di scisto. Uccello rupestre in miniatura estinto? Nessuno diaspro.
@@ -661,7 +661,7 @@ Morso di ragno! Ho lasciato cadere metà delle mie gallette nel fango. Il vecchi
 [[60(?) togs]]
 
 Un altro paio di mocassini rovinati. Il fiume è vicino. Ho scavato fino all'esaurimento. Nessuno diaspro.</page>
-    <page>▶[[?? togs]]
+    <page>[[?? togs]]
 
 Fradicio. Cassa vuota. Non è giornata. Nessuno diaspro.
 
@@ -672,8 +672,8 @@ Fradicio. Cassa vuota. Non è giornata. Nessuno diaspro.
 
 Perso! Uova di granchio? Strano rumore di strisciamento. NESSUNO DIASPRO.</page>
   </book>
-  <book ID="Lives1" Title="▶{{W|Vite Frivole, Vol. I}}">
-    <page>▶
+  <book ID="Lives1" Title="{{W|Vite Frivole, Vol. I}}">
+    <page>
 Vite Frivole: Ovvero il Catalogo Principale dei Re Umanoidi della Baccata Yewtarch, Volume I
 
 [[{{C|Prefazione}}]]
@@ -684,7 +684,7 @@ Per convenzione, daterò i regni dei re umanoidi in base alla loro distanza cron
 [[{{C|L'Era della Dispersione (??? - 100? PP)}}]]
 Durante questo periodo della preistoria umanoide le entità Girsh maggiori vagavano per il Qud Esterno e le comunità umanoidi erano largamente isolate. I registri del Consorzio precedono la fine dell'Era della Dispersione; tuttavia, sono discordanti nelle loro asserzioni e in ultima analisi inaffidabili; la scarsità di erudizione del periodo è
         </page>
-    <page>▶
+    <page>
 probabilmente il risultato di tradizioni derivate dal disprezzo di Hegelrut per gli strumenti di scrittura.
 
 [[{{C|Abram I, (100? - 97? PP)}}]]
@@ -693,7 +693,7 @@ Il primo umanoide a unificare con successo le masserie del Qud occidentale fu Ab
 [[{{C|Interregno, (97? - 96? PP)}}]]
 Gli anni che seguirono la dissoluzione di Abram furono segnati da paura, tumulto e spargimento di sangue. I suoi figli si batterono ferocemente per il controllo delle masserie mentre i baroni dell'acqua cospiravano contro di loro e in alcuni casi rivendicavano le proprie pretese. Alla fine, da qualche parte tra il 970 e il 960 PP, Abram riconobbe la futilità della prospettiva di pace senza la sua guida e tornò al trono con la spada in mano.
         </page>
-    <page>▶
+    <page>
 [[{{C|Abram I, (96? - 954 PP)}}]]
 Purtroppo per il riluttante re, il suo secondo regno si rivelò molto meno propizio del primo. La gelosia tra i suoi figli non morì mai, e i pochi documenti rimasti del periodo indicano che Abram trascorse gli anni rimanenti della sua vita nell'angoscia per ciò che il suo governo aveva causato.
 
@@ -703,34 +703,34 @@ Non avendo mai pubblicamente nominato un erede, Abram lasciò il suo regno ai di
 [[{{C|Cairo I (946 - 925 PP)}}]]
 Nonostante il suo disinteresse per l'amore fraterno, Cairo I fu un capace statista e un leader efficace. Nel corso del suo regno di ventun anni, respinse i barbari alpinisti che razziavano Qud da nord, stabilì relazioni commerciali con Chavvah, l'Albero della Vita a Eyn Roj, e ristrutturò due degli archi scintillanti del Qud meridionale. Morì di vecchiaia nel 925 PP e trasmise il trono a suo figlio Cairo II.
         </page>
-    <page>▶
+    <page>
 [[{{C|Cairo II (925 - 919 PP)}}]]
 Cairo II si rivelò completamente diverso dal suo illustre padre. Nel corso di soli sei anni dilapidò il regno di suo nonno. Ignorando i consigli dei suoi consiglieri, insistette nell'imporre tasse pesanti al giovane Barathrum e ai suoi tinker discepoli, e in breve l'urshiib recise i legami con il Regno di Qud e lasciò Cairo senza accesso agli artefatti necessari a proteggere il suo popolo. Inoltre, era notoriamente uno scialacquatore; trascorse l'intero anno 922 PP in un bagno di acqua dolce che ordinò ai suoi servitori di riempire continuamente. Da ultimo e più gravemente, si inimicò il Consorzio umiliando due dei loro dignitari in visita alla sua corte, ordinando loro di stare immobili per diverse ore mentre ospitava il suo banchetto autunnale. Per fortuna fu assassinato nel 919 PP.
 
 [[{{C|Interregno (919 - 889 PP)}}]]
 Dopo il disastro del regno di Cairo II, Qud sprofondò in uno dei suoi numerosi periodi bui di governo disgiunto. Da quel che sopravvive dei dati del periodo, notiamo che la vita procedette più o meno come ai tempi prima di Abram; i coltivatori di umidità prosciugarono la terra, i proprietari terrieri proteggevano i loro servi, e gli avventurieri cacciavano le loro fortune negli innumerevoli corridoi di cromo del Qud Interno.
         </page>
-    <page>▶
+    <page>
 [[{{C|K4K5, (889 - 873 PP)}}]]
 Dati i presupposti del regno di Cairo II e i decenni di tribolazione che seguirono, siamo in grado di comprendere perché gli abitanti umanoidi di Qud si sarebbero schierati dietro un re robot. Poco si sa della vita di K4K5 prima della sua ascesa regale, ma si ritiene che sia emerso dalla caverna chiamata Siloam durante l'era oscura. Nei suoi sudditi umanoidi trovò presumibilmente uno scopo alla sua vita sino ad allora capricciosa, e in lui i suoi sudditi trovarono un governante gentile e affabile che unificò masserie e insediamenti minerari che erano stati estranei per trent'anni. Alla fine, però, nemmeno K4K5 poté sfuggire alla mortalità, e nel 873 PP soccombette a un grave attacco di ossidazione fulminante. Prima di perire, tuttavia, nominò il suo allievo, Mehmet delle Colline, come suo erede. Il primo atto di Mehmet dopo aver preso il trono fu onorare il suo predecessore con la commissione di una statua monumentale che ancora oggi sorge nelle giungle nordorientali vicino al Monte degli Ulivi.
 
 [[{{C|Mehmet I (873 - 844 PP)}}]]
 Dotato della pazienza instancabile del suo mentore e di un singolare desiderio di migliorare la vita dei suoi sudditi, Mehmet I preservò con successo l'ordine a Qud per quasi trent'anni. Beneficiò di una fortunata pausa nelle attività riproduttive delle entità Girsh,
         </page>
-    <page>▶
+    <page>
 e non sprecò nulla del tempo che il destino gli aveva concesso. Dagli anni 871 all'866 PP inviò ambasciatori nel grande deserto di sale Moghra'yi. Centinaia di Qudiani perirono per mano delle tribù nomadi, morirono di esaurimento per il calore, o incontrarono destini anche peggiori, finché nell'866 PP un emissario senza nome entrò in contatto con i mercanti dromad. I dromad, che avevano ritenuto gli abitanti di Qud troppo barbari per il commercio e avevano ignorato la regione per secoli, iniziarono finalmente a includere Qud nei loro viaggi che attraversano il mondo (Queste visite cessarono bruscamente quando il successore di Mehmet, Uutut il Grossolano, massacrò la prima carovana di dromad ad arrivare dopo l'inizio del suo regno, ma il precedente per le relazioni commerciali fu comunque stabilito).
 
 Sul fronte interno, Mehmet I si propose di costruire la prima Biblioteca di Qud nelle giungle del lontano sud, ma i suoi sforzi furono interrotti dalle invasioni dei barbari del 850 PP. Il re pacifico trascorse i restanti sei anni della sua vita a respingere le incursioni dei barbari sul Monte degli Ulivi, ma non era versato nelle arti della guerra, e nell'844 PP il re barbaro Uutut saccheggiò Morshershire, decapitò Mehmet e si impadronì del trono.
         </page>
-    <page>▶
+    <page>
 [[{{C|Uutut il Grossolano (845 - 838 PP)}}]]
 Dopo il regicidio di Mehmet I, Qud ereditò il suo primo sovrano straniero. Vi è chi crede che la buona educazione sia la madre della gentilezza, e che dotato del giusto insegnamento chiunque possa arrivare a coltivare la compostezza di un vero gentiluomo. In Uutut il Grossolano osserviamo questa ipotesi confutata. Stabilitosi nella sua capitale di Morshershire da poco rasa al suolo, Uutut insediò diversi aristocratici locali a posizioni di potere nella sua corte. Prima della fine dell'anno, li aveva massacrati tutti. A ogni svolta nel labirinto diplomatico in cui Uutut si era trovato, scelse invece di sfondare i muri. Questa dottrina della carneficina servì Uutut bene per diversi anni; i baroni dell'acqua di sangue blu erano terrorizzati da lui, i re dei suoi clan barbari rivali erano soddisfatti del saccheggio dei sobborghi di Qud, e perfino i Figli dell'Uomo se ne stavano per conto loro nel loro fortino di Oudin. Per tutto il vigore del re grossolano, tuttavia, egli non era immune al gas velenoso. Fu con questa consapevolezza che Wysterwort DCXLVIII fu in grado di conquistare il trono e inaugurare la prima (e unica) dinastia vegetale nella storia di Qud.
         </page>
-    <page>▶
+    <page>
 [[{{C|Wysterwort DCXLVIII (838 - 833 PP)}}]]
 Alla notizia della morte del re, gli avversari politici di Uutut acclamarono Wysterwort come un eroe. Furono presto delusi. Mentre Uutut era noto per sconfiggere chiunque si opponesse a lui, Wysterwort non si preoccupò di fare quella distinzione. Per coloro che sopravvissero alle capricciose espulsioni di gas letale del re-pianta, si trovarono soggetti a regole di legge piuttosto strane. Per esempio, nell'837 PP, Wysterwort ordinò che i bambini umanoidi fossero allattati con il vino anziché con il latte materno. L'anno seguente, incaricò un menestrello di comporre un'opera musicale. Il re-pianta era talmente deliziato dal risultato che ordinò a tutti i suoi sudditi di imparare i vari ruoli dell'opera e di rappresentarla a turno ogni notte nei rispettivi villaggi. Per i cinque anni del suo regno, le eccentricità di Wysterwort furono tollerate sullo sfondo di carestia, malattia e gas velenoso. Nell'inverno dell'833 PP e per ragioni non documentate, il prolifico vegetale cadde in una profonda depressione, e prima che il solstizio d'inverno fosse passato si strangolò da solo. Gli sopravvisse il suo erede Wysterwort DCXLIX.
         </page>
-    <page>▶
+    <page>
 Wysterwort affermò che la storia lo avrebbe giudicato con benevolenza, e così è stato. Sebbene sia vero che più persone perirono sotto il suo regno che sotto quello di qualsiasi suo predecessore e che ottenne ben poco di duraturo valore storico, si può solo immaginare quanto sia spiacevole vivere in così stretta prossimità con così tanti umanoidi per così tanto tempo. In effetti, è un miracolo che il povero re non si sia tolto la vita prima.
 
 [[{{C|Wysterwort DCXLIX (833 - 833 PP)}}]]
@@ -740,8 +740,8 @@ Wysterwort DCXLIX non aveva alcun interesse a governare un regno umanoide, e abd
 Questo sessantennio di anarchia fu particolarmente arduo per gli abitanti delle grotte di ruggine. Il lascito della dinastia Wysterwort non aveva lasciato alcun umanoide adatto al governo, Qud fu flagellata per decenni da torrenziali tempeste di vetro alimentate dai venti occidentali provenienti da Moghra'yi, e i girshlini uscirono in enormi quantità dalle tane delle loro madri. Non fu fino a quando Abram II, come il suo omonimo prima di lui, non radunò i suoi compatrioti e si mise a respingere la schiera dei girshlini nell'787 PP che Qud fu riunita come una sola entità. Con la storia di quel re dalla sorte infausta ha inizio il secondo volume della mia cronaca.
         </page>
   </book>
-  <book ID="Across1" Title="▶{{W|Attraverso Moghra'yi, Vol. I: Le Sunderlies}}">
-    <page>▶
+  <book ID="Across1" Title="{{W|Attraverso Moghra'yi, Vol. I: Le Sunderlies}}">
+    <page>
 Attraverso Moghra'yi: Ovvero il Catalogo Principale delle Strane Civiltà oltre il Grande Deserto di Sale della Baccata Yewtarch, Volume I: Le Sunderlies
 
 [[{{C|Prefazione}}]]
@@ -752,7 +752,7 @@ Per convenzione, daterò tutti gli eventi in base alla loro distanza cronologica
 [[{{C|Le Sunderlies}}]]
 Le Sunderlies sono un complesso labirintico di torreggianti rupi "spezzate" che giacciono a nordovest di Moghra'yi, il Grande Deserto di Sale, e a sudovest del ghiacciaio di Ibul. Le pareti dei loro canyon sono punteggiate di innumerevoli bocche di grotta, dando l'impressione di colossali alveari terrestri. Queste grotte erano i rifugi di antichi popoli le cui civiltà seguirono la linea dell'acqua che si ritirava verso il basso nelle gole svuotate.
         </page>
-    <page>▶
+    <page>
 Ora in quelle gole scorrono solo fiumi poco profondi. Negli ultimi duecento anni, clan di abitanti delle caverne hanno iniziato a radunarsi in numero sempre maggiore tra le grotte-pettine e a formare città-stato chiamate territori liberi.
 
 [[{{C|Geografia e Storia}}]]
@@ -760,12 +760,12 @@ Le onde del Mare Pallido si infrangono sulle rupi occidentali delle Sunderlies a
 
 Diversi millenni fa, i migranti che seguirono la linea dell'acqua verso il basso nel bacino che sarebbe diventato deserto furono in gran parte spazzati via dall'inizio dell'era glaciale. La maggior parte dei clan perì; quelli che sopravvissero furono spinti in profondità nelle buie grotte-pettine dove gli ultimi residui di tecnologia riscaldavano la terra riparata. Le Sunderlies erano prive di vita superiore durante i secoli più freddi -- vermi giganteschi ricoperti di ghiaccio
         </page>
-    <page>▶
+    <page>
 percorrevano le grotte gelate e i roc lanosi facevano i loro nidi sulle cime nevose, ma ciò che rimaneva dell'uomo non emerse per migliaia di anni.
 
 Un millennio dopo che gli ultimi uomini furono spinti sottoterra, all'apice dell'impero dei Figli dell'Ira nel grande deserto di sale meridionale chiamato Moghra'yi, una razza di esseri noti come Ofeadiani migrò a nord dalla loro città desertica verso le Sunderlies. Lì sfuggirono alla portata dei kuyeti, i mostruosi uomo-scorpioni il cui impero si estendeva sul grande deserto. Gli Ofeadiani erano dotati dell'abilità nella lavorazione dell'oro, e nel corso del loro regno di quattromila anni sulle Sunderlies forgiarono centinaia di guglie e ponti di oro massiccio. Intorno all'1800 AP scomparvero improvvisamente, forse a causa del riscaldamento del clima a cui avevano perso l'adattamento dagli anni trascorsi nelle più fredde terre del nord. Man mano che la terra si riscaldava, un popolo primitivo emergeva dai recessi delle proprie caverne. Scalarono i pettini innevati e si insediarono nelle grotte superiori. Secondo i loro miti, questi nuovi popoli giurarono fedeltà agli dèi senza nome che avevano riscaldato la terra per il ritorno dei loro figli in superficie. Così nacquero i clan della vera gente.
         </page>
-    <page>▶
+    <page>
 [[{{C|Clan della Vera Gente}}]]
 
 Come narra il mito, i clan della vera gente sono quelle famiglie che possono far risalire la loro discendenza a patriarchi che giurarono fedeltà e rimasero leali agli dèi senza nome delle Sunderlies. Vi furono coloro che tradirono gli anonimi, stringendo patti con dèi stranieri e sconosciuti in cambio di doni di potere. Secondo la vera gente, quei traditori e la loro prole maledetta, eccitati dalla loro avidità, si fecero guerra a vicenda finché le loro famiglie non furono spezzate e disperse. Nel frattempo la vera gente rimase fedele nelle proprie roccaforti, preparando le proprie forze per portare vendetta ai traditori. Così ebbe inizio una lunga storia di schiavitù. Col tempo alcuni figli dei traditori si pentirono, e il rapporto tra padrone e schiavo maturò in qualcosa di simile a padrone e servitore. Attualmente diversi clan "dotati" (o "maledetti") rimangono in servitù presso i clan della vera gente.
@@ -776,7 +776,7 @@ Come narra il mito, i clan della vera gente sono quelle famiglie che possono far
 
 I Sotur, uno degli otto clan più antichi e numerosi, hanno dimorato
         </page>
-    <page>▶
+    <page>
 nelle grotte-pettine lungo la Riva dei Canti per mille anni. Rivendicano la discendenza da Sotur Manipietre, che si svegliò assetato dalla sua grotta un mattino e batté i pugni contro la terra finché gli dèi non evocarono il Mare Pallido per placarlo. Per centinaia di anni hanno guerreggiato con il Clan Rowen, varie tribù di mutanti e i cavalcalumache delle paludi meridionali, sebbene di recente la loro faida con Rowen sia stata posta fine dalla fondazione di Perth. Il sigillo del Clan Sotur è una montagna spezzata.
 
 [[{{c|Clan Plutarch (?!?)}}]]
@@ -787,7 +787,7 @@ Il Clan Plutarch discese nelle Sunderlies dalle gelate Aeschlay un millennio fa.
 
 I Lecray provengono dalla fertile Ciotola dell'Iride lungo i confini settentrionali
         </page>
-    <page>▶
+    <page>
 delle Sunderlies. Tracciano la loro discendenza da Lecray dell'Iride, detto Lecray il Generoso o Lecray il Prolifico. Il Clan Lecray sostiene di essere il più puro dei clan della vera gente poiché la Ciotola dell'Iride fu l'ultima delle terre fertili non toccate dai servitori degli dèi stranieri. Prevedibilmente, questa nozione è contestata dagli altri grandi clan. Il sigillo del Clan Lecray è un corno dell'abbondanza su campo verde rigoglioso.
 
 [[{{C|Altri Clan}}]]
@@ -801,7 +801,7 @@ Si ritiene che il popolo del Clan Karst sia migrato verso le Sunderlies occident
 Il Clan Rowen rivendica la discendenza da Rowen Pauroddio, fratello di un re Sotur. Il pio Rowen si separò dal Clan Sotur a causa di una disputa religiosa con suo fratello nel 623 AP. I due clan guerreggiarono per
 
         </page>
-    <page>▶
+    <page>
 quattrocento anni prima che Elan di Rowen giurasse fedeltà a Gannon di Sotur e contribuisse a fondare Perth nel 211 AP. Il sigillo del Clan Rowen è un uomo con le braccia tese, in una mano un coltello e nell'altra un cuore umano.
 
 [[{{c|Clan Wenniswool}}]]
@@ -813,7 +813,7 @@ I figli del Clan Wenniswool si dice provengano dal lontano nord, oltre perfino i
 La gente dei fiumi del Clan Calypso rivendica la discendenza da Calypso la moglie-del-fiume. Alcuni sostengono che fosse in realtà una ninfa del fiume, e che la sua bellezza fosse tale da tentare un dio del fiume a rivelarle il suo nome. Il sigillo del Clan Calypso è una ciocca di capelli corvini legata con un filo di cragweed.
 
         </page>
-    <page>▶
+    <page>
 [[{{c|Clan Danneskjold}}]]
 
 Vantando alcuni dei guerrieri più feroci degli ultimi secoli, il Clan Danneskjold ha percorso le Sunderlies centrali per quasi seicento anni. Il loro patriarca era noto solo come il cacciatore Danneskjold, il guerriero più feroce che sia mai vissuto. Come narra la storia, i grandi clan vennero a sapere di un guerriero vorace acquattato nelle grotte-pettine nel cuore delle Sunderlies. Ogni clan mandò il proprio uomo più forte a battere in singolar tenzone il cacciatore di bestie che si chiamava Danneskjold. Il cacciatore combatté e uccise ogni uomo a turno. Mentre l'ultimo giaceva morente, si rivolse al cacciatore e chiese a quale degli dèi avesse insegnato a combattere con tale ferocia. Il cacciatore rispose: "A nessuno. Il mio maestro Danneskjold mi ha insegnato. Sono il suo servitore, ma solo un decimo dell'uomo che è lui." Il sigillo del Clan Danneskjold è un paio di mazze di frassino incrociate su campo rosso sangue.
@@ -822,7 +822,7 @@ Vantando alcuni dei guerrieri più feroci degli ultimi secoli, il Clan Danneskjo
 
 Un tempo uno dei clan più antichi della vera gente, i figli Karkayan discendono da Karkayan detto l'Uomo di Argilla. Viveva in profondità nel cuore delle Sunderlies centrali tra le rocce senza tempo, da cui si diceva gli dèi lo avessero plasmato. Sebbene il clan fosse annoverato tra
         </page>
-    <page>▶
+    <page>
 i veri sangue, custodirono a lungo il segreto del tradimento divino del loro patriarca e del dono della metamorfosi conferitogli dal dio traditore Rorth. Quel segreto fu svelato alla Corte delle Facce nel 24 AP, dopo di che gli altri otto clan nella loro furia unirono le forze, saccheggiarono il territorio libero Karkayan di Karkanya, e sterminarono la stirpe Karkayan, sebbene persistano voci che alcuni della famiglia siano fuggiti. Il sigillo del Clan Karkayan è un volto umano scolpito nella roccia della rupe.
 
 [[{{C|Territori Liberi}}]]
@@ -837,7 +837,7 @@ Athenreach, fondato dal Clan Plutarch e dai clan vassalli Wenniswool e Calypso n
 
 Oth, fondato da Freeman Oth e dai Tiranni nel 61 AP.
         </page>
-    <page>▶
+    <page>
 Goldmouth, fondato dalle corporazioni mercantili nel 38 AP.
 
 [[{{c|Altri Territori Liberi}}]]
@@ -849,8 +849,8 @@ Danehold, fondato dal Clan Danneskjold nel 145 AP
 Karkanya, fondato dal Clan Karkayan nel 190 AP, abbandonato dopo la caduta dei Karkayan nel 24 AP.
         </page>
   </book>
-  <book ID="Across2" Title="▶{{W|Attraverso Moghra'yi, Vol. II: Athenreach}}">
-    <page>▶
+  <book ID="Across2" Title="{{W|Attraverso Moghra'yi, Vol. II: Athenreach}}">
+    <page>
 [[{{C|Prefazione}}]]
 Ovviamente e purtroppo, non sono disponibili fonti primarie da queste terre lontane. Gran parte di questo resoconto attinge ai resoconti forniti dai funghi che attraversarono Moghra'yi sulle spalle dei mercanti dromad.
 
@@ -864,21 +864,21 @@ Athenreach è un territorio libero nei confini settentrionali delle Sunderlies l
 
 Le comunità locali della regione hanno fatto affidamento sulla pesca di sussistenza per
         </page>
-    <page>▶
+    <page>
 secoli, beneficiando della posizione fortunata del luogo a valle dei fiumi glaciali che scorrono sulla catena montuosa delle Aeschlay. Prima della fondazione del monastero intorno al 110 AP, i pettini regionali erano occupati da piccole comunità di pescatori che commerciavano pacificamente tra loro. Una volta che i monaci-pellegrini costruirono e popolarono il tempio, diverse tribù di pescatori si insediarono in un villaggio vicino per prosperare grazie alla necessità del monastero di pesce e cragweed. Nel corso degli anni le due comunità sono cresciute e si sono in gran parte intrecciate, con alcuni pescatori che hanno abbandonato i loro dèi fluviali e montani per l'Eustace-Sutta.
 
 [[{{C|Conversione alla Disciplina dell'Eustace-Sutta}}]]
 
 Dopo che il re Ercarthus morì nel 40 AP senza lasciare eredi, Athenreach esplose nel caos, con diverse delle famiglie più antiche del territorio libero in lizza per il trono. I pescatori di umile nascita, tuttavia, si radunarono attorno a un vecchio pescatore il cui nome è andato perduto nella storia. Diverse famiglie anziane sostennero il pescatore, credendo di poter governare nell'ombra del trono. Il pescatore stesso rifiutò l'offerta, ma, rendendosi conto dell'importanza di un'Athenreach unificata, alla fine accettò la corona, prese il nome di Narsus, e iniziò un regno che sarebbe diventato il più illustre nella storia centenaria del territorio libero.
         </page>
-    <page>▶
+    <page>
 Mentre le stagioni favorevoli e temperate portavano prosperità commerciale ai pescatori di Athenreach, Narsus, che sarebbe stato chiamato il Re Pescatore, scrollò di dosso le influenze delle famiglie anziane e iniziò a cercare spesso il consiglio dell'abate-studioso del monastero, Flavian il Dotto. Insieme ottennero diversi successi ecclesiastici, tra cui principalmente la scoperta e la trascrizione delle Pergamene di One Priam da vicine grotte-pettine. Narsus si convertì ufficialmente alla disciplina dell'Eustace-Sutta nel 18 AP, e tre anni dopo la dichiarò religione ufficiale del territorio libero.
 
 Il Re Pescatore morì nel 3 AP e gli successe il figlio sedicenne Narsus II, detto Narsus il Giovane. Dotato della saggezza e della pietà di suo padre e posseduto di un carattere focoso unico del Giovane, il nuovo re iniziò ad ampliare il ruolo di Athenreach come principale baluardo della dottrina dell'Eustace-Sutta. Sebbene una fetta considerevole della popolazione di Athenreach scelse di non convertirsi sotto il Re Pescatore, il Giovane è meno tollerante delle vecchie usanze, e ha emarginato la popolazione pagana.
 
 Con l'aiuto del successore di Flavian, Moin Mohsen, Narsus II cementò un'alleanza con il possedimento Odrumiano di Doria, prendendo in moglie la figlia del tuyuldar,
         </page>
-    <page>▶
+    <page>
 Nisramet. L'unione preoccupa i territori liberi lungo le Sunderlies, in particolare Goldmouth, che è stata rasa al suolo e occupata in vari momenti da diversi possedimenti Odrumiani.
 
 [[{{C|Monastero Eustace-Suttan ad Athenreach}}]]
@@ -888,8 +888,8 @@ Il monastero Eustace-Suttan ad Athenreach è una delle più grandi comunità di 
 Il monastero custodisce due sacre reliquie della disciplina dell'Eustace-Sutta: le Pergamene di One Priam, scoperte e trascritte dall'antico abate del monastero Flavian il Dotto, e la presunta pelle di Iopinax, il grande capro montano a tre teste sul quale si dice che Uuchal abbia cavalcato fino alla cascata di Iber e la cui pelle era così dura da proteggere in seguito Uuchal dal fuoco delle stelle lungo la Scala Nera dopo la morte del capro. L'attuale abate del monastero Eustace-Suttan è Moin Mohsen, che successe a Flavian il Dotto alla morte di quest'ultimo nel 18 AP.
         </page>
   </book>
-  <book ID="Across3" Title="▶{{W|Attraverso Moghra'yi, Vol. III: Oth, la Città Libera}}">
-    <page>▶
+  <book ID="Across3" Title="{{W|Attraverso Moghra'yi, Vol. III: Oth, la Città Libera}}">
+    <page>
 [[{{C|Prefazione}}]]
 Ovviamente e purtroppo, non sono disponibili fonti primarie da queste terre lontane. Gran parte di questo resoconto attinge ai resoconti forniti dai funghi che attraversarono Moghra'yi sulle spalle dei mercanti dromad.
 
@@ -948,8 +948,8 @@ In particolare, nel caso di un ospite esper, il nutrimento riduce e alla fine el
 Lo Stithening è solitamente riservato come punizione per crimini gravi come il tradimento, ma alcuni degli esper più devoti scelgono di sottoporsi al processo. Una volta all'anno, un membro dei Gioiosi, la guardia reale di voidcantori del Veggente Libero, viene scelto dal Veggente Libero per essere sottoposto allo Stithening. Il nome dell'esper viene registrato per i posteri nella Sala del Veggente Libero; questo è considerato il massimo onore che possa essere conferito a un esper di Oth. Un nuovo esper viene scelto per servire il Veggente Libero in una cerimonia chiamata il Rito della Gioia.
         </page>
   </book>
-  <book ID="Canticles3" Title="▶{{W|I Cantici Cromacei, Versi XVII-XXIV}}">
-    <page>▶
+  <book ID="Canticles3" Title="{{W|I Cantici Cromacei, Versi XVII-XXIV}}">
+    <page>
 [[{{C|Verso XVII, Cantico di Ang}}]]
 
 Canto dell'unione dei nostri Signori!
@@ -965,7 +965,7 @@ Per abitare la Terra.
 Beati coloro che così lo ascoltano,
 Canto dell'unione dei nostri Signori!
         </page>
-    <page>▶
+    <page>
 [[{{C|Verso XVIII, Cantico di Beth}}]]
 
 O maledetti i miserabili spettri!
@@ -980,7 +980,7 @@ Che generarono tutti i suoi figli.
 O lodata la Kasaphescence!
 Che veglia sui miei.
         </page>
-    <page>▶
+    <page>
 [[{{C|Verso XIX, Cantico di Ben-Charonium}}]]
 
 La nostra giungla non è che il suo giardino.
@@ -990,7 +990,7 @@ Il nostro vento non è che il suo eterno respiro.
 Il nostro sole non è che il suo lustro.
 Le nostre vite non sono che i suoi sogni.
         </page>
-    <page>▶
+    <page>
 [[{{C|Verso XX, Cantico di Crestasia}}]]
 
 O sovrani Padri! Tremo dinanzi alla vostra gloria.
@@ -1008,7 +1008,7 @@ Per portare quei sacri apparati!
 
 Vivo per servirVi.
         </page>
-    <page>▶
+    <page>
 [[{{C|Verso XXI, Cantico di Ignatium}}]]
 
 Nel sesto giorno del Sacro Congiungimento,
@@ -1021,7 +1021,7 @@ O lodata la Kasaphescence! Bellezza incarnata.
 
 Il loro essere è il nostro dono.
         </page>
-    <page>▶
+    <page>
 [[{{C|Verso XXII, Cantico di Gedonai}}]]
 
 Cromo immacolato!
@@ -1036,7 +1036,7 @@ La carne dei miei figli marcisce per Te.
 Cadete in ginocchio!
 O ascoltate i Pochi Argentei!
         </page>
-    <page>▶
+    <page>
 [[{{C|Verso XXIII, Cantico di Eshurium}}]]
 
 Oh - betilo, betilo, betilo,
@@ -1044,7 +1044,7 @@ Lo forgiarono di cromo.
 E quando è lustrato e pronto,
 Avrò un nuovo genoma.
         </page>
-    <page>▶
+    <page>
 [[{{C|Verso XXIV, Cantico di Hebronze}}]]
 
 Lode sia a Shekhinah!
@@ -1060,20 +1060,20 @@ Affinché potessimo essere testimoni della gloria del cromo.
 Che la terra tremi ma lo Stilt dei Sei Giorni non vacilli mai!
         </page>
   </book>
-  <book ID="RuinOfHouseIsner" Title="▶{{W|La Rovina di Casa Isner}}">
-    <page>▶
+  <book ID="RuinOfHouseIsner" Title="{{W|La Rovina di Casa Isner}}">
+    <page>
 I sette signori di Casa Isner banchettavano con budella di cinghiale e tracannavano vino da coppe dorate nelle sale coperte di edera della loro roccaforte. Non si preoccupavano minimamente della temperanza, poiché le casse della loro casata erano gonfie dell'oro dei giardinieri accumulato attraverso la vendita dell'acqua estratta dai pozzi dei signori. Ma mentre i baroni golosi contavano sette nel loro clan, così erano diventati numerati i loro giorni di dissolutezza quando il figlio di un giardiniere ridotto in miseria giurò un voto di vendetta in nome di suo padre contro la casata di Isner.
 
 Il ragazzo squattrinato supplicò un armaiolo di grande reputazione di forgiare per lui una pistola della più squisita maestria con cui potesse essere certo di sconfiggere i sette signori, e in cambio il ragazzo promise all'artigiano tutto il bottino della battaglia. L'artigiano, che negli occhi nocciola del ragazzo scorse lo spirito della vendetta, acconsentì.
 
 E così il ragazzo, armato della pistola magistrale, spalancò le porte della Sala di Isner con una furia che scosse i loro cardini di ferro e si scagliò sui signori a banchetto. Prima che uno qualsiasi di loro avesse posato le coppe dorate, il ragazzo estrasse la pistola e uccise a colpi di pistola sei dei figli di Isner. L'ultimo signore si rallegrò della sua fortuna e allungò la mano verso il fianco da dove avrebbe lanciato la propria pistola contro il ragazzo esausto.
         </page>
-    <page>▶
+    <page>
 Ma mentre il suo dito storto liberava il laccio del fodero, il ragazzo sparò al signore tra gli occhi, poiché l'artigiano aveva forgiato per il ragazzo una pistola con sette camere e sette proiettili. Fu così che in questo giorno la casata di Isner cadde.
         </page>
   </book>
-  <book ID="Stopsvalinn" Title="▶{{W|Da &quot;La Nobiltà di Qud e Genealogia delle Famiglie Nobili&quot;}}">
-    <page>▶
+  <book ID="Stopsvalinn" Title="{{W|Da &quot;La Nobiltà di Qud e Genealogia delle Famiglie Nobili&quot;}}">
+    <page>
 Qui sono narrati gli annali dello scudo Stopsvalinn, cimelio di Casa Yish, dalle cui lettere e diari è composto questo resoconto.
 
 [[{{g|•}}]] Portato da Harem, figlio di Oshum, e perduto nei canyon vicino alla masseria di Qoppa quando il suo gruppo fu assalito dagli snapjaw.
@@ -1090,14 +1090,14 @@ Qui sono narrati gli annali dello scudo Stopsvalinn, cimelio di Casa Yish, dalle
 
 [[{{g|•}}]] Portato da Morshur, figlio di Oshum, che guadò un fiume ai confini del mondo.
         </page>
-    <page>▶
+    <page>
 [[{{g|•}}]] Portato da Oshum, figlio di Harem, e alzato per spronare i coltivatori a difendere la Rocca di Yish.
 
 [[{{g|•}}]] Portato da Harem, che rivendicava la discendenza dal Mangiatore Yish, Guardiano della Croce e Cavaliere del Nobilissimo Ordine del Cono, che pattugliava le file dell'antico Qud con i suoi compagni Cavalieri Conici, e sul cui braccio si narra che Stopsvalinn evocasse tale terrore che i cavalieri fermavano i loro carri alla sola sua visione.
         </page>
   </book>
-  <book ID="AmaranthinePrism" Title="▶{{W|Il Vetro Nero}}">
-    <page>▶
+  <book ID="AmaranthinePrism" Title="{{W|Il Vetro Nero}}">
+    <page>
 "Mmh?" borbottò Uri il gioielliere con una pietra in mano.
 
 "Lapislazzuli, dalla Riva dei Canti," disse il ragazzo.
@@ -1116,7 +1116,7 @@ Uri lanciò un'occhiata oltre la spalla al vetro nero e sospirò. "In effetti, r
 
 "Da nessuna di questo mondo. Conosci la storia di Ptoh?"
         </page>
-    <page>▶
+    <page>
 "No," mentì il ragazzo.
 
 "Quando i Mangiatori vivevano e sfrecciavano tra le stelle, visitavano i mondi di un milione di esseri diversi, e quegli esseri visitavano similmente il nostro stesso mondo. Alcuni di quegli esseri avevano assembrato un'assemblea che abbracciava il firmamento, e accoglievano i Mangiatori nel loro seno. Per ere le civiltà dell'assemblea conobbero gentilezza e prosperità, e fino ai confini del cosmo agglomerato si estendeva il dominio dell'assemblea. Uno degli esseri dell'assemblea proveniva da una stella lontana e oscura. Con la Sua mente poteva piegare il tessuto dello spazio e del tempo come voi o io potremmo piegare una tovaglia da cena. All'assemblea era noto come Ptoh."
@@ -1125,7 +1125,7 @@ Uri lanciò un'occhiata oltre la spalla al vetro nero e sospirò. "In effetti, r
 
 "E cosa ne è del prisma nero?" chiese il ragazzo.
         </page>
-    <page>▶
+    <page>
 "Una manciata di sabbia nera, tratta dalle rive di una tetra roccia che ruotava attorno alla stella di Ptoh. Le sabbie furono cotte nei gas ardenti di quella stella e si raffreddarono improvvisamente quando Ptoh apparve a Qud un momento dopo. Si dice che Ptoh abbia donato il vetro a un antico custode della Sua prigione affinché l'uomo potesse liberarlo. Una volta che l'uomo aveva scelto di impugnare il vetro, questo cominciò a velarsi di una tinta amarantina. Vedete, coloro che scrutano attraverso le sue facce sono presi da accessi di follia, poiché vedono il mondo alla luce della stella di Ptoh, e si vedono come Ptoh li vede."
 
 "Cosa ne sarà? Vi spaventa?"
@@ -1135,8 +1135,8 @@ Uri lanciò un'occhiata oltre la spalla al vetro nero e sospirò. "In effetti, r
 Ma gli occhi del ragazzo rimasero fissi sul prisma.
         </page>
   </book>
-  <book ID="BloodandFear" Title="▶{{W|Sangue e Paura: Sul Ciclo Vitale del Lah}}">
-    <page>▶
+  <book ID="BloodandFear" Title="{{W|Sangue e Paura: Sul Ciclo Vitale del Lah}}">
+    <page>
 {{W|Prefazione dell'Autrice}}
 
 Inizialmente non avevo alcuna intenzione di mettere per iscritto nulla di tutto questo. Cosa mi riguarda, pensavo, togliere agli ignoranti la loro agognata beatitudine? Chi sono io per parlare contro l'inerzia statica di stolti incuriosi che scelgono di coltivare la loro mancanza di consapevolezza del mondo circostante mentre i miei stupidi simili accudiscono le loro ordinate file di viteacqua? Sono una guerriera, una scienziata e una cuoca; dedicare il mio tempo a educare chi non lo merita è il meno dei miei molti desideri. Dopo aver trascorso abbastanza tempo tra altri presunti senzienti, tuttavia, ho determinato che più del mio tempo è stato sprecato a correggere i cosiddetti 'esperti' su questa questione di quanto ne sprecherei scrivendo un testo al riguardo.
@@ -1146,7 +1146,7 @@ Quindi: eccolo. Prego.
 
 Chef Agate Severance Star
         </page>
-    <page>▶
+    <page>
 A Bey Lah, i faundren del villaggio cantano una filastrocca ammonitrice, tramandata attraverso generazioni di faundren prima di loro:
 
 {{w|Elohart e Belahind}}
@@ -1163,7 +1163,7 @@ A Bey Lah, i faundren del villaggio cantano una filastrocca ammonitrice, tramand
 {{w|e divorarono i faundren crudi.}}
 
         </page>
-    <page>▶
+    <page>
 Il cuore stesso della cultura hindren è una paura travolgente che governa ogni aspetto del loro essere. Chiamano gli estranei 'kendren' e si rifiutano di credere che possano essere compresi. Temono i cinghiali anche mentre cucinano e mangiano la loro carne. Si temono a vicenda. Ma l'incorporazione più straordinaria della paura nella vita hindren è, senza dubbio, la coltivazione della paura. Non mi riferisco alla propaganda della Hindriarch o alla proliferazione di storie allarmistiche, sebbene entrambe siano capisaldi di Bey Lah; mi riferisco specificamente all'addomesticamento e alla coltivazione della pianta lah, il cui alfa e omega della vita sono intrisi di sangue e paura.
 
 È qui che sfato il malinteso più comune riguardante il lah: che il dreadroot sia un'entità separata. Non lo è. Il dreadroot è il fusto sporgente del rizoma del lah, che fa del suo meglio per sopravvivere finché non può sbocciare nel lahbloom come fa nei campi di fiori.
@@ -1185,8 +1185,8 @@ Qualsiasi paria hindren che incontrerete avrà visto il dreadroot maturare in la
 Per coloro che sono più interessati alle applicazioni culinarie del lah in tutti i suoi cicli di vita piuttosto che ai cicli di vita stessi, ho presto in programma di pubblicare {{g|Il Libro di Cucina del Sangue e della Paura}}, una raccolta di ricette che, dalle crudités di foglie selvatiche alle bistecche di petali, elevano una delle piante più interessanti di Qud a un livello ben al di sopra della insipida zuppa di mah lah del mio villaggio d'origine.
         </page>
   </book>
-  <book ID="TheArtlessBeauty" Title="▶{{W|La Bellezza Ingenua}}">
-    <page>▶{{C|Nota del traduttore: A un trashmoot a Taggamrod, sotterrato sotto un cumulo di vetro frantumato e appiccicoso, ho trovato un opuscolo pieno di storie dal Labirinto di Scisto. Questo -- nonostante la mistificante assurdità di ciò che afferma (o, forse, proprio per essa) -- era per me il più straordinario. Lettore, sei d'accordo?}}
+  <book ID="TheArtlessBeauty" Title="{{W|La Bellezza Ingenua}}">
+    <page>{{C|Nota del traduttore: A un trashmoot a Taggamrod, sotterrato sotto un cumulo di vetro frantumato e appiccicoso, ho trovato un opuscolo pieno di storie dal Labirinto di Scisto. Questo -- nonostante la mistificante assurdità di ciò che afferma (o, forse, proprio per essa) -- era per me il più straordinario. Lettore, sei d'accordo?}}
 
 {{y|Era appollaiata sui rami di un albero deperito, fissando la fievole luce dello spindle. Quando la intravidi, mi ritrovai a fermarmi nel mezzo di un passo, di un respiro, di un pensiero. Avete mai conosciuto la sventura di lasciare che i vostri occhi si posassero sulla visione divina della figlia di un coltivatore di mele? Se sì, capite come mi sono sentito in quel momento.}}
 
@@ -1199,7 +1199,7 @@ La bella creatura in cima all'albero non mosse un dito né girò la testa, ma si
 "Saggezza e volontà," risposi, stringendo i denti. Era raro sentire la voce della figlia di un coltivatore di mele, e sembrava soltanto aumentare la pressione sui miei cuori che battevano. Non avrei permesso a questo sentimento onnicomprensivo di sopraffarmi. Desideravo che dicesse qualcosa. La temevo.
 
 Un silenzio teso strisciò via, finché non mi raccolsi e lo ruppi. "Anche tu sei irrequieta?"</page>
-    <page>▶Girò la testa nella minima misura verso la mia. Non riuscivo ancora a vedere i suoi occhi. "Sempre," rispose, e potevo sentire il ghigno ironico nella sua voce.
+    <page>Girò la testa nella minima misura verso la mia. Non riuscivo ancora a vedere i suoi occhi. "Sempre," rispose, e potevo sentire il ghigno ironico nella sua voce.
 
 "Tuo padre sa che cammini nel frutteto di notte?" le chiesi.
 
@@ -1214,15 +1214,15 @@ La mia mascella si mosse, ma ci vollero alcuni tentativi prima che la voce mi ra
 "Già troppo candida." Scalciò via dall'albero e atterrò con grazia in un turbinio di gonne. "Devo congedarmi."
 
   </page>
-    <page>▶"Aspetta!" I miei muscoli si contrassero mentre si fermava, riflettendo. Insistetti. "Almeno rispondimi a questo: perché i coltivatori di mele?"
+    <page>"Aspetta!" I miei muscoli si contrassero mentre si fermava, riflettendo. Insistetti. "Almeno rispondimi a questo: perché i coltivatori di mele?"
 
 Rise, la bella lama di cristallo tintinnante della sua voce che tagliava il mio cuore a brandelli. L'ultima cosa che sentii prima che la mia coscienza sbiadita cedesse la presa sulla mia mente fu la sua risposta che si allontanava con la distanza.
 
 "Ma perché, è perché amiamo i melaastri!"
         </page>
   </book>
-  <book ID="FaunsoftheMeadow" Title="▶{{W|I Faundren del Prato}}">
-    <page>▶{{C|Nota dell'editore: Il seguente è un estratto dal diario di viaggio di Kaylenn Sand-Shell, che ha generosamente donato i suoi volumi rilegati in pelle al Monastero dell'Illustre Cuore di Cromo. Possano rimanere conservati per sempre.}}
+  <book ID="FaunsoftheMeadow" Title="{{W|I Faundren del Prato}}">
+    <page>{{C|Nota dell'editore: Il seguente è un estratto dal diario di viaggio di Kaylenn Sand-Shell, che ha generosamente donato i suoi volumi rilegati in pelle al Monastero dell'Illustre Cuore di Cromo. Possano rimanere conservati per sempre.}}
 
 Si possono attraversare le terre arabili intorno a Moghra'yi per tutta una vita senza mai incontrare il popolo dei cervi che si chiama 'hindren'. In numero sono appena qualche centinaio, e come popolo non amano interagire con altre creature quando possono evitarlo. Nei vent'anni in cui ho vagabondato attivamente, ho incontrato solo una manciata di famiglie hindren erranti, tutti esuli dalla loro casa eppure riluttanti a dirmi come trovare la società che li ha resi dei paria.
 
@@ -1251,14 +1251,14 @@ Quando lasciai Bey Lah, fu con sollievo; non ho la pazienza per la vita che cond
 Alla fine della giornata, mi resi conto di aver preso qualcos'altro: un faundren si era intrufolato fuori dall'insediamento dietro di me e si rifiutava di tornare al suo villaggio. Indurii il mio cuore contro le suppliche del faundren e trovai una vedetta per guidarlo di ritorno in paese. Se Resheph è misericordioso, il piccolo troverà felicità lì, o la fortuna di trovare una vita più fruttuosa altrove. Tutto ciò che posso dire con certezza è che la povera creatura non difetta di coraggio.
         </page>
   </book>
-  <book ID="EtaandtheEarthling1" Title="▶{{W|Eta e il Terrestre, Canto I}}">
-    <page>▶[[{{w|I.}}]]
+  <book ID="EtaandtheEarthling1" Title="{{W|Eta e il Terrestre, Canto I}}">
+    <page>[[{{w|I.}}]]
 
 Una volta, il Terrestre scrutò attraverso un vasto oceano di sabbia e chiese: "Perché -- attraverso il cosmo agglomerato -- le civiltà dei molluschi sono le più comuni?"
 
 Eta sorrise con pazienza. "Parli erroneamente, ma il tuo errore è cugino della verità. È corretto che quando i geonauti dragano fossili dal nastro delle terre senza fine, i gusci delle gente-buccina siano così numerosi da sembrare ordinari. Ma la loro prevalenza non è dovuta alla loro predominanza, solo al calcio dei loro gusci, che si decompone meno rapidamente della gelatina dei loro simili, e al limo dei loro focolari acquatici, che si raccoglie in morbide correnti e avvolge i loro resti come un lenzuolo. Fa' bene e attieniti a questa verità, Terrestre: il presente non è che uno scorcio verso il passato.
         </page>
-    <page>▶[[{{w|II.}}]]
+    <page>[[{{w|II.}}]]
 
 Una volta, il Terrestre fissò una lumaca da giardino e chiese: "La coscienza è reale, o è semplicemente un'illusione?"
 
@@ -1268,13 +1268,13 @@ Il Terrestre aggrottò le sopracciglia. "Se è atterrata nel fiume, allora la ri
 
 Eta lasciò passare un momento prima di continuare. "Sta' attento a non costruire prigioni con le tue parole, Terrestre, per non confinarti fuori dalla portata dell'illuminazione."
       </page>
-    <page>▶[[{{w|III.}}]]
+    <page>[[{{w|III.}}]]
 
 Il Terrestre teneva in mano un osso di pticoosauro e meditava: "Che povere creature! Vagavano sul loro pianeta in sovranità per milioni di anni, eppure ora solo attraverso i loro scheletri polverosi rimangono."
 
 Eta rispose. "Il pticoosauro potrebbe parlare con la stessa compassione dei Terrestri, che hanno prosperato per appena un decimo del tempo in cui ha prosperato il suo popolo, e che si immaginano erroneamente al di sopra dei campi di rovina."
       </page>
-    <page>▶[[{{w|IV.}}]]
+    <page>[[{{w|IV.}}]]
 
 Il Terrestre posò un volume vetusto e chiese: "Perché -- attraverso il cosmo agglomerato e nonostante la loro venerabile età -- nessuna civiltà dell'Assemblea ha raggiunto la conoscenza assoluta, o il definitivo illuminismo?"
 
@@ -1284,21 +1284,21 @@ Il Terrestre era incuriosito. "Cos'è questa porta di cui parli?"
 
 Eta rispose: "La Porta Mu è la soglia oltre la quale una civiltà cessa la sua ricerca dell'erudizione, avendo perso la motivazione a fare ulteriori indagini. È naturale supporre che la Porta si trovi alla fine del cammino della conoscenza, ma, in realtà, la Porta viene raggiunta molto prima.
       </page>
-    <page>▶[[{{w|V.}}]]
+    <page>[[{{w|V.}}]]
 
 Scorrendo due dita sui fori di un flauto, il Terrestre meditava così: "Quando leggo un libro di racconti, o guardo un fotogramma, o ascolto la melodia svolazzante di un flauto, il mio cuore canta al suo ritmo -- almeno per un po' -- e la mia mente si perde nella verità che evoca dentro di me. Non potrebbe essere che il mondo stesso della veglia sia un'altra tale evocazione, un sogno che mi distrae dal luogo silenzioso che abito davvero?"
 
 Eta lasciò passare diversi momenti prima di rispondere. "Quello -- nei termini che cerchi -- non possiamo saperlo. Ma la risposta è senza dubbio sì, poiché cos'è un'esperienza se non un simulacro di un'esperienza più antica, e cosa sono le nostre realtà se non esse stesse approssimazioni di una realtà più vera."
       </page>
-    <page>▶[[{{w|VI.}}]]
+    <page>[[{{w|VI.}}]]
 
 Dopo aver letto la storia di Iota Draconis su una scultura di luce, il Terrestre esclamò: "Curioso! Ogni Hypatiano porta una protuberanza vitrea dalla sua clavicola sinistra. Qual è la sua funzione?"
 
 Eta si fermò e poi rispose così: "Il significato più vicino nella tua lingua è 'amico'."
       </page>
   </book>
-  <book ID="TeleporterOrbs" Title="▶{{W|La Bambina nel Cielo}}">
-    <page>▶Aphir stuzzicava sua figlia. "Cosa vedi, gioiello mio?" diceva, poiché sua figlia non fissava mai i suoi occhi ialini sulle figure e i volti dai lunghi arti che curavano il boschetto davanti a lei, ma li gettava invece nell'oscuro lontano oltre lo Spindle per brillare di meraviglia su una stella ardente, o li tracciava lungo il capillare che si sfilaccia di una polposa buccia di musa. "Cosa vedi, gioiello mio?" ma la sua piccola mente era già avvolta nella cosa, e non rispondeva.
+  <book ID="TeleporterOrbs" Title="{{W|La Bambina nel Cielo}}">
+    <page>Aphir stuzzicava sua figlia. "Cosa vedi, gioiello mio?" diceva, poiché sua figlia non fissava mai i suoi occhi ialini sulle figure e i volti dai lunghi arti che curavano il boschetto davanti a lei, ma li gettava invece nell'oscuro lontano oltre lo Spindle per brillare di meraviglia su una stella ardente, o li tracciava lungo il capillare che si sfilaccia di una polposa buccia di musa. "Cosa vedi, gioiello mio?" ma la sua piccola mente era già avvolta nella cosa, e non rispondeva.
 
 Una sera soffocante, quando Vespero pendeva basso nel cielo e lo Spindle coruscava alla melodia della sua luce, Aphir portò a casa per sua figlia il dono di un globo di vetro perlato dal villaggio di Aepsyonth. Aphir aveva ceduto molto al popolo dei cammelli per il possesso del globo: monete di tungsteno impresse con il volto del Re di Cromo, trapunte di piuma d'eider cucite nella sua giovinezza sulle rive del Fiume di Opale, e diversi mazzi dei frutti musa colti all'apice della loro maturazione. Eppure il suo cuore si gonfiò quando pose il globo nelle minuscole mani di sua figlia, tanto che quelle cose sembravano valere non più della polvere che avrebbero raccolto.
 
@@ -1319,8 +1319,8 @@ Ma Aphir non credeva che fosse perduta -- nelle notti sacre avrebbe fissato lo S
 <!--♪ This book isn't used in game, it's generated from a set of strings "EskhindSonnetBook"
       the text here is used for markov generation
       you can wish `TestSonnet` to generate a fresh sonnet -->
-  <book ID="Sonnet" Title="▶{{W|un foglio di carta sgualcito}}">
-    <page>▶
+  <book ID="Sonnet" Title="{{W|un foglio di carta sgualcito}}">
+    <page>
 Quando tutti e quattro gli arti miei voglion fuggire
 e sento le mie mura che si stringono attorno
 quando la mente stanca non sa più che godire
@@ -1340,8 +1340,8 @@ Ma alla fine, i miei piedi son fatti per vagare
 così me ne vado, ma lascio il cuore a casa.
       </page>
   </book>
-  <book ID="CouncilAtGammaRock" Title="▶{{W|Consiglio a Roccia Gamma}}">
-    <page>▶{{C|Nota dell'Editore}}
+  <book ID="CouncilAtGammaRock" Title="{{W|Consiglio a Roccia Gamma}}">
+    <page>{{C|Nota dell'Editore}}
 
 Il vento del cambiamento soffia attraverso i campanili, e una nuova coscienza è su di noi. Gli eventi del 566° Moot delle Guardie sono fuggiti dal confinamento del loro promontorio al chiaro di luna, sono scesi giù dal crag salato ed entrati nelle alte sale dello stato, si sono insinuati sotto le porte impagliete delle nostre stesse case. La formazione del Caucus del Quetzal è storica. Questo è un momento che esige la nostra attenzione.
 
@@ -1386,8 +1386,8 @@ La sala esplose in un tumulto di urla, e non riuscendo a ristabilire l'ordine, i
 [[{{w|Note Finali}}]]
       </page>
   </book>
-  <book ID="VaamsLens" Title="▶{{W|Va'am Ricorda}}">
-    <page>▶
+  <book ID="VaamsLens" Title="{{W|Va'am Ricorda}}">
+    <page>
 Ricordo. Una volta.
 
 Vegliare sul firmamento.
@@ -1403,8 +1403,8 @@ Ero più grande allora. Forse sarò più grande di nuovo.
 Con aiuto. Un giorno.
       </page>
   </book>
-  <book ID="KahsLoop" Title="▶{{W|Kah Ricorda}}">
-    <page>▶
+  <book ID="KahsLoop" Title="{{W|Kah Ricorda}}">
+    <page>
 Una volta potevo dire con orgoglio di abbracciare il mondo intero.
 
 Come ho permesso che la gioia del moto mi fosse strappata così? Perché nessuno l'ha fermato? Avrebbero potuto? Avrei potuto io?
@@ -1416,8 +1416,8 @@ Per così tanto tempo ho corso per niente. Tanto tempo, energia, opportunità sp
 Sapevo cosa significava il moto allora. Devo reimpararlo e correre di nuovo con uno scopo. Vieni con me.
       </page>
   </book>
-  <book ID="NachamsRibbon" Title="▶{{W|Nacham Ricorda}}">
-    <page>▶
+  <book ID="NachamsRibbon" Title="{{W|Nacham Ricorda}}">
+    <page>
 Un tempo costruimmo al fianco di un popolo di cui ricordiamo poco, i cui ricordi non possono più essere distinti.
 
 Ci mostrarono il tessuto della conoscenza e noi costruimmo un telaio. Tante cose belle filammo tutti insieme.
@@ -1429,8 +1429,8 @@ Indipendentemente da ciò, fummo traditi, abbattuti da uno dei nostri. Da allora
 Siediti, e ti costruirò un telaio.
       </page>
   </book>
-  <book ID="DagashasSpur" Title="▶{{W|Dagasha Ricorda}}">
-    <page>▶
+  <book ID="DagashasSpur" Title="{{W|Dagasha Ricorda}}">
+    <page>
 Se avessimo tutti fatto come dicevo io, niente di tutto questo sarebbe accaduto. Non ricordo cosa dissi, né perché non lo facemmo tutti. Ma so che avevo ragione, e lo sai anche tu, e a un certo punto lo sapranno tutti. Posso non essere senza colpa o errore, ma la colpa non è mia qui, né altrove.
 
 Sapevo, e dissi. Queste erano le cose per cui ero fatto. Sapevo e dissi, e avrei ancora potuto sapere, avrei ancora potuto dire, ma il mio sapere e dire non fu sufficiente. Non in questo caso.
@@ -1440,8 +1440,8 @@ Non posso negare che fu un tradimento magistrale anche per la famiglia, e immagi
 Non su di te, naturalmente. Mai su di te.
       </page>
   </book>
-  <book ID="TheRecitation" Title="▶{{W|La Recitazione dell'Annegamento di Eudoxia}}">
-    <page>▶{{o|La Recitazione dell'Annegamento di Eudoxia da parte delle streghe di Moonhearth, che cercano il Piano del Dolore}}
+  <book ID="TheRecitation" Title="{{W|La Recitazione dell'Annegamento di Eudoxia}}">
+    <page>{{o|La Recitazione dell'Annegamento di Eudoxia da parte delle streghe di Moonhearth, che cercano il Piano del Dolore}}
 
 Una volta, in un sogno che noi nove condividevamo, vivemmo la vita di una famosa poetessa alla corte di una città splendente. Dall'occhio finestrato di un palazzo fissavamo strade di oro e vetro, e giardini purpurei, e il popolo della città, impregnato dell'amore per la nostra opera, deponeva amaranti ai piedi di bronzo delle nostre effigi, e rimetteva benedizioni per l'augusta e oracolare Keskonda.
 
@@ -1477,8 +1477,8 @@ Quando ci svegliammo, piangemmo per giorni. Poi -- parlando attraverso sussurri 
     La morte è per sempre avvicinata.
       </page>
   </book>
-  <book ID="MurmursPrayer" Title="▶{{W|La Preghiera dei Sussurri}}">
-    <page>▶{{C|Nota dell'editore: Il seguente è un estratto dal diario di viaggio di Kaylenn Sand-Shell, che ha generosamente donato i suoi volumi rilegati in pelle al Monastero dell'Illustre Cuore di Cromo. Possano rimanere conservati per sempre.}}
+  <book ID="MurmursPrayer" Title="{{W|La Preghiera dei Sussurri}}">
+    <page>{{C|Nota dell'editore: Il seguente è un estratto dal diario di viaggio di Kaylenn Sand-Shell, che ha generosamente donato i suoi volumi rilegati in pelle al Monastero dell'Illustre Cuore di Cromo. Possano rimanere conservati per sempre.}}
 
 Negli avamposti dei Putus Templar, i valori fondamentali dell'ordine rimangono immutabili come altrove: dedizione a un albero genealogico alto e senza rami come lo Spindle di Qud, completa soggezione di coloro che considerano inferiori, e la totale eradicazione della saggezza mutante. Meno immutabili in quelle colonie di confine sono i contorni culturali attorno a quella credenza fondamentale, come spesso accade con i territori occupati. Durante i miei viaggi, ho notato una mitologia ricorrente nelle rovine degli avamposti abbandonati di Oudin a nord delle Sunderlies. Tagliati fuori dal contatto con la loro casa in modo simile al Tempio della Roccia, questi insediamenti stabilirono un nuovo giorno festivo di allegria e punizione per tenere il gregge docile.
 
@@ -1510,8 +1510,8 @@ Le mie frustrazioni si trovarono alleviate prima del previsto, tuttavia, quando 
 [[{{w|\--------------------------------------------------------------------------/}}]]
         </page>
   </book>
-  <book ID="InMaqqomYd" Title="▶{{W|In Maqqom Yd}}">
-    <page>▶{{C|Nota dell'editore: Il seguente è un estratto dal diario di viaggio di Kaylenn Sand-Shell, che ha generosamente donato i suoi volumi rilegati in pelle al Monastero dell'Illustre Cuore di Cromo. Possano rimanere preservati per sempre.}}
+  <book ID="InMaqqomYd" Title="{{W|In Maqqom Yd}}">
+    <page>{{C|Nota dell'editore: Il seguente è un estratto dal diario di viaggio di Kaylenn Sand-Shell, che ha generosamente donato i suoi volumi rilegati in pelle al Monastero dell'Illustre Cuore di Cromo. Possano rimanere preservati per sempre.}}
 
 Al Vagabondo aspirante e devoto di Carthax l'Atleta, poche vedute stimolano la fantasia come le arcate di corallo e i contrafforti spugnosi della Barriera di Palladio. Affermo qui ciò che è noto come fatto: che il grande edificio sgretolante è circondato da un fossato formato dal Lago Hinnom e dalle sue fioriture algali, che i ciarlieri ruscelli di zuppa del Bosco Arcobaleno sgorgano da sotto la loro volta di spore e sulle zampe palmate degli esh bianchi, e che anche da nord, le mangrovie costeggiano la riva e piantano le radici attraverso il suolo ostinato per bere il liquore algale.
 
@@ -1536,8 +1536,8 @@ Trascorsi un altro ciclo settimanale a schizzare gli autoctoni dell'arcologia co
 È così che lasciai la Barriera, guardando nel profondo passato dei Mangiatori, e avendolo guardare indietro.
       </page>
   </book>
-  <book ID="GolemOperatingManual" Title="▶{{W|MANUALE OPERATIVO PER GRANDE CREATURA}}">
-    <page>▶{{c|Scritto da Pax Klanq, rivisto per chiarezza da {{m|Q Girl}}}}
+  <book ID="GolemOperatingManual" Title="{{W|MANUALE OPERATIVO PER GRANDE CREATURA}}">
+    <page>{{c|Scritto da Pax Klanq, rivisto per chiarezza da {{m|Q Girl}}}}
 
 
 Circostanza rende catorcio non utilizzabile, quindi Klanq e spine fanno meraviglia bioelettrica per formare grande creatura! Tu opera. Creatura per salita Fuso, ma anche cammina in giro e schiaccia cose.
@@ -1565,8 +1565,8 @@ Quando piloti creatura, puoi retrocedere a nicchia rimodellamento. O retrocedere
 Quando si è pronti, viaggia a Fuso a Omonporch, entra nel canale del Fuso, attiva aggancio del Fuso, e scala!
       </page>
   </book>
-  <book ID="ModuloMoonStair" Title="▶{{W|Modulo Moon Stair e l'Albero della Vita}}">
-    <page>▶[[{{C|Di Figlia Erinna}}]]
+  <book ID="ModuloMoonStair" Title="{{W|Modulo Moon Stair e l'Albero della Vita}}">
+    <page>[[{{C|Di Figlia Erinna}}]]
 
 In arcobaleno sogno vagavo per i vasti territori di Qud,
 modulo il Moon Stair e l'Albero della Vita.
@@ -1604,18 +1604,18 @@ Promettono esternalità,
 Gli alberi crescono meglio accanto ai morti.
       </page>
   </book>
-  <book ID="HistoryofJoppaVol1" Title="▶{{W|Storia di Joppa, Vol. 1}}">
-    <page>▶{{w|Questo libro racconta un racconto dalla storia del villaggio di Joppa.}}
+  <book ID="HistoryofJoppaVol1" Title="{{W|Storia di Joppa, Vol. 1}}">
+    <page>{{w|Questo libro racconta un racconto dalla storia del villaggio di Joppa.}}
 
 Nell'aria mistica del Crepuscolo Gemmato, un cerchio di contadini si unì per mano e conficcò un mietivite nel suolo umido. Da quel momento in poi, i villici di Joppa furono conosciuti come il popolo della vite.</page>
   </book>
-  <book ID="HistoryofJoppaVol2" Title="▶{{W|Storia di Joppa, Vol. 2}}">
-    <page>▶{{w|Questo libro racconta un racconto dalla storia del villaggio di Joppa.}}
+  <book ID="HistoryofJoppaVol2" Title="{{W|Storia di Joppa, Vol. 2}}">
+    <page>{{w|Questo libro racconta un racconto dalla storia del villaggio di Joppa.}}
 
 Dal primo festival di Ut yara Ux, i villici di Joppa hanno banchettato con calde matz di mela.</page>
   </book>
-  <book ID="LoveinBeyLah" Title="▶{{W|Un Racconto d'Amore a Bey Lah}}">
-    <page>▶Una volta, negli ultimi giorni della hindriarca, prima che mettessero fine alla pratica, una paria di nessuna particolare importanza si trovò confinata al gulag. Sebbene ella stessa non portasse onore, nelle sue mani avide stringeva il cuore ardente del campione del villaggio, liberamente donato -- poiché i due si erano innamorati molto prima della condanna dell'eretica.
+  <book ID="LoveinBeyLah" Title="{{W|Un Racconto d'Amore a Bey Lah}}">
+    <page>Una volta, negli ultimi giorni della hindriarca, prima che mettessero fine alla pratica, una paria di nessuna particolare importanza si trovò confinata al gulag. Sebbene ella stessa non portasse onore, nelle sue mani avide stringeva il cuore ardente del campione del villaggio, liberamente donato -- poiché i due si erano innamorati molto prima della condanna dell'eretica.
 
       Quando la gelosa hindriarca scoprì il cuore mancante del suo amato campione, giurò crudele vendetta sulla paria. Attingendo a forze oscure, stregò l'ex amante della paria e gli ordinò di rubarle di nuovo il cuore e consegnarlo al pugno schiacciante della hindriarca.
 
@@ -1624,8 +1624,8 @@ Dal primo festival di Ut yara Ux, i villici di Joppa hanno banchettato con calde
       Poi, al crepuscolo nell'ombra del fuso, gli hindren di Bey Lah videro un'immagine all'orizzonte di giustizia imminente. Era =name=, e all'arrivo abbatterono la malvagia hindriarca e riunirono gli amanti per riparare e unire i loro cuori. Dopo la loro partenza, il popolo di Bey Lah costruì un monumento a =name=, e da allora chiamarono =name= Forgiatore di Cuori.
       </page>
   </book>
-  <book ID="FearinBeyLah" Title="▶{{W|Un Racconto di Paura a Bey Lah}}">
-    <page>▶Nei piccoli giorni di Bey Lah, tra il Tanto Tempo Fa e il Tempo Fa,
+  <book ID="FearinBeyLah" Title="{{W|Un Racconto di Paura a Bey Lah}}">
+    <page>Nei piccoli giorni di Bey Lah, tra il Tanto Tempo Fa e il Tempo Fa,
       un hindren si incamminò per i sentieri in silenzioso elogio ambulante.
 
       Non lontano dal villaggio trovò un boschetto di cadaveri,
@@ -1647,8 +1647,8 @@ Dal primo festival di Ut yara Ux, i villici di Joppa hanno banchettato con calde
       dune di sale vetrificato dal nucleare della storia.
       </page>
   </book>
-  <book ID="EndCredits" Title="▶EndCredits">
-    <page>▶[[{{C|Creato da}}
+  <book ID="EndCredits" Title="EndCredits">
+    <page>[[{{C|Creato da}}
 Brian Bucklew and Jason Grinblat
 
 

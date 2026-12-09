@@ -23,40 +23,40 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
 -->
 <objects Lang="it" Encoding="utf-8">
   <object Name="LandmarkJoppaIrudadHut" Load="Merge">
-    <part Name="ZoneLandmarkBox" DisplayName="▶capanna" Preposition="▶in" />
+    <part Name="ZoneLandmarkBox" DisplayName="capanna" Preposition="in" />
   </object>
   <object Name="LandmarkJoppaArgyveWorkshop" Load="Merge">
-    <part Name="ZoneLandmarkBox" DisplayName="▶officina" Preposition="▶in" />
+    <part Name="ZoneLandmarkBox" DisplayName="officina" Preposition="in" />
   </object>
   <object Name="LandmarkJoppaTamTent" Load="Merge">
-    <part Name="ZoneLandmarkBox" DisplayName="▶tenda" Preposition="▶in" />
+    <part Name="ZoneLandmarkBox" DisplayName="tenda" Preposition="in" />
   </object>
   <object Name="LandmarkJoppaWatervine" Load="Merge">
-    <part Name="ZoneLandmarkGroup" DisplayName="▶macchia di vite acquatica" Preposition="▶presso" />
+    <part Name="ZoneLandmarkGroup" DisplayName="macchia di vite acquatica" Preposition="presso" />
   </object>
   <object Name="LandmarkJoppaMill" Load="Merge">
-    <part Name="ZoneLandmarkBox" DisplayName="▶mulino del villaggio" Preposition="▶presso" />
+    <part Name="ZoneLandmarkBox" DisplayName="mulino del villaggio" Preposition="presso" />
   </object>
   <object Name="CoralPolypSpawner" Load="Merge">
-    <part Name="Render" DisplayName="▶polipo corallino" />
+    <part Name="Render" DisplayName="polipo corallino" />
   </object>
   <object Name="CoralAndPalladiumSpawner" Load="Merge">
-    <part Name="Render" DisplayName="▶puntone di palladio con crescita corallina" />
+    <part Name="Render" DisplayName="puntone di palladio con crescita corallina" />
   </object>
   <object Name="PalladiumStrutSpawner" Load="Merge">
-    <part Name="Render" DisplayName="▶puntone di palladio" />
+    <part Name="Render" DisplayName="puntone di palladio" />
   </object>
   <object Name="ArspliceHyphaeSpawner" Load="Merge">
-    <part Name="Render" DisplayName="▶ife di arsplice" />
+    <part Name="Render" DisplayName="ife di arsplice" />
   </object>
   <object Name="PistonPressController" Load="Merge">
-    <part Name="Render" DisplayName="▶pressa meccanica" />
+    <part Name="Render" DisplayName="pressa meccanica" />
   </object>
   <object Name="PistonPressElement" Load="Merge">
-    <part Name="Render" DisplayName="▶pressa meccanica" />
-    <part Name="Description" Short="▶La luce scintilla sui piccoli graffi incisi sulla superficie cromata dell'enorme tubo, dove il metallo ha ridotto le ossa in polvere sotto la sua pressione." />
+    <part Name="Render" DisplayName="pressa meccanica" />
+    <part Name="Description" Short="La luce scintilla sui piccoli graffi incisi sulla superficie cromata dell'enorme tubo, dove il metallo ha ridotto le ossa in polvere sotto la sua pressione." />
   </object>
   <object Name="DummyTinkerScreenObject" Load="Merge">
-    <part Name="Render" DisplayName="▶{{C|Modifiche Note}}" />
+    <part Name="Render" DisplayName="{{C|Modifiche Note}}" />
   </object>
 </objects>
