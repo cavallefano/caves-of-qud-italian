@@ -26,7 +26,6 @@
   <object Name="Plasma" Load="Merge">
     <part Name="Render" DisplayName="plasma"/>
     <part Name="Description" Short="Nastri di smeraldo e neon screziato attraversano l'aria crepitante e sbocciano in violenti fiori."/>
-    <part Name="GasDamaging" Noun="plasma"/>
     <tag Name="GasGenerationName" Value="Emissione di Plasma"/>
     <tag Name="LevelEffectDescription" Value="danno e durata dell'adesione al plasma"/>
   </object>
@@ -50,7 +49,6 @@
   </object>
   <object Name="AcidGas" Load="Merge">
     <part Name="Render" DisplayName="gas corrosivo"/>
-    <part Name="GasDamaging" Noun="acido"/>
     <part Name="Description" Short="Anche adesso il nimbo di acido vaporizzato si sta condensando, cominciando a depositarsi sulle superfici colonizzate, cominciando a penetrare attraverso i loro bordi morbidi."/>
     <tag Name="GasGenerationName" Value="Generazione di Gas Corrosivo"/>
     <tag Name="LevelEffectDescription" Value="danno"/>
@@ -80,21 +78,18 @@
   </object>
   <object Name="NormalityGas" Load="Merge">
     <part Name="Render" DisplayName="gas di normalità"/>
-    <part Name="GasDamaging" Noun="gas di normalità"/>
     <part Name="Description" Short="Le molecole di gas si dispongono lungo le linee ley di questo piano per formare una rete aereiforme. Gli oggetti su traiettorie ortogonali vengono intrappolati e respinti verso le loro case planari."/>
     <tag Name="GasGenerationName" Value="Generazione di Gas di Normalità"/>
     <tag Name="LevelEffectDescription" Value="ancoraggio astrale e danno contro gli esseri extradimensionali"/>
   </object>
   <object Name="DefoliantGas" Load="Merge">
     <part Name="Render" DisplayName="defogliante"/>
-    <part Name="GasDamaging" Noun="defogliante"/>
     <part Name="Description" Short="La nebbia sintetica chiamata Alba Dorata ascende dal suo contenitore per atomizzare il fogliame e lasciare una visuale chiara dell'orizzonte al suo passaggio."/>
     <tag Name="GasGenerationName" Value="Generazione di Defogliante"/>
     <tag Name="LevelEffectDescription" Value="danno"/>
   </object>
   <object Name="FungicideGas" Load="Merge">
     <part Name="Render" DisplayName="fungicida"/>
-    <part Name="GasDamaging" Noun="fungicida"/>
     <part Name="Description" Short="Il magenta ricopre gli eterotrofi di un film umido che inibisce il loro assorbimento di animali morti e piante."/>
     <tag Name="GasGenerationName" Value="Generazione di Fungicida"/>
     <tag Name="LevelEffectDescription" Value="danno"/>

@@ -4567,18 +4567,18 @@
         "_failureredirect": "spice.tombstones.urnIntroByFaction.generic"
       },
       "cryptIntroSingular=": [
-        "Qui Riposa=maybeFamilyCognomen|spaceBefore=",
-        "Qui Giace=maybeFamilyCognomen|spaceBefore=",
-        "All'Interno Giace=maybeFamilyCognomen|spaceBefore=",
-        "All'Interno Riposa=maybeFamilyCognomen|spaceBefore=",
-        "Qui al riparo di Gjaus è=maybeFamilyCognomen|spaceBefore="
+        "Qui Riposa =maybeFamilyCognomen=",
+        "Qui Giace =maybeFamilyCognomen=",
+        "All'Interno Giace =maybeFamilyCognomen=",
+        "All'Interno Riposa =maybeFamilyCognomen=",
+        "Qui al riparo di Gjaus è =maybeFamilyCognomen="
       ],
       "cryptIntroPlural=": [
-        "Qui Riposano=maybeFamilyCognomen|spaceBefore=",
-        "Qui Giacciono=maybeFamilyCognomen|spaceBefore=",
-        "All'Interno Giacciono=maybeFamilyCognomen|spaceBefore=",
-        "All'Interno Riposano=maybeFamilyCognomen|spaceBefore=",
-        "Qui al riparo di Gjaus sono=maybeFamilyCognomen|spaceBefore="
+        "Qui Riposano =maybeFamilyCognomen=",
+        "Qui Giacciono =maybeFamilyCognomen=",
+        "All'Interno Giacciono =maybeFamilyCognomen=",
+        "All'Interno Riposano =maybeFamilyCognomen=",
+        "Qui al riparo di Gjaus sono =maybeFamilyCognomen="
       ],
       "cryptPlaque": {
         "familyTitleSingular=": [
@@ -4691,10 +4691,10 @@
         "[x3]Soccombette alla disperazione dopo aver perso =item.a.name:asIfKnown|strip="
       ],
       "itemDeath2=": [
-        "Perì sotto =item.name|strip= in caduta",
-        "[x3]Perì sotto =item.name:asIfKnown|strip= in caduta",
-        "Precipitò da una scogliera nel tentativo di recuperare =item.name|strip=",
-        "[x3]Precipitò da una scogliera nel tentativo di recuperare =item.name:asIfKnown|strip="
+        "Perì sotto =item.name:includeAdjunctNoun|strip= in caduta",
+        "[x3]Perì sotto =item.name:asIfKnown:includeAdjunctNoun|strip= in caduta",
+        "Precipitò da una scogliera nel tentativo di recuperare =item.name:includeAdjunctNoun|strip=",
+        "[x3]Precipitò da una scogliera nel tentativo di recuperare =item.name:asIfKnown:includeAdjunctNoun|strip="
       ],
       "factionDeath=": [
         "Perì in circostanze misteriose, a opera di =faction.the.name=",
@@ -5099,7 +5099,7 @@
             "=spice:commonPhrases.composed.!random= nuovi =spice:commonPhrases.rituals.!random="
           ],
           "lostOur=": [
-            "=villager.the.basename|strip= ha perso =item.name=",
+            "=villager.basename|strip= ha perso =item.name=",
             "qualcuno ci ha rubato =item.name=",
             "=spice:instancesOf.fate.!random= ci ha sottratto =item.name="
           ],
@@ -5135,7 +5135,7 @@
           ],
           "someoneLearned=": [
             "ho =spice:commonPhrases.learned.!random= che =^:itemAtPlace.!random=",
-            "=villagerName= ha =spice:commonPhrases.learned.!random= che =^:itemAtPlace.!random=",
+            "=villager.basename|strip= ha =spice:commonPhrases.learned.!random= che =^:itemAtPlace.!random=",
             "è giunto alla mia attenzione che =^:itemAtPlace.!random="
           ],
           "itemAtPlace=": [

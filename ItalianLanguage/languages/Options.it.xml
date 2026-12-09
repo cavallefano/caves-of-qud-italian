@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 <options>
 
@@ -58,6 +58,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <option ID="OptionDisableAllIdleTileAnimations" DisplayText="Disabilita tutte le animazioni idle basate su tile" Category="Accessibilità" />
   <option ID="OptionDisableTextWarpEffects" DisplayText="Disabilita gli effetti di distorsione schermo basati su tile" Category="Accessibilità" />
   <option ID="OptionDisableFullscreenWarpEffects" DisplayText="Disabilita gli effetti di distorsione a schermo intero" Category="Accessibilità" />
+  <option ID="OptionBrighterGreyWeights" DisplayText="Show weights in brighter shade of grey" Category="Accessibility" />
   <option ID="OptionModernUI" DisplayText="Abilita interfaccia moderna" Category="Interfaccia" />
   <option ID="OptionPrereleaseStageScale" DisplayText="Scala UI" Category="Interfaccia" Values="auto|auto,auto x1.25|auto x1.25,auto x1.5|auto x1.5,.5|.5,.75|.75,1.0|1.0,1.25|1.25,1.5|1.5,2|2" />
   <option ID="OptionModernCharacterSheet" DisplayText="Abilita scheda personaggio moderna" Category="Interfaccia" />
@@ -114,10 +115,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <option ID="OptionMapDirectionsToKeypad" DisplayText="Mappa sempre le direzioni al tastierino numerico" Category="Interfaccia Classica" />
   <option ID="OptionMapShiftDirectionToPage" DisplayText="Mappa Shift+direzioni ai tasti di impaginazione menu (non funziona con i tasti del tastierino)" Category="Interfaccia Classica" />
   <option ID="OptionPushAZHotkeys" DisplayText="Passa sempre i tasti A-Z all'interfaccia classica" Category="Interfaccia Classica" />
+  <option ID="OptionAutoexploreMode" DisplayText="Autoexplore Mode" Category="Automation" Values="Standard|Standard,Performance|Performance" />
   <option ID="OptionAutoSip" DisplayText="Bevi automaticamente acqua fresca quando hai sete" Category="Automazione" />
   <option ID="OptionAutoSipLevel" DisplayText="Soglia di sete per il bere automatico" Category="Automazione" Values="Dehydrated|Disidratato,Parched|Riarso,Thirsty|Assetato,Quenched|Dissetato,Tumescent|Tumescente" />
   <option ID="OptionAutoTorch" DisplayText="Spegni e accendi le torce automaticamente" Category="Automazione" />
   <option ID="OptionAutoDisassembleScrap" DisplayText="Smantella automaticamente i rottami" Category="Automazione" />
+  <option ID="OptionAutoexploreMode" DisplayText="Autoexplore Mode" Category="Automation" Values="Classic|Classic,Fast|Fast" />
   <option ID="OptionAutoexploreIgnoreEasyEnemies" DisplayText="Soglia di difficoltà per ignorare creature ostili" Category="Automazione" Values="None|Nessuna,Easy|Facile,Average|Media,Tough|Difficile,Very Tough|Molto difficile,Impossible|Impossibile" />
   <option ID="OptionAutoexploreIgnoreDistantEnemies" DisplayText="Soglia di distanza per ignorare creature ostili" Category="Automazione" Values="None|Nessuna,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40" />
   <option ID="OptionAutoexploreAttackIgnoredAdjacentEnemies" DisplayText="Attacca i nemici ignorati a cui ti avvicini durante l'esplorazione automatica" Category="Automazione" />
@@ -142,11 +145,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <option ID="OptionAutogetZeroWeight" DisplayText="Raccolta automatica oggetti senza peso" Category="Raccolta automatica" />
   <option ID="OptionAutogetIfHostiles" DisplayText="Raccolta automatica se ci sono nemici vicini" Category="Raccolta automatica" />
   <option ID="OptionAutogetFromNearby" DisplayText="Raccolta automatica dalle celle adiacenti" Category="Raccolta automatica" />
+  <option ID="OptionAutomationAdvancedOptions" DisplayText="Show advanced autoget options in menus" Category="Autoget" SearchKeywords="autoact autoexplore framerate options" />
   <option ID="OptionAskForWorldmap" DisplayText="Avviso prima di spostarsi sulla mappa del mondo" Category="Avvisi" />
   <option ID="OptionAskAutostair" DisplayText="Avviso prima di camminare automaticamente verso le scale" Category="Avvisi" />
   <option ID="OptionConfirmSwimming" DisplayText="Avviso prima di nuotare" Category="Avvisi" />
   <option ID="OptionConfirmDangerousLiquid" DisplayText="Avviso prima di bere e muoversi in certi liquidi pericolosi" Category="Avvisi" />
   <option ID="OptionAskForOneItem" DisplayText="Mostra lista oggetti quando raccogli da terra, anche se ce n'è solo uno" Category="Avvisi" />
+  <option ID="OptionPromptFavoriteRecipe" DisplayText="Prompt to favorite new cooking recipes" Category="Prompts" />
   <option ID="OptionDisplayHPWarning" DisplayText="Soglia per avviso punti ferita bassi" Category="Avvisi" Values="20%|20%,40%|40%,60%|60%,80%|80%,100%|100%,No Warning|Nessun avviso" />
   <option ID="OptionDismemberAsPopup" DisplayText="Mostra popup quando smembri o decapiti qualcuno" Category="Avvisi" />
   <option ID="OptionAbilityCooldownWarningAsMessage" DisplayText="Mostra avvisi abilità in ricarica nel log messaggi invece di popup" Category="Avvisi" />
@@ -158,9 +163,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <option ID="OptionAllowCSMods" DisplayText="Permetti mod con script (le mod con script potrebbero contenere codice malevolo!)" Category="Mod" />
   <option ID="OptionOutputModAssembly" DisplayText="Scrivi su disco gli assembly mod compilati" Category="Mod" />
   <option ID="OptionHarmonyDebug" DisplayText="Abilita output debug Harmony" Category="Mod" />
-  <option ID="OptionTextBuilderDebug" DisplayText="Abilita analisi perdite Text Builder" Category="Mod">
-    <helptext>Quando un Text Builder non viene eliminato correttamente, viene stampato un errore con stack trace che indica dove è avvenuta la mancata eliminazione.</helptext>
-  </option>
   <option ID="OptionCheckMemory" DisplayText="Controlla l'uso della memoria e mostra un avviso quando è alta" Category="Prestazioni" />
   <option ID="OptionCacheEarly" DisplayText="Svuota le zone nella cache in anticipo (per ambienti con poca memoria)" Category="Prestazioni" />
   <option ID="OptionCollectEarly" DisplayText="Esegui garbage collection dopo ogni svuotamento zone (per ambienti con poca memoria)" Category="Prestazioni" />
@@ -176,17 +178,35 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   </option>
   <option ID="OptionAnalytics" DisplayText="Invia statistiche di gioco anonime" Category="Impostazioni app" />
   <option ID="OptionDisableSteamInputWarning" DisplayText="Disabilita avviso input" Category="Impostazioni app" />
+  <option ID="OptionTraceScopeTextBuilder" DisplayText="Enable Text Builder scope tracing" Category="Debug">
+    <helptext>
+      Most forms of Text Builder need to be disposed in order to properly release their pooled resources, typically with a using statement/declaration.
+      If you miss disposing a Text Builder an error will be printed, if this option is enabled that error will include a stack trace to where the disposal was missed.
+      </helptext>
+  </option>
+  <option ID="OptionTraceScopeGameObject" DisplayText="Enable Game Object scope tracing" Category="Debug" />
+  <option ID="OptionTraceScopeLevel" DisplayText="Scope tracing level" Category="Debug">
+    <helptext>
+      Higher levels of tracing will capture more events in an object's lifetime, but also have larger impacts on memory and performance.
+      </helptext>
+  </option>
   <option ID="OptionDisablePermadeath" DisplayText="Non eliminare i salvataggi della modalità Classica alla morte" Category="Debug" />
   <option ID="OptionAllowSaveLoad" DisplayText="Abilita salvataggio e caricamento" Category="Debug" />
   <option ID="OptionAllowReallydie" DisplayText="Chiedi conferma alla morte" Category="Debug" />
   <option ID="OptionEnableSeed" DisplayText="Abilita semi del mondo (sperimentale)" Category="Debug" />
   <option ID="OptionEnablePrereleaseContent" DisplayText="Abilita contenuto non finito e non supportato" Category="Debug" />
-  <option ID="OptionDisableDefectLimit" DisplayText="Permetti alle creature di avere più difetti " Category="Debug" />
+  <option ID="OptionDisableDefectLimit" DisplayText="Permetti alle creature di avere più difetti" Category="Debug" />
   <option ID="OptionEnableColorTextInput" DisplayText="Abilita menu colori per input testo" Category="Debug" />
   <option ID="OptionDisableAchievements" DisplayText="Disabilita achievement" Category="Debug" />
   <option ID="OptionShowQuickstart" DisplayText="Mostra opzione avvio rapido durante la creazione del personaggio" Category="Debug" />
   <option ID="OptionDisablePlayerbrain" DisplayText="Disabilita il dirottamento cerebrale sui personaggi controllati dal giocatore" Category="Debug" />
   <option ID="OptionDisableZoneCaching2" DisplayText="Disabilita cache zone" Category="Debug" />
+  <option ID="OptionDisableZoneThawRestrict" DisplayText="Disable zone thaw restrictions" Category="Debug">
+    <helptext>
+      Attempts a zone thaw from database regardless of its status in the current game.
+      E.g. you can thaw zones from your precognitive vision after reverting.
+      </helptext>
+  </option>
   <option ID="OptionDisableTryLimit" DisplayText="Disabilita limite sui tentativi di costruzione zona" Category="Debug" />
   <option ID="OptionEnableWishRegionNames" DisplayText="Pregenerare i nomi delle zone per il supporto ai desideri" Category="Debug" />
   <option ID="OptionGivesRepShowsCurrentRep" DisplayText="Mostra reputazione con le fazioni di una creatura quando la guardi" Category="Debug" />
@@ -196,7 +216,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <option ID="OptionDebugSavingThrows" DisplayText="Mostra testo debug tiro salvezza" Category="Debug" />
   <option ID="OptionDebugGetLostChance" DisplayText="Mostra testo debug probabilità di perdersi" Category="Debug" />
   <option ID="OptionDebugStatShift" DisplayText="Mostra testo debug per variazioni statistiche" Category="Debug" />
-  <option ID="OptionDebugEncounterChance" DisplayText="Mostra probabilità debug degli incontri" Category="Debug" />
+  <option ID="OptionDebugEncounterChance" DisplayText="Mostra testo di debug sulla probabilità degli incontri" Category="Debug" />
   <option ID="OptionDebugTravelSpeed" DisplayText="Mostra testo debug velocità di viaggio" Category="Debug" />
   <option ID="OptionDebugInternals" DisplayText="Mostra informazioni debug sugli oggetti" Category="Debug" />
   <option ID="OptionDebugAttitude" DisplayText="Mostra informazioni attitudine sugli oggetti" Category="Debug" />
@@ -204,7 +224,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <option ID="OptionShowOverlandRegions" DisplayText="Indica biomi sulla mappa del mondo" Category="Debug" />
   <option ID="OptionDrawPopulationHintMaps" DisplayText="Disegna mappe di suggerimento posizionamento popolazione durante la costruzione delle zone" Category="Debug" />
   <option ID="OptionDrawInfluenceMaps" DisplayText="Disegna regioni di posizionamento popolazione durante la costruzione delle zone" Category="Debug" />
-  <option ID="OptionDrawPathfinder" DisplayText="Disegna il pathfinding delle creature " Category="Debug" />
+  <option ID="OptionDrawPathfinder" DisplayText="Disegna il pathfinding delle creature" Category="Debug" />
   <option ID="OptionDrawPathfinderHalt" DisplayText="Attendi un tasto durante il disegno del pathfinding" Category="Debug" />
   <option ID="OptionDrawNavigationWeightMaps" DisplayText="Disegna le mappe di peso di navigazione ad ogni passo" Category="Debug" />
   <option ID="OptionDrawCASystems" DisplayText="Disegna gli automi cellulari quando usati nella generazione della mappa" Category="Debug" />
@@ -213,6 +233,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <option ID="OptionDrawFloodVis" DisplayText="Disegna il flood fill di visibilità" Category="Debug" />
   <option ID="OptionDrawFloodAud" DisplayText="Disegna il flood fill di udibilità" Category="Debug" />
   <option ID="OptionDrawFloodOlf" DisplayText="Disegna il flood fill olfattivo" Category="Debug" />
+  <option ID="OptionDrawFloodExplore" DisplayText="Draw autoexplore flood fill" Category="Debug" />
   <option ID="OptionDrawArcs" DisplayText="Disegna la cronologia degli archi elettrici degli ultimi turni" Category="Debug" />
   <option ID="OptionWriteSoundsToLog" DisplayText="Scrivi i nomi dei file audio riprodotti nel log messaggi" Category="Debug" />
   <option ID="OptionDisableSoundPreload" DisplayText="Disabilita il precaricamento dei suoni" Category="Debug" />

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 <objects ExcludeFromCorpusGeneration="Key">
 
@@ -233,14 +233,17 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Gaslight Dagger" Load="Merge">
     <part Name="Render" DisplayName="{{gaslight|gaslight}} kris" />
     <part Name="Description" Short="Attraverso un foro nel manico di legno scorre un fascio increspato di luce pallida. In movimento si scalda fino alla temperatura di fusione dell'acciaio e sfuma via la materia." />
+    <part Name="Gaslight" ChargedName="{{gaslight|gaslight}} kris" UnchargedName="gaslight kris" />
   </object>
   <object Name="Gaslight Sword" Load="Merge">
     <part Name="Render" DisplayName="{{gaslight|gaslight}} flyssa" />
     <part Name="Description" Short="Attraverso un foro nel manico di legno scorre un lungo e affusolato fascio di luce pallida. In movimento si scalda fino alla temperatura di fusione dell'acciaio e sfuma via la materia." />
+    <part Name="Gaslight" ChargedName="{{gaslight|gaslight}} flyssa" UnchargedName="gaslight flyssa" />
   </object>
   <object Name="Gaslight Chisel" Load="Merge">
     <part Name="Render" DisplayName="{{gaslight|gaslight}} scalpello" />
     <part Name="Description" Short="Attraverso un foro nel manico di legno scorre un robusto fascio di luce pallida. In movimento si scalda fino alla temperatura di fusione dell'acciaio e sfuma via la materia." />
+    <part Name="Gaslight" ChargedName="{{gaslight|gaslight}} chisel" UnchargedName="gaslight chisel" />
   </object>
   <object Name="Battle Axe" Load="Merge">
     <part Name="Render" DisplayName="{{w|bronzo}} ascia da battaglia" />
@@ -808,6 +811,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Di-Thermo Beam" Load="Merge">
     <part Name="Render" DisplayName="{{R|di-thermo}} raggio" />
     <part Name="Description" Short="Un tubo del refrigerante e un tubo dell'antigelo sono bloccati nella canna in geometria simmetrica. Le levette girevoli ruotano il meccanismo e ne invertono l'orientamento." />
+    <part Name="DiThermoBeam" HeatName="{{R|di-thermo}} beam" ColdName="{{C|di-thermo}} beam" />
   </object>
   <object Name="ProjectileDiThermoBeamHeat" Load="Merge">
     <part Name="Render" DisplayName="{{R|raggio termico}}" />
@@ -1177,6 +1181,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Quills" Load="Merge">
     <part Name="Render" DisplayName="aculei" />
     <part Name="Description" Short="Centinaia e centinaia di peli fossilizzati coronano il corpo in un mantello protettivo." />
+    <tag Name="AbilityName" Value="Quill Fling" />
+    <tag Name="DisplayNameSingular" Value="quill" />
   </object>
   <object Name="Wings" Load="Merge">
     <part Name="Render" DisplayName="ali" />
@@ -1185,6 +1191,15 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Stinger" Load="Merge">
     <part Name="Render" DisplayName="pungiglione" />
     <part Name="Description" Short="Un'appendice caudale a forma di barba è sormontata da una gemma di rugiada venefica." />
+  </object>
+  <object Name="Stinger Poison" Load="Merge">
+    <tag Name="VariantName" Value="Stinger (Poisoning Venom)" />
+  </object>
+  <object Name="Stinger Paralysis" Load="Merge">
+    <tag Name="VariantName" Value="Stinger (Paralyzing Venom)" />
+  </object>
+  <object Name="Stinger Confusion" Load="Merge">
+    <tag Name="VariantName" Value="Stinger (Confusing Venom)" />
   </object>
   <object Name="Horns" Load="Merge">
     <part Name="Render" DisplayName="corna" />
@@ -1387,7 +1402,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Plastifer Chem Vest" Load="Merge">
     <part Name="Render" DisplayName="gilet {{G|chimico}} di {{plastifer|plastifer}}" />
     <part Name="Description" Short="Una corazza di schiuma catturata dai gas si irrigidisce istantaneamente quando viene applicata pressione. La sua superficie carsica è disposta con manicotti tubolari e spolverata con le colorate abrasioni di millenni e le reazioni chimiche che producono; il materiale ha superato gli anelli esterni della sua vita attesa e si è avventurato nell'ignoto vuoto." />
-    <part Name="ReduceEnergyCosts" NameForStatus="SistemaDiStent" />
+    <part Name="ReduceEnergyCosts" ScopeDescription="sul costo energetico per applicare un iniettore" NameForStatus="SistemaDiStent" />
   </object>
   <object Name="Recycling Suit" Load="Merge">
     <part Name="Render" DisplayName="{{B|tuta di riciclaggio}}" />
@@ -1510,7 +1525,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="{{b-B-Y-Y-Y-Y-Y-Y-B-b alternation|girocottero}} zaino" />
     <part Name="Description" Short="Le pale articolate si dispiegano a formare una vite aerea che viene spinta verso l'alto da un propulsore d'aria montato in basso. All'attivazione, chi lo indossa si alza in volo." />
     <part Name="BootSequence" VerbOnBootInitialized="tossire" VerbOnBootDone="ronzare" VerbOnBootAborted="scoppiettare" />
-    <part Name="MechanicalWings" NameForStatus="TrasmissioneMotrice" />
+    <part Name="MechanicalWings" NameForStatus="TrasmissioneMotrice" FlightSourceDescription="zaino girocottero" />
   </object>
   <object Name="Helping Hands" Load="Merge">
     <part Name="Render" DisplayName="{{Y|{{R|m}}ani {{R|a}}iutanti}}" />
@@ -1527,6 +1542,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Quartzfur Cloak" Load="Merge">
     <part Name="Render" DisplayName="{{Y|quartzfur}} mantello" />
     <part Name="Description" Short="La pelle cosparsa di prismi fu tosata da una scimmia morta e ricavata in un mantello." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the quartz armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= quartz armor." />
   </object>
   <object Name="Strength Exo" Load="Merge">
     <part Name="Render" DisplayName="{{W-W-W-W-W-R sequence|potenziato}} {{K-y-K-K-K-K-K-K-K-K sequence|esoscheletro}}" />
@@ -1634,6 +1650,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Quartzfur Hat" Load="Merge">
     <part Name="Render" DisplayName="{{Y|quartzfur}} cappello" />
     <part Name="Description" Short="La pelle cosparsa di prismi fu tosata da una scimmia morta e ricavata in un cappello." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the quartz armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= quartz armor." />
   </object>
   <object Name="Crysteel Coronet" Load="Merge">
     <part Name="Render" DisplayName="{{K|{{crysteel|crysteel}} coronetta}}" />
@@ -1892,6 +1909,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Quartzfur Gloves" Load="Merge">
     <part Name="Render" DisplayName="{{Y|peloquarzo}} guanti" />
     <part Name="Description" Short="La pelle ornata di prismi è stata tosata da una scimmia morta e tagliata in un paio di guanti." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the quartz armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= quartz armor." />
   </object>
   <object Name="Crysteel Gauntlets" Load="Merge">
     <part Name="Render" DisplayName="{{K|{{crysteel|cristacc}} guanti}}" />
@@ -2021,7 +2039,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Anti-Gravity Boots" Load="Merge">
     <part Name="Render" DisplayName="{{K|stivali anti-gravità}}" />
     <part Name="Description" Short="Strisce di ur-metallo sulle suole sono magnetizzate da bobine bosoniche, producendo un nastro continuo di bolle di massa negativa che respingono chi li indossa verso l'alto." />
-    <part Name="MechanicalWings" NameForStatus="SistemaAntiGravità" />
+    <part Name="MechanicalWings" NameForStatus="SistemaAntiGravità" FlightSourceDescription="stivali anti-gravità" />
   </object>
   <object Name="Kaleidocera Krakows" Load="Merge">
     <part Name="Render" DisplayName="{{kaleidoslug|kaleidocera}} cracovie" />
@@ -2078,8 +2096,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="{{K|nero}} granello" />
     <part Name="Description" Short="Una particella nera sfida il mondo inondata di luce e traccia un'orbita elicoidale." />
     <part Name="EquipStatBoost" NameForStatus="SistemaDeformazioneLuce" />
-    <part Name="CancelRangedAttacks" NameForStatus="SistemaDeformazioneSpazio" />
-    <part Name="RandomLongRangeTeleportOnDamage" NameForStatus="SensoreProssimità" />
+    <part Name="CancelRangedAttacks" Message="=subject.T= =verb:swallow= =object.t=!" NameForStatus="SistemaDeformazioneSpazio" />
+    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:stumble= dentro =object.t=!" NameForStatus="SensoreProssimità" />
   </object>
   <object Name="BaseNephilimLightCircle" Load="Merge">
     <part Name="Render" DisplayName="cerchio di luce" />
@@ -2088,6 +2106,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="LightCircleAgolgot" Load="Merge">
     <part Name="Render" DisplayName="cerchio di luce nell'accordo di {{agolgot|Agolgot}}" />
     <part Name="Description" Short="Minareti di tonalità bilare grezza, putrefazione nera e giada velenosa ruotano attorno a un punto zero e si sfocano in iridescenza in un arcobaleno di malattia." />
+    <part Name="ArmsOnEquip" BaseHands="Pincers" Category="Arthropod" />
   </object>
   <object Name="LightCircleBethsaida" Load="Merge">
     <part Name="Render" DisplayName="cerchio di luce nell'accordo di {{bethsaida|Bethsaida}}" />
@@ -2178,7 +2197,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <xtagGrammar Proper="true" />
     <tag Name="IndefiniteArticle" Value="il" />
     <tag Name="DefiniteArticle" Value="il" />
-    <part Name="TakenAccomplishment" Text="L'Orso-Celeste vola di nuovo! Dalle grinfie del passato gelato, hai recuperato =this.refname=." Hagiograph="Il respiro caldo e umido del sottosuolo ha defosilizzato l'Orso-Celeste e ci ha rivelato questa verità: =name= è Saad Amus, Saad Amus è =name=." Gospel="Per tutto il mese di =month=, =name= =spice:commonPhrases.ravaged.!random= la provincia di Bethesda Susa sul proprio jetpack, =spice:elements.entity@elements[random].ravaging.!random= di =mostHatedFaction.t= e =secondMostHatedFaction.t=. =player.Subjective= acquisì fama come =spice:commonPhrases.scourge.!random.capitalize= di Bethesda." />
+    <part Name="TakenAccomplishment" Text="L'Orso-Celeste vola di nuovo! Dalle grinfie del passato gelato, hai recuperato =this.refname=." Hagiograph="Il respiro caldo e umido del sottosuolo ha defosilizzato l'Orso-Celeste e ci ha rivelato questa verità: =name= è Saad Amus, Saad Amus è =name=." Gospel="Per tutto il mese di =month=, =name= =spice:commonPhrases.ravaged.!random= la provincia di Bethesda Susa sul proprio jetpack, =spice:elements.entity@elements[random].ravaging.!random= di =mostHatedFaction.t= e =secondMostHatedFaction.t=. =player.Subjective= acquisì fama come =spice:commonPhrases.scourge.!random|capitalize= di Bethesda." />
   </object>
   <object Name="MurmurMask" Load="Merge">
     <part Name="Render" DisplayName="{{K-C-K sequence|mormorio}} {{Y-y-y-Y sequence|maschera}}" />
@@ -2283,7 +2302,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="{{otherpearl|Altroperlą}}" />
     <part Name="Description" Short="La madreperla dal colore totale è indurita in una forma ontologicamente perfetta; la matematica delle sfere ne sono mere approssimazioni. All'interno, motivi nastrati di etere sono congelati in stasi e coeriscono come un paesaggio al chiaro di luna, una scena in qualche modo ancorata al punto dello spaziotempo da cui l'hai osservata. Il significato di questo accoppiamento è sconosciuto e inconoscibile." />
     <part Name="RulesDescription" Text="+40 scintillio psichico&#xA;Gli oggetti che trovi hanno cinque volte più probabilità di provenire da altre dimensioni." />
-    <part Name="TakenAccomplishment" Text="Hai stretto =this.refname= e hai fatto ingresso nello specchio delle realtà." Hagiograph="Oh! I nostri cuori si sono trasformati in resti stellari quando =name= ha recitato un'elegia per la bambina sconosciuta Eudoxia!" Gospel="Nel mese di =month= dell'anno =year=, un amministratore corrotto fu nominato ministro di una città splendente con strade d'oro e vetro. =spice:pronouns.subject.!random.capitalize= mise al bando la composizione di elegie, e =name= dovette fuggire." />
+    <part Name="TakenAccomplishment" Text="Hai stretto =this.refname= e hai fatto ingresso nello specchio delle realtà." Hagiograph="Oh! I nostri cuori si sono trasformati in resti stellari quando =name= ha recitato un'elegia per la bambina sconosciuta Eudoxia!" Gospel="Nel mese di =month= dell'anno =year=, un amministratore corrotto fu nominato ministro di una città splendente con strade d'oro e vetro. =spice:pronouns.subject.!random|capitalize= mise al bando la composizione di elegie, e =name= dovette fuggire." />
     <xtagGrammar Proper="true" />
     <tag Name="IndefiniteArticle" Value="il" />
     <tag Name="DefiniteArticle" Value="il" />
@@ -2301,6 +2320,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Gear from the Great Machine" Load="Merge">
     <part Name="Render" DisplayName="ingranaggio dalla {{great machine|Grande Macchina}}" />
     <part Name="Description" Short="Sfilato dal suo tempio-macchina a lanterna in orbita attorno a una stella alcune centomila anni luce di distanza, il grande ingranaggio si staglia in stasi. Polvere di cento pianeti-casa vicini punta i suoi denti scanalati, mentre il suo foro è lucido di amaranto e olio d'incenso coltivato nell'arco di vita di una civiltà curata." />
+    <part Name="ModGlassArmor" MessageTemplate="=target.Does:take= =amount= damage from the toothed armor." MessageWithOriginTemplate="=target.Does:take= =amount= damage from =origin.its= toothed armor." />
     <part Name="RulesDescription" Text="Le armi impugnate bloccate da questo scudo hanno una probabilità del 10% di essere disarmate." />
     <xtagGrammar Proper="true" />
   </object>
@@ -3167,7 +3187,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="{{W|fascio di pergamena di capra macchiata di sangue}}" />
     <part Name="Description" Short="Fogli di pelle di capra scuoiata e tesa sono legati insieme con resina e scarabocchiati con sangue di capretto." />
     <xtagGrammar Proper="false" adjunctNoun="" />
-    <xtagGrammar Proper="false" />
   </object>
   <object Name="Corpus" Load="Merge">
     <part Name="Render" DisplayName="{{W|Corpus Choliys}}" />
@@ -3176,7 +3195,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="{{W|foglio strappato di carta millimetrata}}" />
     <part Name="Description" Short="Un foglio volante è diviso da linee di coordinate in ciano. Sembra essere stato strappato da un raccoglitore." />
     <xtagGrammar Proper="false" adjunctNoun="" />
-    <xtagGrammar Proper="false" />
   </object>
   <object Name="Sonnet" Load="Merge">
     <part Name="Render" DisplayName="{{Y|foglio di carta sgualcito}}" />
@@ -3883,7 +3901,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Wire Strand" Load="Merge">
     <part Name="Render" DisplayName="{{r|filo conduttore}}" />
     <part Name="Description" Short="Un cordone estruso da minerale metallico conduce corrente quando posato insieme." />
-    <part Name="DeployableInfrastructure" DeployNoun="cablaggio" MessageByCountSuffix="' di filo." />
+    <part Name="DeployableInfrastructure" DeployNoun="cablaggio" MessageByCountSuffix="' di filo" />
   </object>
   <object Name="Garbage" Load="Merge">
     <part Name="Render" DisplayName="spazzatura" />

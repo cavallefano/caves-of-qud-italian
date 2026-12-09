@@ -143,7 +143,7 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Cauto,Erudito,Grande,Gigante,Lungo,Grosso,Spesso"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dio dei vermi,sindaco dei vermi,anziano verme"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dio dei Vermi,Sindaco dei Vermi,Anziano Verme"/>
-    <xtagTextFragments Skin="anelli" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*slither*" Activity="scavare tunnel nella terra" VillageActivity="bagnarsi nei nostri stufati, trasformare i nostri stufati in stufati di vermi" SacredThing="non avere né braccia né gambe"/>
+    <xtagTextFragments Skin="anelli" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*slither*" Activity="scavare tunnel nella terra" VillageActivity="bagnarsi nei nostri stufati,trasformare i nostri stufati in stufati di vermi" SacredThing="non avere né braccia né gambe"/>
     <stag Name="HardMaterial" Value="bozzolo"/>
     <tag Name="SimpleConversation" Value="{{emote|*ondula pigramente*}}"/>
     <tag Name="PetResponse" Value="=subject.T= striscia."/>
@@ -708,7 +708,7 @@
   </object>
   <object Name="Plated Knollworm" Load="Merge">
     <part Name="Render" DisplayName="knollworm corazzato"/>
-    <part Name="Description" Short="Ha secreto resina di verme che si è indurita sotto la pressione dello shale in placche corazzate. All'interno, un cordone spesso di segmenti ispidi è sormontato da un'apertura cuspidale per rompere la roccia."/>
+    <part Name="Description" Short="Ha secreto resina di verme che si è indurita sotto la pressione dello shale in placche corazzate. All'interno, un cordone spesso di segmenti ispidi è sormontato da un becco cuspidale per rompere la roccia."/>
   </object>
   <object Name="Salthopper" Load="Merge">
     <part Name="Render" DisplayName="salthopper"/>
@@ -4027,6 +4027,7 @@
     <part Name="Description" Short="Bagliori brillanti negli occhi in raptura di un anemico mercante d'acqua ti danno improvvisa pausa. È vestito con un rattoppo di brandelli di mantello, e nonostante il lago di sudore depositato sul sedimento unto della sua pelle, la sua bocca è screpolata in fessure dopo giorni di rifiuto a bere la stessa acqua vitale che vende. Incredibilmente, la sua espressione riesce ancora a sfoggiare una sfumatura di allegria, brillando nel fuoco di un segreto non condiviso."/>
   </object>
   <object Name="Mamon" Load="Merge">
+    <builder Name="GoatfolkHero1" ForceName="Mamon Souldrinker" />
     <part Name="Description" Short="Mamon sta quasi una testa più alto dei suoi parenti e più largo alle spalle. Grandi ciuffi di capelli imbrattati di sangue, alcuni dei quali intrecciati, si allargano dalla sua testa e dal mento, e un copricapo cremisi stracciato pende da uno dei suoi enormi corni. In lunghe strisce sul suo petto nudo il pelo è bruciato e la pelle scorticata. Indossa un sarong avvolto attorno alla sua vita, le sue fibre di lana zuppa di un liquido sgradevole e inchiostrato. Il suo viso è una visione di follia, al tempo stesso il volto di una vecchia in estasi e di un bambino in preda allo spavento."/>
     <xtagGrammar Proper="true"/>
   </object>

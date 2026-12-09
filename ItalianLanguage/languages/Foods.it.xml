@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 <objects ExcludeFromCorpusGeneration="Key">
 
@@ -348,6 +348,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Vinewafer Sheaf" Load="Merge">
     <part Name="Render" DisplayName="{{g|covone di vinewafer}}" />
     <part Name="Description" Short="Cialde raggruppate raccolte dalla pianta watervine che assorbe l'umidità e legate con spago." />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
   </object>
   <object Name="Pickled Mushrooms" Load="Merge">
     <part Name="Render" DisplayName="{{K|funghi sott'aceto}}" />
@@ -375,7 +376,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Salthopper Chip" Load="Merge">
     <part Name="Render" DisplayName="patatina di salthopper" />
     <part Name="Description" Short="La chitina è stata rasata dal fianco esoscheletrico di un salthopper catturato e picchiata a secco fino a diventare una croccante scattante." />
-    <xtagGrammar iArticle="una" adjunctNoun="" />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
   </object>
   <object Name="Phase Silk" Load="Merge">
     <part Name="Render" DisplayName="{{Y|seta di fase}}" />
@@ -448,6 +449,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Food Cube" Load="Merge">
     <part Name="Render" DisplayName="cubo di cibo" />
     <part Name="Description" Short="Alimento spugnoso modellato in un cubo color ardesia di proporzioni perfette. Quali forze hanno unito il disordine del mangiare con la precisione dei cubi?" />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
   </object>
   <object Name="Fermented Tongue" Load="Merge">
     <part Name="Render" DisplayName="{{r|lingua fermentata}}" />

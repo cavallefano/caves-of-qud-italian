@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 <mutations Hidden="" ExcludeFromPool="">
 
@@ -50,7 +50,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       <leveltext>
             <p>Immune ai danni da calore</p>
             <switch Name="HealFactor">
-              <case Value="0"></case>
+              <case Value="0" />
               <default><p>Ogni volta che avresti subito danni da calore, recuperi invece <stat Name="HealFactor" />% di quei danni</p></default>
             </switch>
           </leveltext>
@@ -96,7 +96,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -110,7 +109,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -124,7 +122,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -138,7 +135,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -152,7 +148,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -166,7 +161,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -180,7 +174,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -203,7 +196,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
           </description>
       <leveltext>
             <statline Name="Area" DisplayName="Area" />
-            <p><switch Name="LevelMatch"><case Value="true">Le creature vengono spinte via dal centro dell'esplosione.</case><default>{{rules|Aumentata forza di spinta}}</default></switch></p>
+            <switch Name="LevelMatch">
+              <case Value="true"><p>Le creature vengono spinte via dal centro dell'esplosione.</p></case>
+              <default><p>{{rules|Aumentata forza di spinta}}</p></default>
+            </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
     </mutation>
