@@ -7,6 +7,10 @@ Unità = elemento che in inglese porta il marcatore ▶ (nel testo o in un attri
   il todo riporta anche l'italiano delle unità rimosse, da riusare dove una nuova unità lo riprende.
 Tutto il resto del file italiano resta identico byte per byte.
 
+ponytail: gli elementi omonimi si abbinano per numero d'occorrenza; se il gioco toglie un doppione che non è
+l'ultimo, l'unità superstite resta nella posizione sbagliata. Lo segnala validate_translation.py
+("Key attribute changed"): spostare a mano il blocco, o abbinare per contenuto se il caso si ripete.
+
 Uso:
   python3 scripts/sync_units.py OLD_EN NEW_EN IT TODO.json          # struttura + todo
   python3 scripts/sync_units.py --apply NEW_EN IT TRADUZIONI.json    # sostituisce le unità
