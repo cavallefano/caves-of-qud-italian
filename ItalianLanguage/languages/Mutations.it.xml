@@ -44,8 +44,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p>Puoi aumentare il flusso di adrenalina del tuo corpo per <stat Name="Duration" />.</p>
-            <p>Mentre scorre, ottieni +<stat Name="QuicknessBonus" /> rapidità e le altre mutazioni fisiche guadagnano +<stat Name="MutationBonus" Unit="rank" />.</p>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <p>Mentre scorre, ottieni +<stat Name="QuicknessBonus" /> rapidità e le altre mutazioni fisiche ricevono +<stat Name="MutationBonus" Unit="al rango" />.</p>
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Beak" DisplayName="Becco" BearerDescription="coloro con il becco">
@@ -65,7 +65,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p><gametext>=weapon.Name=</gametext> penetrazione vs. muri: <stat Name="WallPenetration" /></p>
-            <p>Con <gametext>=weapon.Name=</gametext> si distruggono i muri dopo <stat Name="WallHits" Unit="colpo penetrante" />.</p>
+            <p>Con <gametext>=weapon.Name=</gametext> si distruggono i muri dopo una serie di colpi penetranti (<stat Name="WallHits" Unit="in tutto" />).</p>
             <switch Name="PrereleaseContent"><case Value="true"><p>Può scavare passaggi verso l'alto o il basso quando fuori dal combattimento</p></case></switch>
             <p><gametext>=weapon.Name=</gametext> rientra nella categoria di arma naturale <gametext>=weaponClass.name=</gametext> e infligge <stat Name="Damage" /> danni base a entità non-muro.</p>
           </leveltext>
@@ -95,7 +95,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
             </switch>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Double-muscled" DisplayName="Doppia Muscolatura" BearerDescription="i dalla doppia muscolatura">
@@ -131,8 +131,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p>Area: <stat Name="Area" /> centrata intorno a te</p>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Flaming Ray" DisplayName="Raggio di Fiamme" BearerDescription="coloro dalle mani infuocate">
@@ -141,9 +141,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p>Emette un raggio di fiamme di <stat Name="Range" /> quadrati nella direzione scelta.</p>
-            <statline Name="Damage" DisplayName="Damage" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
-            <p>Gli attacchi mischia riscaldano gli avversari di <stat Name="HeatOnHit" Unit="grado" /></p>
+            <statline Name="Damage" DisplayName="Danno" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
+            <p>Gli attacchi mischia riscaldano gli avversari di <stat Name="HeatOnHit" Unit="°" /></p>
           </leveltext>
     </mutation>
     <mutation Name="Freezing Ray" DisplayName="Raggio Congelante" BearerDescription="coloro dalle mani gelate">
@@ -152,9 +152,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p>Emette un raggio di gelo di <stat Name="Range" /> quadrati nella direzione scelta.</p>
-            <statline Name="Damage" DisplayName="Damage" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
-            <p>Gli attacchi mischia raffreddano gli avversari di <stat Name="CoolOnHit" Unit="grado" /></p>
+            <statline Name="Damage" DisplayName="Danno" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
+            <p>Gli attacchi mischia raffreddano gli avversari di <stat Name="CoolOnHit" Unit="°" /></p>
           </leveltext>
     </mutation>
     <mutation Name="Heightened Hearing" DisplayName="Udito Acuito" BearerDescription="coloro con udito acuito">
@@ -202,7 +202,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p>Puoi assumere solo la forma di creature di livello <stat Name="MaxLevel" /> o inferiore.</p>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Multiple Arms" DisplayName="Braccia Multiple" BearerDescription="i dalle braccia multiple">
@@ -233,8 +233,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Puoi attraversare oggetti solidi per brevi periodi di tempo.</p>
           </description>
       <leveltext>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Photosynthetic Skin" DisplayName="Pelle Fotosintetica" BearerDescription="i dalla pelle verde">
@@ -242,8 +242,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Ti rigeneri assorbendo la luce solare attraverso la tua robusta pelle verde.</p>
           </description>
       <leveltext>
-            <p>Puoi crogiolarti alla luce del sole invece di mangiare un pasto per ottenere un effetto metabolico speciale per <stat Name="DurationDay" Unit="giorno" />: +<stat Name="BonusRegen" /> al tasso di guarigione naturale e +<stat Name="BonusQuickness" /> Rapidità</p>
-            <p>Mentre sei alla luce del sole, accumuli amido e lignina che puoi usare come ingredienti nei pasti che cucini (max <stat Name="StarchServings" Unit="porzione" /> di ciascuno).</p>
+            <p>Puoi crogiolarti alla luce del sole invece di mangiare un pasto per ottenere un effetto metabolico speciale per <stat Name="DurationDay" Unit="dì" />: +<stat Name="BonusRegen" /> al tasso di guarigione naturale e +<stat Name="BonusQuickness" /> Rapidità</p>
+            <p>Mentre sei alla luce del sole, accumuli amido e lignina che puoi usare come ingredienti nei pasti che cucini (max <stat Name="StarchServings" Unit="porz." /> di ciascuno).</p>
             <p>+<stat Name="BonusCamoflage" /> DV mentre occupi lo stesso spazio della vegetazione</p>
             <p>+200 reputazione con {{w|roots}}, {{w|trees}}, {{w|vines}} e {{w|the Consortium of Phyta}}</p>
           </leveltext>
@@ -295,7 +295,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
               <default></default>
             </switch>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Slime Glands" DisplayName="Ghiandole di Melma" BearerDescription="sputatori di melma">
@@ -303,9 +303,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Produci una melma vischiosa che puoi sputare sulle cose.</p>
             <br />
             <p>Copre un'area con melma</p>
-            <statline Name="Range" DisplayName="Range" />
+            <statline Name="Range" DisplayName="Raggio" />
             <statline Name="Area" DisplayName="Area" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
             <p>Puoi camminare sulla melma senza scivolare.</p>
           </description>
       <leveltext></leveltext>
@@ -320,9 +320,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
               <case Value="true"></case>
               <default><p>{{rules|Aumentata resistenza delle ragnatele}}</p></default>
             </switch>
-            <statline Name="SpinDuration" DisplayName="Durata" Unit="azione di movimento" />
+            <statline Name="SpinDuration" DisplayName="Durata" Unit="az. di movimento" />
             <saveline Name="MoveSave" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
             <p>Sei immune all'impigliamento.</p>
             <p>+300 reputazione con {{w|arachnids}}</p>
           </leveltext>
@@ -420,8 +420,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Mentre sei all'esterno, puoi volare. Non puoi essere colpito in mischia dalle creature a terra mentre voli.</p>
             <p><stat Name="CrashChance" />% di possibilità di cadere goffamente a terra</p>
             <p><stat Name="SprintingMoveSpeedBonus" Filters="signed" />% velocità di movimento durante lo sprint</p>
-            <p>Puoi saltare <stat Name="JumpDistanceBonus" Unit="quadrato" /> più lontano.</p>
-            <p>Puoi caricare <stat Name="ChargeDistanceBonus" Unit="quadrato" /> più lontano.</p>
+            <p>Puoi saltare <stat Name="JumpDistanceBonus" Unit="cas." /> più lontano.</p>
+            <p>Puoi caricare <stat Name="ChargeDistanceBonus" Unit="cas." /> più lontano.</p>
             <p>+300 reputazione con {{w|birds}} e {{w|winged mammals}}</p>
           </leveltext>
     </mutation>
@@ -543,9 +543,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <leveltext>
             <p>Attacco mentale contro una creatura con una mente</p>
             <p>Tiro di successo: {{rules|rango mutazione}} o mod Ego (il più alto) + livello personaggio + 1d8 VS. MA del difensore + livello personaggio</p>
-            <statline Name="Range" DisplayName="Range" />
+            <statline Name="Range" DisplayName="Raggio" />
             <p>Creatura affascinata: +<stat Name="BonusHP" /> punti ferita bonus</p>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Burgeoning" DisplayName="Germogliare" BearerDescription="giardinieri psichici" BiomeAdjective="rigoglioso">
@@ -553,9 +553,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Fai crescere spontaneamente piante in un'area vicina, intralciando i tuoi nemici.</p>
           </description>
       <leveltext>
-            <statline Name="Range" DisplayName="Range" />
+            <statline Name="Range" DisplayName="Raggio" />
             <p>Area: <stat Name="Area" /> + crescita nelle caselle adiacenti</p>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
             <switch Name="LevelMatch">
               <case Value="true" />
               <default><p>{{rules|Piante più potenti evocate}}</p></default>
@@ -563,22 +563,22 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>+200 reputazione con {{w|the Consortium of Phyta}}</p>
           </leveltext>
     </mutation>
-    <mutation Name="Clairvoyance" DisplayName="Chiaroveggenza" BearerDescription="i chiaroveggenti" BiomeEpithet="panopticon">
+    <mutation Name="Clairvoyance" DisplayName="Chiaroveggenza" BearerDescription="i chiaroveggenti" BiomeEpithet="panottico">
       <description>Ottieni brevemente la visione di un'area vicina.</description>
       <leveltext>
             <statline Name="VisionRadius" DisplayName="Raggio di visione" />
             <statline Name="VisionDuration" DisplayName="Durata della visione" Unit="round" />
-            <statline Name="Cooldown" Unit="round" DisplayName="Cooldown" />
+            <statline Name="Cooldown" Unit="round" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Confusion" DisplayName="Confusione" BearerDescription="gli enigmatici" BiomeEpithet="labirinto psichico">
       <description>Confondi i nemici nelle vicinanze.</description>
       <leveltext>
             <p>Le creature colpite agiscono in modo semi-casuale e ricevono una penalità di -<stat Name="Penalty" /> alle loro abilità mentali.</p>
-            <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+            <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
             <statline Name="ConeLength" DisplayName="Lunghezza del cono" />
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Cryokinesis" DisplayName="Criocinesi" BearerDescription="criosaghi" BiomeEpithet="prato di gelo">
@@ -589,12 +589,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
               <case Value="raise"><p>{{rules|Aumentata intensità della temperatura di raffreddamento}}</p></case>
               <default><p>{{rules|Diminuita intensità della temperatura di raffreddamento}}</p></default>
             </switch>
-            <statline Name="Range" DisplayName="Range" />
+            <statline Name="Range" DisplayName="Raggio" />
             <statline Name="Area" DisplayName="Area" />
             <statline Name="DamageRound1" DisplayName="Danno al round 1" />
             <statline Name="DamageRound2" DisplayName="Danno al round 2" />
             <statline Name="DamageRound3" DisplayName="Danno al round 3" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Disintegration" DisplayName="Disintegrazione" BearerDescription="disintegratori" BiomeAdjective="in rapida risonanza">
@@ -604,7 +604,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <statline Name="DamageNonStructural" DisplayName="Danno agli oggetti non strutturali" />
             <statline Name="DamageStructural" DisplayName="Danno agli oggetti strutturali" />
             <p>Sei esausto per 3 round dopo aver usato questo potere.</p>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Domination" DisplayName="Dominazione" BearerDescription="coloro che dominano le volontà altrui" BiomeEpithet="teatro delle volontà">
@@ -615,24 +615,24 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Attacco mentale contro una creatura con una mente</p>
             <p>Tiro di successo: {{rules|rango mutazione}} o mod Ego (il più alto) + livello personaggio + 1d8 VS. MA del difensore + livello personaggio</p>
             <p>Portata: 1</p>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Ego Projection" DisplayName="Proiezione dell'Ego" BearerDescription="coloro che proiettano il proprio ego nel mondo fisico" BiomeAdjective="psichicamente rifrattivo">
       <description>Attraverso la pura forza di volontà, compi prodezze fisiche soprannaturali.</description>
       <leveltext>
             <p>Potenzia un attributo fisico di un importo pari al doppio del tuo bonus Ego</p>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Force Bubble" DisplayName="Bolla di Forza" BearerDescription="gente bolla" BiomeAdjective="gorgogliante">
       <description>Generi un campo di forza intorno a te.</description>
       <leveltext>
             <p>Crea un campo di forza 3x3 centrato su di te</p>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
             <p>Puoi sparare con armi missilistiche attraverso il campo di forza.</p>
           </leveltext>
     </mutation>
@@ -640,8 +640,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <description>Generi un muro di forza che ti protegge dai nemici.</description>
       <leveltext>
             <p>Crea 9 quadrati contigui di campo di forza immobile.</p>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
             <p>Puoi sparare con armi missilistiche attraverso il campo di forza.</p>
           </leveltext>
     </mutation>
@@ -649,8 +649,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <description>
             <p>Accendi un piccolo fuoco con la tua mente.</p>
             <br />
-            <statline Name="Range" DisplayName="Range" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Range" DisplayName="Raggio" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </description>
       <leveltext></leveltext>
     </mutation>
@@ -673,7 +673,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p>Ricarica tutte le mutazioni mentali</p>
-            <statline Name="CooldownNoWillpower" DisplayName="Cooldown" Unit="round" />
+            <statline Name="CooldownNoWillpower" DisplayName="Tempo di recupero" Unit="round" />
             <p>Il tempo di recupero non è influenzato dalla Volontà.</p>
             <p>Ogni uso attira leggermente più attenzione da intrusi psichici.</p>
             <switch Name="LevelMatch">
@@ -690,7 +690,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <leveltext>
             <p>Quando subisci un attacco mentale mentre lo Specchio Mentale non è in cooldown, ottieni +<stat Name="BonusMA" /> armatura mentale (MA).</p>
             <p>Se l'attacco non riesce a penetrare il tuo MA, viene riflesso verso il tuo attaccante.</p>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Precognition" DisplayName="Precognizione" BearerDescription="i precognitivi" BiomeEpithet="sito futuro">
@@ -700,7 +700,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <leveltext>
             <p>Puoi attivare questo potere e poi tornare al momento in cui l'hai attivato.</p>
             <p>Durata tra l'uso e il ripristino: <stat Name="Duration" /></p>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Psychometry" DisplayName="Psicometria" BearerDescription="i psicometricamente sensibili" BiomeAdjective="retrocognato">
@@ -723,12 +723,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
               <case Value="raise"><p>{{rules|Aumentata intensità della temperatura di tostatura}}</p></case>
               <default><p>{{rules|Diminuita intensità della temperatura di tostatura}}</p></default>
             </switch>
-            <statline Name="Range" DisplayName="Range" />
+            <statline Name="Range" DisplayName="Raggio" />
             <statline Name="Area" DisplayName="Area" />
             <statline Name="DamageRound1" DisplayName="Danno al round 1" />
             <statline Name="DamageRound2" DisplayName="Danno al round 2" />
             <statline Name="DamageRound3" DisplayName="Danno al round 3" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Sense Psychic" DisplayName="Percepire il Psichico" BearerDescription="i psichicamente sensibili" BiomeAdjective="nudo">
@@ -747,7 +747,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <leveltext>
             <p>Evoca un vortice che inghiotte tutto sul suo cammino.</p>
             <statline Name="BonusDuration" DisplayName="Durata bonus" Unit="round" HideValue="0" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
             <p>Puoi entrare nel vortice per teletrasportarti in un luogo casuale di Qud.</p>
             <p>+200 reputazione con {{w|highly entropic beings}}</p>
           </leveltext>
@@ -757,14 +757,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Invochi una forza concussiva in un'area vicina, scagliando indietro i nemici e stordendoli.</p>
           </description>
       <leveltext>
-            <statline Name="Range" DisplayName="Range" />
+            <statline Name="Range" DisplayName="Raggio" />
             <statline Name="Area" DisplayName="Area" />
             <switch Name="LevelMatch">
               <case Value="true"><p>Le creature vengono spinte via dal centro dell'esplosione, stordite e subiscono danni da schiacciamento in fino a 3 incrementi.</p></case>
               <default><p>{{rules|Aumentata difficoltà del tiro salvezza stordimento}}</p></default>
             </switch>
             <statline Name="DamageIncrement" DisplayName="Incremento di danno" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Sunder Mind" DisplayName="Spacca Mente" BearerDescription="spaccatori di mente" BiomeEpithet="cimitero psichico">
@@ -777,8 +777,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Ogni round effettui un attacco mentale vs armatura mentale (MA).</p>
             <statline Name="DamageIncrement" DisplayName="Incremento di danno" />
             <p>Dopo il decimo round, infliggi danni bonus pari alla quantità totale di danni che hai inflitto finora.</p>
-            <statline Name="Range" DisplayName="Range" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Range" DisplayName="Raggio" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Syphon Vim" DisplayName="Sifonare la Vitalità" BearerDescription="succiatori di vita" BiomeEpithet="campo di strage">
@@ -787,10 +787,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
           </description>
       <leveltext>
             <p>Attacco mentale contro una creatura organica</p>
-            <p>Drena <stat Name="HP" Unit="punto ferita" /> per round</p>
+            <p>Drena <stat Name="HP" Unit="PV" /> per round</p>
             <p>Il bersaglio fa un tiro salvezza mentale per resistere al danno ogni round</p>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Telepathy" DisplayName="Telepatia" BearerDescription="i telepatici" BiomeAdjective="telepatico">
@@ -809,7 +809,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <leveltext>
             <p>Ti teletrasporti in un luogo casuale all'interno di un'area designata.</p>
             <statline Name="UncertaintyRadius" DisplayName="Raggio di incertezza" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Teleport Other" DisplayName="Teletrasporto Altrui" BearerDescription="coloro che teletrasportano gli altri" BiomeEpithet="eremo">
@@ -817,7 +817,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Teletrasporti una creatura adiacente in un luogo casuale nelle vicinanze.</p>
           </description>
       <leveltext>
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Time Dilation" DisplayName="Dilatazione Temporale" BearerDescription="dilatatori del tempo" BiomeEpithet="prisma del tempo">
@@ -829,8 +829,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Distanza 1: le creature ricevono una penalità di <stat Name="QuicknessPenalty1" />% alla Rapidità</p>
             <p>Distanza 4: le creature ricevono una penalità di <stat Name="QuicknessPenalty4" />% alla Rapidità</p>
             <p>Distanza 7: le creature ricevono una penalità di <stat Name="QuicknessPenalty7" />% alla Rapidità</p>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
     <mutation Name="Temporal Fugue" DisplayName="Fuga Temporale" BearerDescription="fuggiaschi temporali" BiomeEpithet="hub spaziotemporale">
@@ -838,9 +838,9 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
             <p>Passi rapidamente avanti e indietro nel tempo, creando più copie di te stesso.</p>
           </description>
       <leveltext>
-            <statline Name="Duration" DisplayName="Duration" />
-            <statline Name="Copies" DisplayName="Copies" />
-            <statline Name="Cooldown" DisplayName="Cooldown" />
+            <statline Name="Duration" DisplayName="Durata" />
+            <statline Name="Copies" DisplayName="Copie" />
+            <statline Name="Cooldown" DisplayName="Tempo di recupero" />
           </leveltext>
     </mutation>
   </category>

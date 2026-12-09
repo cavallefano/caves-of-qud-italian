@@ -27,8 +27,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Una creatura d'immensità si erge alla linea superiore dello sguardo e irradia Luce Iddio. Fianchi cosparsi di luccichio dello Spindle reggono una forma-creatura abbozzata all'esistenza dalla radiazione di fondo senziente di questo piano; ali ampie e fasciate sono disposte a librarsi sui venti stellari. Infine, luce irisduale che ribolle sotto la pelle di vetro-tx di =pronouns.possessive= viene rifratta verso il metaspettro dell'impossibilità e fuoriesce dal corpo in spirali cornee." />
     <part Name="Honorifics" Ordinary="{{M|Forgiato dalle Stelle}}" />
     <tag Name="PronounSet" Value="qe/qem/qyr" />
-    <part Name="BlowAwayGas" Message="=subject.T= sbatte le =subject.possessive= ali fasciate e soffia via il =gas=!" />
-    <part Name="TimeCubeProtection" Message="=subject.T= entra in un bozzolo spazio-temporale!" />
+    <part Name="BlowAwayGas" Message="=subject.Name= — un battito delle ali fasciate, e la nube si disperde (=gas=)!" />
+    <part Name="TimeCubeProtection" Message="=subject.Name= — rifugio in un bozzolo spazio-temporale!" />
   </object>
   <object Name="Nephal_Starhoof" Load="Merge">
     <part Name="Render" DisplayName="zoccolo di stampo stellare" />
@@ -409,7 +409,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectileFromShunter" Load="Merge">
     <part Name="Render" DisplayName="{{o|raggio d'annullamento}}" />
     <part Name="Projectile" PassByVerb="discorporare" />
-    <part Name="TreatAsSolid" Message="Le tenebre consumano =subject.t=!" />
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda delle tenebre!" />
   </object>
   <object Name="Gimeleth" Load="Merge">
     <part Name="Render" DisplayName="gimeleth" />
@@ -752,7 +752,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ReshephWall7" Load="Merge">
     <part Name="Render" DisplayName="campionatore veramente casuale" />
     <part Name="Description" Short="Se una macchina fa scorrere un mondo su e giù con sufficiente fretta, vengono generati qualia che possono essere campionati ma non modellati." />
-    <part Name="ChargeSink" NameForStatus="WorldGen/WorldDestruct" />
+    <part Name="ChargeSink" NameForStatus="GenesiMondo/DistruzioneMondo" />
   </object>
   <object Name="BaseHologramProjector" Load="Merge">
     <part Name="Render" DisplayName="proiettore di ologrammi" />
@@ -792,7 +792,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Sheyd" Load="Merge">
     <part Name="Render" DisplayName="sheyd" />
     <part Name="Description" Short="Il materiale della pelle oleoso si vortice in mulinelli di grigio purgatoriale e si indurisce a diamante agli artigli. I shedim furono trasportati alle stelle lontano dalla loro luna divina, contrattati in rituali centenari agli archon machinichi e tenuti come animali domestici. Una volta che la storia si allungò giù nel pozzo oscuro del sultanato, vennero bracconati fino all'estinzione per il latte delle loro preziose iridi." />
-    <tag Name="PetResponse" Value="=subject.T= stridula." />
+    <tag Name="PetResponse" Value="=subject.Name=: uno stridio." />
   </object>
   <object Name="Sheyd_Claw" Load="Merge">
     <part Name="Render" DisplayName="artiglio di {{K|diamante}}" />
@@ -914,7 +914,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   </object>
   <object Name="Mechanical Golem" Load="Merge">
     <part Name="Description" Short="Metalli di scarto da oltre la tavola degli elementi sono saldati insieme in scultura dei tratti mitici: =body.features=. Vecchia zuppa e macchie di =catalyst= macchiano il suo torso arrugginito, e nella luce fumante la sua posa evoca la presenza di =atzmus.creature= in punto di morte. Arti di ferro furono battuti alla forma di =armament.skill.snippet=, e al centro della massa pende il sigillo spezzato di =hamsa.an=." />
-    <part Name="Interactable" Action="entrare" Message="=object.The.name= è ben troppo vecchio e arrugginito per entrarci." />
+    <part Name="Interactable" Action="entrare" Message="=object.Name=: età e ruggine ne precludono ormai l'ingresso." />
     <part Name="ChargeSink" NameForStatus="PrimoMotore" />
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">
@@ -1064,7 +1064,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <xtagTextFragments PoeticFeatures="pelle rifrattiva,dita a prisma,bagliore lucente" />
   </object>
   <object Name="Chiliad Creature Consortium" Load="Merge">
-    <part Name="Render" DisplayName="Consortium =creatureRegionNoun=" />
+    <part Name="Render" DisplayName="=creatureRegionNoun= del Consorzio" />
     <part Name="Description" Short="La pianta si gonfia alla presenza di un'altra e si crogiola nella luce morbida." />
   </object>
   <object Name="Chiliad Creature Crabs" Load="Merge">
@@ -1153,7 +1153,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Il vento preme una thawb sfrangiata e un abito da collo contro una forma umana. Il tessuto è ricamato a rima con i motivi nel cielo di sale e stelle intagliate." />
   </object>
   <object Name="Chiliad Creature Mechanimists" Load="Merge">
-    <part Name="Render" DisplayName="Mechanimist =creatureRegionNoun=" />
+    <part Name="Render" DisplayName="Mechanimista =creatureRegionNoun=" />
     <part Name="Description" Short="La creatura indossa il cappuccio diodico della Chiesa Cromatica, ma le =pronouns.possessive= vesti da campo non portano nulla della sua rigidità cerimoniale." />
   </object>
   <object Name="Chiliad Creature Merchants" Load="Merge">

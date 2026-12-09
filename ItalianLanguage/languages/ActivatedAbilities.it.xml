@@ -61,7 +61,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Posizioni <stat Name="MineAn" /> <stat Name="MineDisplayName" /> mina.</p>
         <br />
-        <statline Name="MineTimer" DisplayName="Timer" Unit="round" HideValue="-1" />
+        <statline Name="MineTimer" DisplayName="Ritardo di detonazione" Unit="round" HideValue="-1" />
         <statline Name="Cooldown" Unit="round" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -125,7 +125,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Rilasci un'esplosione di glitter intorno a te.</p>
         <br />
-        <statline Name="Duration" DisplayName="Durata" Unit="turno" />
+        <statline Name="Duration" DisplayName="Durata" Unit="round" />
         <statline Name="Cooldown" Unit="round" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -677,7 +677,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <br />
         <p>Spara un raggio dopo un riscaldamento di 3 round che smembra gli arti dei bersagli.</p>
         <br />
-        <statline Name="BeamDistance" DisplayName="Distanza del raggio" Unit="spazio" />
+        <statline Name="BeamDistance" DisplayName="Distanza del raggio" Unit="cas." />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -766,7 +766,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <br />
         <p>Mentre tessi, lasci ragnatele sul tuo cammino mentre ti muovi.</p>
         <br />
-        <statline Name="SpinDuration" DisplayName="Durata della tessitura" Unit="azione di movimento" />
+        <statline Name="SpinDuration" DisplayName="Durata della tessitura" Unit="az. di movimento" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -776,7 +776,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <br />
         <p>Mentre tessi, lasci ragnatele sul tuo cammino mentre ti muovi.</p>
         <br />
-        <statline Name="SpinDuration" DisplayName="Durata della tessitura" Unit="azione di movimento" />
+        <statline Name="SpinDuration" DisplayName="Durata della tessitura" Unit="az. di movimento" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -801,8 +801,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Soffi gas confusionante.</p>
         <br />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -810,8 +810,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Soffi gas corrosivo.</p>
         <br />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -820,8 +820,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <p>Soffi fuoco.</p>
         <br />
         <statline Name="Damage" DisplayName="Danno" />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -830,8 +830,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <p>Soffi ghiaccio.</p>
         <br />
         <statline Name="Damage" DisplayName="Danno" />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -839,8 +839,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Soffi gas di normalità.</p>
         <br />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -848,8 +848,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Soffi gas velenoso.</p>
         <br />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -857,8 +857,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Soffi gas della vergogna.</p>
         <br />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -866,8 +866,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Soffi gas soporifero.</p>
         <br />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -875,8 +875,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Soffi gas stordente.</p>
         <br />
-        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="casella" />
-        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="grado" />
+        <statline Name="ConeLength" DisplayName="Lunghezza del cono" Unit="cas." />
+        <statline Name="ConeAngle" DisplayName="Angolo del cono" Unit="°" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -1047,7 +1047,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Ti crogioli alla luce del sole e assorbi i raggi nutrienti del sole invece di mangiare un pasto.</p>
         <br />
-        <p>Ottieni un effetto metabolico speciale per <stat Name="DurationDay" Unit="giorno" />.</p>
+        <p>Ottieni un effetto metabolico speciale per <stat Name="DurationDay" Unit="dì" />.</p>
         <br />
         <statline Name="BonusRegen" DisplayName="Bonus al tasso di guarigione naturale" />
         <statline Name="BonusQuickness" DisplayName="Bonus Rapidità" />
@@ -1441,8 +1441,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Effettui un attacco mischia con una lama corta nella mano principale (preferita) o nella mano secondaria. Se colpisci, l'attacco ottiene +2 ai tiri di penetrazione per ogni effetto di stato negativo di cui soffre il tuo avversario.</p>
         <br />
-        <statline Name="PrimaryHandCooldown" DisplayName="Cooldown mano principale" Unit="round" />
-        <statline Name="OffhandCooldown" DisplayName="Cooldown mano secondaria" Unit="round" />
+        <statline Name="PrimaryHandCooldown" DisplayName="Tempo di recupero della mano principale" Unit="round" />
+        <statline Name="OffhandCooldown" DisplayName="Tempo di recupero della mano secondaria" Unit="round" />
       </description>
   </ability>
   <ability Command="CommandSurvivalCamp">
@@ -1456,7 +1456,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <description>
         <p>Carichi in avanti ed effettui un attacco mischia con +1 al tiro di penetrazione.</p>
         <br />
-        <statline Name="Range" DisplayName="Raggio" Unit="spazi" />
+        <statline Name="Range" DisplayName="Raggio" Unit="cas." />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>

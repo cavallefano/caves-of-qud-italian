@@ -98,7 +98,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     </freezeObject>
   </liquid>
   <liquid Name="Gel">
-    <slipperyMessage>{{Y|=subject.Does:slip= sul gel!}}</slipperyMessage>
+    <slipperyMessage>{{Y|=subject.Name= — scivolone sul gel!}}</slipperyMessage>
     <circulatoryLossTerm>perdendo</circulatoryLossTerm>
     <circulatoryLossNoun>perdita</circulatoryLossNoun>
     <displayName>{{Y|gel}}</displayName>
@@ -134,7 +134,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="SnackOnDrink" Message="Delizioso!" />
   </liquid>
   <liquid Name="Ink">
-    <slipperyMessage>{{K|=subject.Does:slip= sull'inchiostro!}}</slipperyMessage>
+    <slipperyMessage>{{K|=subject.Name= — scivolone sull'inchiostro!}}</slipperyMessage>
     <circulatoryLossTerm>perdendo</circulatoryLossTerm>
     <circulatoryLossNoun>perdita</circulatoryLossNoun>
     <displayName>{{K|inchiostro}}</displayName>
@@ -182,7 +182,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <stainedName>{{neutronic|flusso}}</stainedName>
   </liquid>
   <liquid Name="Oil">
-    <slipperyMessage>{{C|=subject.Does:slip= sull'olio!}}</slipperyMessage>
+    <slipperyMessage>{{C|=subject.Name= — scivolone sull'olio!}}</slipperyMessage>
     <circulatoryLossTerm>perdendo</circulatoryLossTerm>
     <circulatoryLossNoun>perdita</circulatoryLossNoun>
     <displayName>{{K|olio}}</displayName>
@@ -216,7 +216,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <smearedName>{{c|brodoso}}</smearedName>
     <stainedName>{{c|zuppa}}</stainedName>
     <part Name="SoupSludgeSpawner">
-      <spawnMessage>I liquidi che reagiscono si coagulano in =object.a.name:withTitles=.</spawnMessage>
+      <spawnMessage>I liquidi reagiscono e si rapprendono: =object.name:withTitles=.</spawnMessage>
       <stopMessage>I liquidi smettono di reagire.</stopMessage>
       <startMessage>La zuppa primordiale =subject.to.the.direction= inizia a reagire con =liquid.name=.</startMessage>
     </part>
@@ -260,7 +260,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="SnackOnDrink" Message="È dolce al palato." />
   </liquid>
   <liquid Name="Slime">
-    <slipperyMessage>{{slimy|=subject.Does:slip= sulla melma!}}</slipperyMessage>
+    <slipperyMessage>{{slimy|=subject.Name= — scivolone sulla melma!}}</slipperyMessage>
     <circulatoryLossTerm>trasudando</circulatoryLossTerm>
     <circulatoryLossNoun>trasudamento</circulatoryLossNoun>
     <displayName>{{slimy|melma}}</displayName>
@@ -303,11 +303,11 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       </boostedMessage>
       <accomplishmentText>Hai bevuto la crema luminosa della Barriera Palladio e la tua velocità è aumentata.</accomplishmentText>
       <muralText>Guarda =player.name= spaccare le ossa delle poleis e berne il midollo! Sii accelerato, nostro Saad, dalla linfa civica!</muralText>
-      <gospelText>Mentre viaggiava attraverso =terrain.t=, =player.name= si fermò in una taverna a =landmark.nearest=. Lì =player.subjective= vinse una scommessa e trionfalmente bevve un sorso di sunslag. =player.Subjective= guadagnò nuova velocità e lasciò la taverna a un ritmo ineguagliabile.</gospelText>
+      <gospelText>=player.Name= — in viaggio attraverso =terrain.name=, una sosta in una taverna presso =landmark.nearest=. Lì, una scommessa vinta e un sorso di sunslag bevuto in trionfo; poi, nuova rapidità nelle membra e la partenza dalla taverna a un passo che nessuno poté seguire.</gospelText>
     </part>
   </liquid>
   <liquid Name="Water">
-    <slipperyMessage>{{C|=subject.Does:slip= sul ghiaccio!}}</slipperyMessage>
+    <slipperyMessage>{{C|=subject.Name= — scivolone sul ghiaccio!}}</slipperyMessage>
     <circulatoryLossTerm>perdendo</circulatoryLossTerm>
     <circulatoryLossNoun>perdita</circulatoryLossNoun>
     <displayName>{{B|acqua}}</displayName>
@@ -317,7 +317,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <smearedName>{{B|bagnato}}</smearedName>
     <stainedName>{{B|acqua}}</stainedName>
     <part Name="WaterHydration">
-      <amphibiousMessage>=subject.Does:pour= l'acqua su =subject.itself=!</amphibiousMessage>
+      <amphibiousMessage>=subject.Name= — acqua versata su di sé!</amphibiousMessage>
       <freshMessage>Ahh, rinfrescante!</freshMessage>
     </part>
     <part Name="AltSmearedAdjectiveWhenSecondaryTo" Alt="{{B|bagnato}}" />
@@ -362,7 +362,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <smearedName>{{Y|entropico}}</smearedName>
     <stainedName>{{Y|statica calda}}</stainedName>
     <part Name="GlitchOnPour">
-      <messageObject>=subject.T= =verb:glitch= in =object.an=.</messageObject>
+      <messageObject>=subject.Name= — glitch nella realtà; al suo posto: =object.name=.</messageObject>
       <messageZone>Lo spazio intorno a te inizia a glitchare.</messageZone>
       <accomplishmentObject>Hai versato l'entropia grezza dell'universo sulle cose e le hai fatte glitchare in altre cose.</accomplishmentObject>
       <accomplishmentZone>Hai versato l'entropia grezza dell'universo sul suolo e hai fatto glitchare lo spazio intorno a te.</accomplishmentZone>

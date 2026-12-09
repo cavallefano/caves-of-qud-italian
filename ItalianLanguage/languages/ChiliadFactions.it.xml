@@ -145,7 +145,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <interest Tags="astral" WillBuy="true" WillSell="false" Description="luoghi di debolezza astrale" />
     </interests>
   </faction>
-  <faction Name="Foxen" DisplayName="foxen">
+  <faction Name="Foxen" DisplayName="volpi">
     <interests>
       <interest Tags="games" Description="giochi d'azzardo" />
       <interest Tags="rivers" Description="la posizione dei fiumi" />
