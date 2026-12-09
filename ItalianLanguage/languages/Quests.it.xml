@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 -->
 <quests Lang="it" Encoding="utf-8">
   <quest ID="What's Eating the Watervine?" Name="Cosa Sta Mangiando la Vigna d'Acqua?" Accomplishment="Hai risolto il mistero della vigna d'acqua rosicchiata e avvertito i villagers di Joppa dei Girsh." Hagiograph="Nel mese di =month= del =year=, =name= camminò sotto gli archi cromati, respinse la folla di girshling e guarì i raccolti appassiti." Gospel="Nella sanguinosa Battaglia di Roccia Rossa, =name= combatté le forze combinate di girshling e babbuini per liberare i villagers di Joppa. In =player.t's= onore, il popolo =spice:history.gospels.Celebration.LateSultanate.!random=.">
@@ -25,7 +25,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       <text>Riporta il prisma amarantino al Guardiano Indrix.</text>
     </step>
   </quest>
-  <quest ID="Fetch Argyve a Knickknack" Name="Procura a Argyve un Ninnolo" Accomplishment="Hai procurato un ninnolo a un vecchio." Hagiograph="All'interno di un tempio d'acqua e vite, =name= insegnò a un vecchio il valore del cromo." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random.capitalize=, =name= cementò =player.possessive= amicizia con la Gilda dei Fabbricanti sposando Argyve.">
+  <quest ID="Fetch Argyve a Knickknack" Name="Procura a Argyve un Ninnolo" Accomplishment="Hai procurato un ninnolo a un vecchio." Hagiograph="All'interno di un tempio d'acqua e vite, =name= insegnò a un vecchio il valore del cromo." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random|capitalize=, =name= cementò =player.possessive= amicizia con la Gilda dei Fabbricanti sposando Argyve.">
     <step ID="Find a Knickknack" Name="Trova un Ninnolo" XP="0">
       <text>Cerca nelle regioni intorno a Joppa un manufatto.</text>
     </step>
@@ -33,7 +33,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       <text>Porta il manufatto ad Argyve.</text>
     </step>
   </quest>
-  <quest ID="Fetch Argyve Another Knickknack" Name="Procura a Argyve un Altro Ninnolo" Accomplishment="Hai procurato un altro ninnolo a un vecchio." Hagiograph="All'ombra dell'acciaio sotto il Sole dell'Alto Sale, =name= insegnò a un vecchio il valore del cromo." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random.capitalize=, =name= cementò =player.possessive= amicizia con la Gilda dei Fabbricanti sposando Argyve per la seconda volta.">
+  <quest ID="Fetch Argyve Another Knickknack" Name="Procura a Argyve un Altro Ninnolo" Accomplishment="Hai procurato un altro ninnolo a un vecchio." Hagiograph="All'ombra dell'acciaio sotto il Sole dell'Alto Sale, =name= insegnò a un vecchio il valore del cromo." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random|capitalize=, =name= cementò =player.possessive= amicizia con la Gilda dei Fabbricanti sposando Argyve per la seconda volta.">
     <step ID="Find Another Knickknack" Name="Trova un Altro Ninnolo" XP="0">
       <text>Cerca nelle regioni intorno a Joppa un altro manufatto.</text>
     </step>

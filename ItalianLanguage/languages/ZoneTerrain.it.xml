@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 -->
 <objects Lang="it" Encoding="utf-8">
   <object Name="Plant" Load="Merge">
@@ -67,6 +67,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   <object Name="Yuckwheat" Load="Merge">
     <part Name="Render" DisplayName="grano viscido" />
     <part Name="Description" Short="Petali color corallo germogliano dalla cima di un gambo fragile. Uno zoccolo di metallo o osso ha schiacciato i suoi simili e sparso le loro fibre acide nel suolo." />
+    <stag Name="Fiber" Value="cord" />
     <stag Name="FiberMaterial" Value="paglia" />
   </object>
   <object Name="Watervine" Load="Merge">
@@ -200,7 +201,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Description" Short="I tentacoli ondeggiano in un cerchietto su una colonna-vaso scheletrica. Il lato aborale è aggiogato ad altri polipi, formando un'arcologia fossilizzata." />
   </object>
   <object Name="Coral and Palladium Strut" Load="Merge">
-    <part Name="Render" DisplayName="montante di palladio con crescita di corallo" />
+    <part Name="Render" DisplayName="montante di palladio" />
     <part Name="Description" Short="I polipi ad arco colonizzano la topologia cilindrica del reticolo e tracciano un quartiere ortogonale in una rete di vita." />
   </object>
   <object Name="Finger Coral" Load="Merge">
@@ -336,6 +337,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="camminamento di marmo" />
     <part Name="Description" Short="Rettangoli di marmo tessellano il sentiero." />
   </object>
+  <object Name="CyanMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="marble walkway" />
+    <part Name="Description" Short="Marble rectangles tesselate the path." />
+  </object>
   <object Name="BlackMarbleWalkway" Load="Merge">
     <part Name="Render" DisplayName="camminamento di marmo nero" />
     <part Name="Description" Short="Rettangoli di marmo nero tessellano il sentiero." />
@@ -417,6 +422,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="aria aperta" />
     <part Name="StairsDown" PullMessage="Cadi giù!" JumpPrompt="Sembra una caduta terribilmente lunga. Sei sicuro di voler saltare?" />
     <part Name="Description" Short="Lo spazio è svuotato di impedimenti solidi." />
+    <tag Name="FallPreposition" Value="through" />
     <xtagGrammar iArticle="dell'" />
   </object>
   <object Name="Pit" Load="Merge">

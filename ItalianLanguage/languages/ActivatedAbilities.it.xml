@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 <activatedabilities>
 
@@ -259,7 +259,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <description>
         <p>Sei accelerato da energia creativa.</p>
         <br />
-        <p><stat Name="RefreshDescription" /></p>
+        <switch Name="AbilityAmount">
+          <case Value="1"><p>Azzera un tempo di recupero scelto a caso.</p></case>
+          <default><p>Azzera tutti i tuoi tempi di recupero.</p></default>
+        </switch>
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -279,8 +282,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <description>
         <p>Imposti una temperatura target e vieni riscaldato o raffreddato ogni round finché non la raggiungi.</p>
         <br />
-        <statline Name="TemperatureChange" DisplayName="Variazione di temperatura per round" />
-        <statline Name="ChargeUse" DisplayName="Consumo di carica per round" />
+        <p>Variazione di temperatura per round: circa <stat Name="TemperatureChange" />%</p>
+        <p>Consumo di carica per round: variazione di temperatura x<gametext>=chargeuse:0.??=</gametext></p>
       </description>
   </ability>
   <ability Command="ActivatePaxInfection">
@@ -515,7 +518,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
         <p>Evoca un vortice che inghiotte tutto sul suo cammino.</p>
         <p>Puoi entrare nel vortice per teletrasportarti in un luogo casuale di Qud.</p>
         <switch Name="BonusDuration">
-          <case Value="0"></case>
+          <case Value="0" />
           <default><br /><statline Name="BonusDuration" DisplayName="Durata bonus" Unit="round" /></default>
         </switch>
         <br />
@@ -911,13 +914,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       </description>
   </ability>
   <ability Command="CommandToggleProvideCharge">
-    <description>Alimenta i dispositivi equipaggiati che hanno sistemi di alimentazione integrati.</description>
+    <description>Alimenta i dispositivi equipaggiati che hanno alimentazione integrata.</description>
   </ability>
   <ability Command="CommandElectromagneticPulse">
     <description>
         <p>Generi un impulso elettromagnetico che disabilita artefatti e macchine nelle vicinanze.</p>
         <br />
-        <statline Name="Area" DisplayName="Area" Unit="centrato su di te" />
+        <p>Area: <stat Name="Area" /> centrato su di te</p>
         <statline Name="Duration" DisplayName="Durata della disabilitazione" Unit="round" />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
@@ -1076,12 +1079,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
         <br />
         <statline Name="StingerPen" DisplayName="Penetrazione del pungiglione" />
         <statline Name="StingerDamage" DisplayName="Danno del pungiglione" />
-        <p><switch Name="VenomType">
+        <switch Name="VenomType">
           <!-- These values for the case statement should match the strings for "Stinger VenomType" strings. -->
-          <case Value="paralyzing">Il veleno paralizza gli avversari per <stat Name="Duration" />.</case>
-          <case Value="confusing">Il veleno confonde gli avversari per <stat Name="Duration" />.</case>
-          <case Value="poisonous">Il veleno avvelena gli avversari per <stat Name="Duration" />.</case>
-        </switch></p>
+          <case Value="paralyzing"><p>Il veleno paralizza gli avversari per <stat Name="Duration" />.</p></case>
+          <case Value="confusing"><p>Il veleno confonde gli avversari per <stat Name="Duration" />.</p></case>
+          <case Value="poisonous"><p>Il veleno avvelena gli avversari per <stat Name="Duration" />.</p></case>
+        </switch>
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -1125,7 +1128,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
         <p>Ti muovi velocemente <switch Name="PowerSkate"><case Value="true">e lasci dietro di te uno scarico infuocato</case><default>per una breve durata</default></switch>.</p>
         <br />
         <p><switch Name="Multipler"><case Value="100">Raddoppia</case><case Value="200">Triplica</case><default>+<stat Name="Multiplier" />%</default></switch> la tua velocità di movimento per <switch Name="PowerSkate"><case Value="true">finché non esaurisci il carburante</case><default><stat Name="Duration" /></default></switch>.</p>
-        <switch Name="DV"><case Value="0"></case><default><p><stat Name="DV" /> DV</p></default></switch>
+        <switch Name="DV"><case Value="0" /><default><p><stat Name="DV" /> DV</p></default></switch>
         <p>-10 al colpire nel combattimento corpo a corpo.</p>
         <switch Name="MissileAccuracy">
           <case Value="Pistol"><p>Precisione ridotta con armi missilistiche, ad eccezione delle pistole.</p></case>
@@ -1147,8 +1150,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   </ability>
   <ability Command="CommandAcrobaticsJump">
     <description>
-        <p><switch Name="IsRangeIncreased"><case Value="true">Ti <switch Name="Rocket"><case Value="true">propulsi con razzo e salti</case></switch>in uno spazio libero nel raggio <stat Name="MinimumRange" />-<stat Name="Range" />.</case>
-        <default>Ti <switch Name="Rocket"><case Value="true">propulsi con razzo e salti</case></switch>in uno spazio libero a <stat Name="Range" /> spazi di distanza.</default></switch></p>
+        <switch Name="IsRangeIncreased">
+          <case Value="true"><p>Salti<switch Name="Rocket"><case Value="true"> con propulsione a razzo</case></switch> in uno spazio libero nel raggio <stat Name="MinimumRange" />-<stat Name="Range" />.</p></case>
+          <default><p>Salti<switch Name="Rocket"><case Value="true"> con propulsione a razzo</case></switch> in uno spazio libero a <stat Name="Range" /> spazi di distanza.</p></default>
+        </switch>
         <switch Name="CanJumpOverCreatures">
           <case Value="true"><p>Puoi saltare sopra le creature.</p></case>
           <default><p>Non puoi saltare sopra le creature.</p></default>
@@ -1177,8 +1182,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <description>
         <p>Effettui un attacco con ascia contro un avversario. Se colpisci e penetri, smonti casualmente uno dei loro arti e iniziano a sanguinare.</p>
         <br />
-        <statline Name="BleedDamage" DisplayName="Danno da sanguinamento" />
-        <statline Name="BleedSave" DisplayName="Tiro salvezza sanguinamento" />
+        <statline Name="BleedDamage" DisplayName="Danno da sanguinamento" Unit="per round" />
+        <p>Tiro salvezza sanguinamento: <gametext>=statistics[Toughness].title=</gametext> <stat Name="BleedSave" /></p>
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -1188,8 +1193,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
         <p>Se riesci, ogni volta che ti muovi, trascini il tuo avversario con te e fai un attacco gratuito con la tua ascia.</p>
         <p>Il tuo avversario ha la possibilità di resistere al movimento e di liberarsi all'inizio del suo turno.</p>
         <br />
-        <statline Name="DurationSpecial" DisplayName="Durata speciale" />
-        <statline Name="ResistSave" DisplayName="Tiro salvezza resistenza movimento / liberarsi" />
+        <p>Durata: 9 round o fino allo smembramento dell'avversario</p>
+        <p>Tiro salvezza resistenza movimento / liberarsi: <gametext>=statistics[Strength].title=</gametext> <stat Name="ResistSave" /></p>
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
   </ability>
@@ -1317,7 +1322,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
         <br />
         <p>{{W|Posizione di duello}}: Attacca un avversario e tenta di disarmarlo (tiro salvezza Forza; difficoltà 25 + modificatore Agilità). L'attacco è garantito colpire e penetrare almeno una volta.</p>
         <br />
-        <p>Devi impugnare una lama lunga nella mano principale per usare Affondo.</p>
+        <p>Devi impugnare una lama lunga nella mano principale per usare Fendente.</p>
         <br />
         <statline Name="Cooldown" DisplayName="Tempo di recupero" />
       </description>
@@ -1481,5 +1486,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   </ability>
   <ability Command="CommandSeatEject">
     <description>Tu e i tuoi compagni seduti venite espulsi con forza dal veicolo in cui vi trovate.</description>
+  </ability>
+  <ability Command="CommandPickLoadout">
+    <description>
+          <p>Pick your active equipment set and/or manage your equipment sets.</p>
+          <br />
+          <p>Equipment sets let you quickly put on multiple pieces of equipment all at once, and switch between sets of equipment quickly.</p>
+          <br />
+          <p>You can create equipment sets and add equipment to sets on the Equipment Screen.</p>
+      </description>
   </ability>
 </activatedabilities>

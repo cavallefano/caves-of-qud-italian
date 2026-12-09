@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 <mutations Hidden="" ExcludeFromPool="">
 
@@ -94,7 +94,6 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <switch Name="LevelMatch">
               <case Value="raise"><p>{{rules|Aumentato <stat Name="LevelEffectDescription" />}}</p></case>
               <case Value="lower"><p>{{rules|Diminuito <stat Name="LevelEffectDescription" />}}</p></case>
-              <default></default>
             </switch>
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </leveltext>
@@ -118,9 +117,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <p>Può scaricare tutta la carica tenuta per 1d4 danni per <stat Name="DischargeChunk" /> carica</p>
             <p>La scarica può propagarsi ai bersagli adiacenti infliggendo danni ridotti, fino a 1 bersaglio per <stat Name="DischargeChunk" /> carica</p>
             <p>Un EMP causa una scarica involontaria (tiro salvezza Volontà difficoltà 18)</p>
-            <switch Name="CanDrinkTransient"><case Value="true"><p>Puoi bere carica da fonti di energia elettrica.</p></case><default><p>Puoi bere carica da celle energetiche e condensatori.</p></default></switch>
+            <switch Name="CanDrinkTransient">
+              <case Value="true"><p>Puoi bere carica da fonti di energia elettrica.</p></case>
+              <default><p>Puoi bere carica da celle energetiche e condensatori.</p></default>
+            </switch>
             <p>Ottieni <stat Name="DamageAbsorbFactor" /> carica per ogni punto di danno elettrico subito.</p>
-            <p>Puoi alimentare i dispositivi equipaggiati che hanno sistemi di alimentazione integrati.</p>
+            <p>Puoi alimentare i dispositivi equipaggiati che hanno alimentazione integrata.</p>
           </leveltext>
     </mutation>
     <mutation Name="Electromagnetic Pulse" DisplayName="Impulso Elettromagnetico" BearerDescription="coloro che emettono impulsi elettromagnetici">
@@ -161,7 +163,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
           </description>
       <leveltext>
             <p>Rilevi la presenza di creature entro un raggio di <stat Name="Radius" />.</p>
-            <p><switch Name="LevelMatch"><case Value="true">Probabilità di identificare creature rilevate nelle vicinanze</case><default>{{rules|Aumentata probabilità di identificare creature rilevate nelle vicinanze}}</default></switch></p>
+            <switch Name="LevelMatch">
+              <case Value="true"><p>Probabilità di identificare creature rilevate nelle vicinanze</p></case>
+              <default><p>{{rules|Aumentata probabilità di identificare creature rilevate nelle vicinanze}}</p></default>
+            </switch>
           </leveltext>
     </mutation>
     <mutation Name="Heightened Quickness" DisplayName="Rapidità Acuita" BearerDescription="i veloci">
@@ -296,7 +301,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Slime Glands" DisplayName="Ghiandole di Melma" BearerDescription="sputatori di melma">
       <description>
             <p>Produci una melma vischiosa che puoi sputare sulle cose.</p>
-            <p></p>
+            <br />
             <p>Copre un'area con melma</p>
             <statline Name="Range" DisplayName="Range" />
             <statline Name="Area" DisplayName="Area" />
@@ -327,7 +332,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <p>Hai una coda con un pungiglione che inietta <stat Name="VenomType" /> veleno ai tuoi nemici.</p>
           </description>
       <leveltext>
-            <p>20% di possibilità in un attacco mischia di pungere il tuo avversario <gametext>(=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)</p>
+            <p>20% di possibilità in un attacco mischia di pungere il tuo avversario (<gametext>=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)</p>
             <p>Il pungiglione è una lama lunga e può penetrare solo una volta.</p>
             <p>Punge sempre in una carica o affondo.</p>
             <p>Il pungiglione applica il veleno al danno (solo 20% di possibilità se il Pungiglione è la tua arma principale).</p>
@@ -342,7 +347,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <p>Hai una coda con un pungiglione che inietta <stat Name="VenomType" /> veleno ai tuoi nemici.</p>
           </description>
       <leveltext>
-            <p>20% di possibilità in un attacco mischia di pungere il tuo avversario <gametext>(=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)</p>
+            <p>20% di possibilità in un attacco mischia di pungere il tuo avversario (<gametext>=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)</p>
             <p>Il pungiglione è una lama lunga e può penetrare solo una volta.</p>
             <p>Punge sempre in una carica o affondo.</p>
             <p>Il pungiglione applica il veleno al danno (solo 20% di possibilità se il Pungiglione è la tua arma principale).</p>
@@ -425,7 +430,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Albino" DisplayName="Albino" BearerDescription="gli albini">
       <description>
             <p>La tua pelle, capelli e occhi sono privi di pigmento.</p>
-            <p></p>
+            <br />
             <p>Ti rigeneri punti ferita a un quinto del tasso normale alla luce del giorno.</p>
           </description>
       <leveltext></leveltext>
@@ -433,7 +438,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Amphibious" DisplayName="Anfibio" BearerDescription="gli anfibi">
       <description>
             <p>La tua pelle deve essere mantenuta umida con acqua dolce.</p>
-            <p></p>
+            <br />
             <p>Ti versi acqua addosso invece di berla per placare la sete.</p>
             <p>Necessiti di circa due terzi in più di acqua del solito.</p>
             <p>+100 reputazione con {{w|frogs}}</p>
@@ -443,7 +448,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Brittle Bones" DisplayName="Ossa Fragili" BearerDescription="i dalle ossa fragili">
       <description>
             <p>Le tue ossa sono fragili.</p>
-            <p></p>
+            <br />
             <p>Subisci il 50% di danni in più dagli attacchi contundenti, dalle cadute e da altre fonti di danno concussivo.</p>
           </description>
       <leveltext></leveltext>
@@ -451,7 +456,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Nerve Poppy" DisplayName="Papavero dei Nervi" BearerDescription="coloro che non sentono dolore">
       <description>
             <p>Ti manca un senso del dolore sviluppato.</p>
-            <p></p>
+            <br />
             <p>Conosci solo il tuo stato generale di salute e non il tuo preciso numero di punti ferita.</p>
           </description>
       <leveltext></leveltext>
@@ -459,7 +464,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Carnivorous" DisplayName="Carnivoro" BearerDescription="i carnivori">
       <description>
             <p>Mangi carne esclusivamente.</p>
-            <p></p>
+            <br />
             <p>Non ottieni sazietà dagli alimenti che non sono carne.</p>
             <p>Se mangi cibo crudo che non è carne, c'è il 50% di possibilità che tu ti ammali per 2 ore.</p>
             <p>Non puoi cucinare con ingredienti vegetali o fungini.</p>
@@ -471,7 +476,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Cold-Blooded" DisplayName="Sangue Freddo" BearerDescription="i dal sangue freddo">
       <description>
             <p>La tua vitalità dipende dalla tua temperatura; a temperature più alte sei più vivace. A temperature più basse sei più torpido.</p>
-            <p></p>
+            <br />
             <p>Il tuo punteggio di rapidità base è ridotto di 10.</p>
             <p>La tua rapidità aumenta con l'aumentare della tua temperatura e diminuisce con il suo diminuire.</p>
             <p>+100 reputazione con {{w|unshelled reptiles}}</p>
@@ -481,7 +486,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Electromagnetic Impulse" DisplayName="Impulso Elettromagnetico Involontario" BearerDescription="coloro che non possono controllare i propri impulsi elettromagnetici">
       <description>
             <p>Rilasci involontariamente impulsi elettromagnetici, disattivando robot e artefatti intorno a te.</p>
-            <p></p>
+            <br />
             <p>Piccola possibilità ogni round in combattimento di rilasciare un impulso elettromagnetico con raggio 3, disattivando robot e artefatti (inclusi quelli che porti) per 11-20 round.</p>
           </description>
       <leveltext></leveltext>
@@ -490,7 +495,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
       <description>
             <!-- will be replaced by blueprint's VariantDescription property if it exists. -->
             <p>Hai <stat Name="BlueprintName" /> al posto dei piedi.</p>
-            <p></p>
+            <br />
             <p>Non puoi indossare scarpe.</p>
           </description>
       <leveltext></leveltext>
@@ -498,7 +503,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Irritable Genome" DisplayName="Genoma Irritabile" BearerDescription="coloro con genoma irritabile">
       <description>
             <p>Il tuo genoma è irritabile e imprevedibile.</p>
-            <p></p>
+            <br />
             <p>Ogni volta che spendi un punto mutazione, il prossimo punto mutazione che guadagni verrà speso casualmente.</p>
             <p>Ogni volta che acquisti una nuova mutazione, ne ottieni una casuale invece di scegliere tra tre.</p>
           </description>
@@ -507,7 +512,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Myopic" DisplayName="Miope" BearerDescription="i miopi">
       <description>
             <p>Sei miope.</p>
-            <p></p>
+            <br />
             <p>Puoi vedere solo fino a un raggio di 10.</p>
           </description>
       <leveltext></leveltext>
@@ -515,7 +520,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Spontaneous Combustion" DisplayName="Combustione Spontanea" BearerDescription="coloro che si incendiano spontaneamente">
       <description>
             <p>Ti incendi spontaneamente.</p>
-            <p></p>
+            <br />
             <p>Piccola possibilità ogni round in combattimento di incendiarti spontaneamente.</p>
           </description>
       <leveltext></leveltext>
@@ -523,7 +528,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Tonic Allergy" DisplayName="Allergia ai Tonici" BearerDescription="gli allergici">
       <description>
             <p>Sei allergico ai tonici.</p>
-            <p></p>
+            <br />
             <p>La probabilità che la tua fisiologia mutante reagisca negativamente a un tonico aumenta al 33%.</p>
             <p>Se reagisci negativamente a un tonico balsamo o ubernostrum, l'effetto della reazione avversa viene scelto casualmente tra gli altri effetti del tonico. Guarirai comunque.</p>
           </description>
@@ -552,7 +557,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
             <p>Area: <stat Name="Area" /> + crescita nelle caselle adiacenti</p>
             <statline Name="Cooldown" DisplayName="Cooldown" />
             <switch Name="LevelMatch">
-              <case Value="true"></case>
+              <case Value="true" />
               <default><p>{{rules|Piante più potenti evocate}}</p></default>
             </switch>
             <p>+200 reputazione con {{w|the Consortium of Phyta}}</p>
@@ -643,7 +648,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Kindle" DisplayName="Accendere" BearerDescription="accenditori" BiomeAdjective="infuocante">
       <description>
             <p>Accendi un piccolo fuoco con la tua mente.</p>
-            <p></p>
+            <br />
             <statline Name="Range" DisplayName="Range" />
             <statline Name="Cooldown" DisplayName="Cooldown" />
           </description>
@@ -668,10 +673,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
           </description>
       <leveltext>
             <p>Ricarica tutte le mutazioni mentali</p>
-            <statline Name="CooldownNoWillpower" Unit="round" DisplayName="CooldownNoWillpower" />
+            <statline Name="CooldownNoWillpower" DisplayName="Cooldown" Unit="round" />
             <p>Il tempo di recupero non è influenzato dalla Volontà.</p>
             <p>Ogni uso attira leggermente più attenzione da intrusi psichici.</p>
-            <p><switch Name="LevelMatch"><case Value="true">Piccola possibilità ogni round che un altro esper rubi i tuoi poteri</case><default>{{rules|Diminuita possibilità che un altro esper rubi i tuoi poteri}}</default></switch></p>
+            <switch Name="LevelMatch">
+              <case Value="true"><p>Piccola possibilità ogni round che un altro esper rubi i tuoi poteri</p></case>
+              <default><p>{{rules|Diminuita possibilità che un altro esper rubi i tuoi poteri}}</p></default>
+            </switch>
             <p>-200 reputazione con {{w|the Seekers of the Sightless Way}}</p>
           </leveltext>
     </mutation>
@@ -726,7 +734,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Sense Psychic" DisplayName="Percepire il Psichico" BearerDescription="i psichicamente sensibili" BiomeAdjective="nudo">
       <description>
             <p>Puoi percepire altri mutanti mentali attraverso l'etere psichico.</p>
-            <p></p>
+            <br />
             <p>Rilevi la presenza di nemici psichici entro un raggio di <stat Name="Radius" />.</p>
             <p>C'è una possibilità di identificare i nemici rilevati.</p>
           </description>
@@ -738,10 +746,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
           </description>
       <leveltext>
             <p>Evoca un vortice che inghiotte tutto sul suo cammino.</p>
-            <switch Name="BonusDuration">
-              <case Value="0"></case>
-              <default><statline Name="BonusDuration" DisplayName="Durata bonus" Unit="round" /></default>
-            </switch>
+            <statline Name="BonusDuration" DisplayName="Durata bonus" Unit="round" HideValue="0" />
             <statline Name="Cooldown" DisplayName="Cooldown" />
             <p>Puoi entrare nel vortice per teletrasportarti in un luogo casuale di Qud.</p>
             <p>+200 reputazione con {{w|highly entropic beings}}</p>
@@ -791,7 +796,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Telepathy" DisplayName="Telepatia" BearerDescription="i telepatici" BiomeAdjective="telepatico">
       <description>
             <p>Puoi comunicare con gli altri attraverso l'etere psichico.</p>
-            <p></p>
+            <br />
             <p>Chatta con chiunque nel campo visivo</p>
             <p>Ci vuole molto meno tempo per dare ordini ai compagni</p>
           </description>
@@ -843,7 +848,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Amnesia" DisplayName="Amnesia" BearerDescription="coloro che non ricordano" BiomeAdjective="senza passato">
       <description>
             <p>Dimentichi cose e luoghi.</p>
-            <p></p>
+            <br />
             <p>Ogni volta che impari un nuovo segreto, c'è una piccola possibilità che tu dimentichi un segreto.</p>
             <p>Ogni volta che torni su una mappa che hai visitato in precedenza, c'è una piccola possibilità che tu dimentichi il layout.</p>
           </description>
@@ -852,7 +857,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Blinking Tic" DisplayName="Tic del Blink" BearerDescription="teletrasportatori compulsivi" BiomeAdjective="lampeggiante">
       <description>
             <p>Ti teletrasporti in modo incontrollabile.</p>
-            <p></p>
+            <br />
             <p>Piccola possibilità ogni round in combattimento di teletrasportarti casualmente in un luogo vicino.</p>
           </description>
       <leveltext></leveltext>
@@ -860,7 +865,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Dystechnia" DisplayName="Distecnia" BearerDescription="coloro che sono confusi dalla complessità tecnologica" BiomeAdjective="regressivo">
       <description>
             <p>Sei confuso dalla complessità tecnologica.</p>
-            <p></p>
+            <br />
             <p>Sei molto peggio nell'esaminare gli artefatti.</p>
             <p>Non puoi farti identificare gli artefatti perché non ne capisci le spiegazioni.</p>
             <p>Quando fallisci gravemente durante l'esame di un artefatto, questo esplode.</p>
@@ -870,7 +875,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Evil Twin" DisplayName="Gemello Malvagio" BearerDescription="coloro con doppelganger" BiomeEpithet="raduno del sé">
       <description>
             <p>Spinto da un impulso imperscrutabile, una versione parallela di te stesso viaggia attraverso spazio e tempo per distruggerti.</p>
-            <p></p>
+            <br />
             <p>Ogni volta che ti imbarcate in una nuova posizione, c'è una piccola possibilità che il tuo gemello malvagio ti abbia rintracciato lì e tenti di ucciderti.</p>
           </description>
       <leveltext></leveltext>
@@ -878,7 +883,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Narcolepsy" DisplayName="Narcolessia" BearerDescription="i narcolettici" BiomeAdjective="assonnato">
       <description>
             <p>Ti addormenti involontariamente di tanto in tanto.</p>
-            <p></p>
+            <br />
             <p>Piccola possibilità ogni round in combattimento di addormentarsi per 20-29 round.</p>
           </description>
       <leveltext></leveltext>
@@ -886,7 +891,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Psionic Migraines" DisplayName="Emicranie Psioniche" BearerDescription="coloro che soffrono di emicranie psioniche" BiomeAdjective="assordante">
       <description>
             <p>Soffri di potenti emicranie psioniche che rendono la tua testa estremamente sensibile.</p>
-            <p></p>
+            <br />
             <p>Non puoi indossare cappelli o elmetti.</p>
           </description>
       <leveltext></leveltext>
@@ -894,7 +899,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Quantum Jitters" DisplayName="Tremore Quantistico" BearerDescription="coloro che sono quantisticamente incerti" BiomeAdjective="tremante">
       <description>
             <p>I tuoi atti intenzionali a volte incrinano il continuum.</p>
-            <p></p>
+            <br />
             <p>Ogni volta che usi un'abilità attivata, c'è una piccola possibilità che la tua concentrazione vacilli e tu incrina il continuum nella regione locale, causando la comparsa di 1-2 vortici spaziotemporali. Questa possibilità aumenta più a lungo non usi un'abilità attivata.</p>
           </description>
       <leveltext></leveltext>
@@ -902,7 +907,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <mutation Name="Socially Repugnant" DisplayName="Socialmente Ripugnante" BearerDescription="i socialmente ripugnanti" BiomeEpithet="raduno dei reietti">
       <description>
             <p>Gli altri trovano difficile tollerarti in contesti sociali.</p>
-            <p></p>
+            <br />
             <p>-50 reputazione con ogni fazione</p>
           </description>
       <leveltext></leveltext>

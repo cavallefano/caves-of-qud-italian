@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-Caves of Qud - Generated Localizable XML 2.0.212.24
+Caves of Qud - Generated Localizable XML 2.0.212.32
 
 <objects ExcludeFromCorpusGeneration="Key">
 
@@ -379,7 +379,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
     <part Name="Render" DisplayName="turbina {{B|idraulica}}" />
     <part Name="Description" Short="Rotori cromati tagliati alla perfezione sono impilati lungo un albero del generatore, e ampie pale a pinna catturano la spinta del fluido e filano filo elettrico." />
     <tag Name="HeroNameTitleDescriptor" Value="Acquosa,Opulenta,Nutriente,Abbondante,Rinnovatrice" />
-    <tag Name="HeroNameTitleClientele" Value="reti elettriche, pompe" />
+    <tag Name="HeroNameTitleClientele" Value="reti elettriche,pompe" />
   </object>
   <object Name="Hydraulic Press" Load="Merge">
     <part Name="Render" DisplayName="pressa idraulica" />
@@ -610,7 +610,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.24
   </object>
   <object Name="BaseBed" Load="Merge">
     <tag Name="HeroNameTitleDescriptor" Value="Riposante,Morbido,Irregolare,Sodo,Lussuoso,Comodo,Senza-Lenzuola,Senza-Molle" />
-    <tag Name="HeroNameTitleClientele" Value="i Provati, i Stanchi" />
+    <tag Name="HeroNameTitleClientele" Value="i Provati,gli Stanchi" />
     <xtagTextFragments Skin="lenzuola" PoeticFeatures="statura reclinata,superfici morbide,pianura invitante" />
     <tag Name="QuestableVerb" Value="dormi in" />
   </object>
