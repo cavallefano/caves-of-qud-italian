@@ -1489,11 +1489,11 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   </ability>
   <ability Command="CommandPickLoadout">
     <description>
-          <p>Pick your active equipment set and/or manage your equipment sets.</p>
+          <p>Scegli il set di equipaggiamento attivo e/o gestisci i tuoi set di equipaggiamento.</p>
           <br />
-          <p>Equipment sets let you quickly put on multiple pieces of equipment all at once, and switch between sets of equipment quickly.</p>
+          <p>I set di equipaggiamento ti permettono d'indossare in un sol colpo più pezzi di equipaggiamento e di passare in fretta da un set all'altro.</p>
           <br />
-          <p>You can create equipment sets and add equipment to sets on the Equipment Screen.</p>
+          <p>Puoi creare set di equipaggiamento e aggiungervi pezzi dalla schermata Equipaggiamento.</p>
       </description>
   </ability>
 </activatedabilities>

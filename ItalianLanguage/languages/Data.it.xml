@@ -432,46 +432,46 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <tag Name="DisplayCharacter" Value="8" />
   </object>
   <object Name="Data_Asterisk_SpiceVillage" Load="Merge">
-    <tag Name="Postfix" Value="It's engraved with icons dedicated to =spice.entity:sacredThing:the act of procreating=." />
+    <tag Name="Postfix" Value="Vi sono incise icone votive per =spice.entity:sacredThing:l'atto della procreazione=." />
   </object>
   <object Name="Data_Asterisk_Joppa" Load="Merge">
     <tag Name="DisplayName" Value="Joppa" />
-    <tag Name="Postfix" Value="It's carved in relief with watervine crawling along each point." />
+    <tag Name="Postfix" Value="Reca scolpita a rilievo una vigna d'acqua che s'arrampica lungo ciascuna punta." />
   </object>
   <object Name="Data_Asterisk_GritGate" Load="Merge">
     <tag Name="DisplayName" Value="Grit Gate" />
-    <tag Name="Postfix" Value="It's embossed with angular lines meant to evoke schematics and circuitry." />
+    <tag Name="Postfix" Value="Reca a sbalzo linee angolose, intese a evocare schemi e circuiti." />
   </object>
   <object Name="Data_Asterisk_BeyLah" Load="Merge">
     <tag Name="DisplayName" Value="Bey Lah" />
-    <tag Name="Postfix" Value="It's engraved with cervine hoofprints leading from the spokes to the center." />
+    <tag Name="Postfix" Value="Vi sono incise orme di zoccoli cervini che dai raggi conducono al centro." />
   </object>
   <object Name="Data_Asterisk_Kyakukya" Load="Merge">
     <tag Name="DisplayName" Value="Kyakukya" />
-    <tag Name="Postfix" Value="It's etched with tiny mushrooms all over." />
+    <tag Name="Postfix" Value="Minuscoli funghi vi sono incisi in ogni dove." />
   </object>
   <object Name="Data_Asterisk_Ezra" Load="Merge">
     <tag Name="DisplayName" Value="Ezra" />
-    <tag Name="Postfix" Value="It's carved in relief with various types of musa." />
+    <tag Name="Postfix" Value="Reca scolpite a rilievo musa di varie specie." />
   </object>
   <object Name="Data_Asterisk_YdFreehold" Load="Merge">
     <tag Name="DisplayName" Value="Yd Freehold" />
-    <tag Name="Postfix" Value="It's carved in relief with figures of svardym hopping from the spokes toward the hub." />
+    <tag Name="Postfix" Value="Reca scolpite a rilievo figure di svardym che saltellano dai raggi verso il mozzo." />
   </object>
   <object Name="Data_Asterisk_SixDayStilt" Load="Merge">
     <tag Name="DisplayName" Value="Six Day Stilt" />
-    <tag Name="Postfix" Value="It's engraved with a preacher, hand outstretched, on each spoke." />
+    <tag Name="Postfix" Value="Su ciascun raggio è inciso un predicatore dalla mano protesa." />
   </object>
   <object Name="Data_Asterisk_Mopango" Load="Merge">
     <tag Name="DisplayName" Value="mopango" />
-    <tag Name="Postfix" Value="It's embossed with starbursts along each spoke and a circular rondure around the hub." />
+    <tag Name="Postfix" Value="Reca a sbalzo fulgori stellari lungo ciascun raggio e, attorno al mozzo, una rondura circolare." />
   </object>
   <object Name="Data_Asterisk_Pariahs" Load="Merge">
-    <tag Name="DisplayName" Value="pariahs" />
-    <tag Name="Postfix" Value="It's engraved with winding roads, a single lone figure walking them." />
+    <tag Name="DisplayName" Value="paria" />
+    <tag Name="Postfix" Value="Vi sono incise strade tortuose, percorse da un'unica figura solitaria." />
   </object>
   <object Name="Data_Asterisk_Chavvah" Load="Merge">
     <tag Name="DisplayName" Value="Chavvah" />
-    <tag Name="Postfix" Value="It's engraved with crystalline roots entwining each spoke." />
+    <tag Name="Postfix" Value="Vi sono incise radici cristalline che avvinghiano ciascun raggio." />
   </object>
 </objects>

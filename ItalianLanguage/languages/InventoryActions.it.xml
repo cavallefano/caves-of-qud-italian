@@ -545,19 +545,19 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <key>r</key>
   </inventoryAction>
   <inventoryAction Name="LoadoutOn">
-    <display>add to current equipment set</display>
+    <display>aggiungi al set di equipaggiamento attuale</display>
     <key>q</key>
   </inventoryAction>
   <inventoryAction Name="LoadoutOff">
-    <display>remove from current equipment set</display>
+    <display>rimuovi dal set di equipaggiamento attuale</display>
     <key>q</key>
   </inventoryAction>
   <inventoryAction Name="LoadoutCreate">
-    <display>create equipment set</display>
+    <display>crea set di equipaggiamento</display>
     <key>q</key>
   </inventoryAction>
   <inventoryAction Name="UnequipSwap">
-    <display>swap out</display>
+    <display>sostituisci</display>
     <key>s</key>
   </inventoryAction>
   <inventoryAction Name="CommandTakeObject">
@@ -808,13 +808,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <key>M</key>
   </inventoryAction>
   <inventoryAction Name="ToggleAllowAutogetStart">
-    <display>start autogetting</display>
-    <preferToHighlight>start</preferToHighlight>
+    <display>consenti raccolta automatica</display>
+    <preferToHighlight>consenti</preferToHighlight>
     <key>S</key>
   </inventoryAction>
   <inventoryAction Name="ToggleAllowAutogetStop">
-    <display>stop autogetting</display>
-    <preferToHighlight>stop</preferToHighlight>
+    <display>sospendi raccolta automatica</display>
+    <preferToHighlight>sospendi</preferToHighlight>
     <key>S</key>
   </inventoryAction>
 </inventoryActions>

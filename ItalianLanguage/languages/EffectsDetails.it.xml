@@ -86,52 +86,52 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <p>Creerà presto un clone.</p>
     </template>
   <template ID="Effect.Burning.Details">
-        <p><stat Name="BurningDamage" /> damage per turn.</p>
+        <p>Danni per turno: <stat Name="BurningDamage" />.</p>
     </template>
   <template ID="Effect.Burrowed.Details">
         <p>Viaggia sottoterra.</p>
     </template>
   <template ID="Effect.CoatedInPlasma.Details">
-        <p>-100 Heat Resistance</p>
-        <p>-100 Cold Resistance</p>
-        <p>-100 Electric Resistance</p>
-        <p>Temperature does not passively return to ambient temperature</p>
-        <p>Patting or rolling firefighting actions are 25% as effective</p>
-        <p>Removes liquid coatings</p>
+        <p>-100 Resistenza al Calore</p>
+        <p>-100 Resistenza al Freddo</p>
+        <p>-100 Resistenza Elettrica</p>
+        <p>La temperatura non torna spontaneamente a quella dell'ambiente</p>
+        <p>Soffocare le fiamme battendole o rotolandosi ha solo il 25% dell'efficacia</p>
+        <p>Rimuove i rivestimenti di liquido</p>
     </template>
   <template ID="Effect.Confused.Details">
-        <p>Acts semi-randomly.</p>
+        <p>Agisce in modo semi-casuale.</p>
         <p><stat Name="DVChange" Filters="signed" /> DV</p>
         <p><stat Name="MAChange" Filters="signed" /> MA</p>
         <switch Name="MentalChange">
             <case Value="0" />
             <default>
-                <p><stat Name="MentalChange" Filters="signed" /> to all mental attributes</p>
+                <p><stat Name="MentalChange" Filters="signed" /> a tutti gli attributi mentali</p>
             </default>
         </switch>
     </template>
   <template ID="Effect.ContainedAcidEating.Details">
         <switch Name="HasValidVolume">
             <case Value="true">
-                <p>Dissolving from acid.</p>
-                <p>Taking <stat Name="MinDamage" />-<stat Name="MaxDamage" /> damage per turn.</p>
+                <p>Dissoluzione nell'acido in corso.</p>
+                <p>Danni per turno: <stat Name="MinDamage" />-<stat Name="MaxDamage" />.</p>
             </case>
-            <default><p>No damage.</p></default>
+            <default><p>Nessun danno.</p></default>
         </switch>
     </template>
   <template ID="Effect.CorpseTethered.Details">
-        <p>Currently occupying a tile safe from the tolling teleportation of the Bell of Rest.</p>
+        <p>Occupa al momento una casella al riparo dal teletrasporto che accompagna i rintocchi della Campana del Riposo.</p>
     </template>
   <template ID="Effect.Crackling.Details">
-        <p>Electromagnetically unstable.</p>
+        <p>Instabilità elettromagnetica.</p>
     </template>
   <template ID="Effect.Dashing.Details">
-        <p>Dashes to the nearest obstacle when moving in a direction.</p>
+        <p>Quando si muove in una direzione, scatta fino all'ostacolo più vicino.</p>
     </template>
   <template ID="Effect.Dazed.Details">
-        <p>-4 Agility</p>
-        <p>-4 Intelligence</p>
-        <p>-10 Move Speed</p>
+        <p>-4 Agilità</p>
+        <p>-4 Intelligenza</p>
+        <p>-10 Velocità di movimento</p>
     </template>
   <template ID="Effect.Disguised.Details">
         <switch Name="Appearance">
@@ -144,122 +144,122 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <p><stat Name="MAChange" Filters="signed" /> MA</p>
     </template>
   <template ID="Effect.Distracted.Details">
-        <p>Has a decoy object as <gametext>=subject.its=</gametext> target.</p>
+        <p>Ha per bersaglio <gametext>un oggetto esca</gametext>.</p>
     </template>
   <template ID="Effect.Dominated.Details">
-        <p>Under someone else's control.</p>
+        <p>Sotto il controllo altrui.</p>
     </template>
   <template ID="Effect.Dominating.Details">
-        <p>This creature is unresponsive.</p>
-        <p>DV set to 0.</p>
+        <p>Questa creatura non reagisce.</p>
+        <p>DV ridotto a 0.</p>
     </template>
   <template ID="Effect.Ecstatic.Details">
-        <p>+10 Quickness</p>
+        <p>+10 Rapidità</p>
     </template>
   <template ID="Effect.ElectromagneticPulsed.Details">
-        <p>Deactivated (if robotic).</p>
-        <p>Can't be activated (if artifact).</p>
+        <p>Disattivazione (per i robot).</p>
+        <p>Attivazione impossibile (per gli artefatti).</p>
     </template>
   <template ID="Effect.Emboldened.Details">
         <p><stat Name="Bonus" Filters="signed" /> <gametext>=stat.title=</gametext></p>
     </template>
   <template ID="Effect.EmptyTheClips.Details">
-        <p>Fires pistols twice as quickly.</p>
+        <p>Spara con le pistole al doppio della rapidità.</p>
     </template>
   <template ID="Effect.Exhausted.Details">
-        <p>Can't take actions.</p>
+        <p>Non può compiere alcuna azione.</p>
     </template>
   <template ID="Effect.Famished.Details">
         <switch Name="IsWilted">
             <case Value="true">
-                <p>-5 Quickness</p>
-                <p>-10% to natural healing rate</p>
+                <p>-5 Rapidità</p>
+                <p>-10% al tasso di guarigione naturale</p>
             </case>
-            <default><p>-10 Quickness</p></default>
+            <default><p>-10 Rapidità</p></default>
         </switch>
     </template>
   <template ID="Effect.Flagging.Details">
-        <p>Will fall asleep soon.</p>
+        <p>Presto cederà al sonno.</p>
     </template>
   <template ID="Effect.Flying.Details">
-        <p>Can't be attacked in melee by non-flying creatures.</p>
-        <p>Isn't affected by terrain.</p>
+        <p>Fuori dalla portata degli attacchi in mischia delle creature non volanti.</p>
+        <p>Il terreno non ha alcun effetto.</p>
     </template>
   <template ID="Effect.Frenzied.Details">
         <switch Name="QuicknessBonus">
             <case Value="0" />
-            <default><p><stat Name="QuicknessBonus" Filters="signed" /> Quickness</p></default>
+            <default><p><stat Name="QuicknessBonus" Filters="signed" /> Rapidità</p></default>
         </switch>
-        <p>More likely to attack things.</p>
+        <p>Maggiore propensione ad attaccare.</p>
         <switch Name="PreferBleedingTarget">
-            <case Value="true"><p>Will prefer to attack creatures who are bleeding.</p></case>
+            <case Value="true"><p>Preferirà attaccare le creature sanguinanti.</p></case>
             <default />
         </switch>
         <switch Name="BerserkOnDealDamage">
-            <case Value="true"><p>Will go berserk the next time <gametext>=subject.they= =subject.verb:deal=</gametext> damage in combat.</p></case>
+            <case Value="true"><p>Andrà in berserk <gametext>la prossima volta che infliggerà</gametext> danni in combattimento.</p></case>
             <default />
         </switch>
     </template>
   <template ID="Effect.Frozen.Details">
-        <p>Can't take physical actions.</p>
+        <p>Non può compiere azioni fisiche.</p>
     </template>
   <template ID="Effect.FungalSporeInfection.Details">
-        <p>Skin flakes and itches. Is something growing there?</p>
+        <p>La pelle si squama e prude. Che qualcosa vi stia germogliando?</p>
     </template>
   <template ID="Effect.FungalVisionary.Details">
-        <p>-60 Quickness</p>
-        <p>Can see into dimensions half a step over.</p>
+        <p>-60 Rapidità</p>
+        <p>Può scrutare in dimensioni sfasate di mezzo passo.</p>
     </template>
   <template ID="Effect.GeometricHeal.Details">
-        <p>Recovering <stat Name="TotalHeal" /> hit points over <stat Name="Duration" Unit="turn" />.</p>
+        <p>Punti vita in recupero: <stat Name="TotalHeal" />, nell'arco di <stat Name="Duration" Unit="turno" />.</p>
     </template>
   <template ID="Effect.Glotrot.Details">
         <switch Name="TongueRotting">
             <case Value="true">
-                <p>Tongue is rotting away.</p>
-                <p>Starts bleeding when eating or drinking.</p>
+                <p>La lingua sta marcendo.</p>
+                <p>Prende a sanguinare mangiando o bevendo.</p>
             </case>
             <default>
-                <p>Tongue has rotted away.</p>
-                <p>Can't speak.</p>
+                <p>La lingua è marcita del tutto.</p>
+                <p>Non può parlare.</p>
             </default>
         </switch>
     </template>
   <template ID="Effect.GlotrotOnset.Details">
-        <p>Throat is sore and tongue is swollen.</p>
+        <p>La gola brucia e la lingua è gonfia.</p>
     </template>
   <template ID="Effect.Greased.Details">
-        <p>Can walk over webs without getting stuck.</p>
+        <p>Cammina sulle ragnatele senza che queste ne arrestino il passo.</p>
     </template>
   <template ID="Effect.Hampered.Details">
-        <p><stat Name="MoveSpeedChange" Filters="signed" /> move speed for wielding a heavy weapon.</p>
+        <p><stat Name="MoveSpeedChange" Filters="signed" /> Velocità di movimento per l'arma pesante impugnata.</p>
     </template>
   <template ID="Effect.Healing.Details">
-        <p>5% HP healed per turn.</p>
-        <p>Stops healing if another action is taken or damage is taken.</p>
+        <p>Guarigione del 5% dei punti vita per turno.</p>
+        <p>La guarigione cessa se si compie un'altra azione o si subiscono danni.</p>
     </template>
   <template ID="Effect.Hobbled.Details">
-        <p>-50% Move Speed</p>
+        <p>-50% Velocità di movimento</p>
     </template>
   <template ID="Effect.Hooked.Details">
-        <p>Is being dragged.</p>
-        <p>Can't move without breaking free first.</p>
+        <p>Preda di un uncino che trascina.</p>
+        <p>Non può muoversi senza prima liberarsi.</p>
     </template>
   <template ID="Effect.Ill.Details">
-        <p>Doesn't heal hit points naturally.</p>
-        <p>External healing is only half as effective.</p>
+        <p>Nessuna rigenerazione naturale dei punti vita.</p>
+        <p>Le cure esterne hanno solo metà dell'efficacia.</p>
     </template>
   <template ID="Effect.Immobilized.Details">
-        <p>Can't move or stand up.</p>
+        <p>Non può muoversi né rialzarsi.</p>
     </template>
   <template ID="Effect.Incommunicado.Details">
-        <p>Doesn't know how to rejoin leader.</p>
+        <p>Non sa come ricongiungersi al proprio capo.</p>
     </template>
   <template ID="Effect.Inspired.Details">
-        <p>The next time you cook a meal by choosing ingredients, you get a choice of three dynamically-generated effects to apply. You create a recipe for the chosen effect.</p>
+        <p>La prossima volta che cucini un pasto scegliendo gli ingredienti, potrai scegliere fra tre effetti generati dinamicamente da applicare. Creerai una ricetta per l'effetto prescelto.</p>
     </template>
   <template ID="Effect.Interdicted.Details">
-        <p>-10 Move Speed</p>
+        <p>-10 Velocità di movimento</p>
     </template>
   <template ID="Effect.IrisdualCallow.Details">
         <switch Name="AVShift">
@@ -296,13 +296,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         </switch>
     </template>
   <template ID="Effect.Ironshank.Details">
-        <p>Leg bones are fusing at the joints.</p>
-        <p><stat Name="MoveSpeedChange" Filters="signed" /> Move Speed</p>
+        <p>Le ossa delle gambe si stanno saldando alle giunture.</p>
+        <p><stat Name="MoveSpeedChange" Filters="signed" /> Velocità di movimento</p>
         <p><stat Name="AVChange" Filters="signed" /> AV</p>
-        <p>Will continue to lose Move Speed and gain AV until Move Speed penalty reaches -80.</p>
+        <p>Continuerà a perdere Velocità di movimento e ad acquisire AV finché la penalità alla Velocità di movimento non raggiungerà -80.</p>
     </template>
   <template ID="Effect.IronshankOnset.Details">
-        <p>Legs ache at the joints.</p>
+        <p>Le gambe dolgono alle giunture.</p>
     </template>
   <template ID="Effect.Lovesick.Details">
         <p>-6 Intelligenza</p>
@@ -317,10 +317,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <p>Assumendo la forma di un'altra creatura.</p>
     </template>
   <template ID="Effect.Monochrome.Details">
-        <p>Sees shades of only a single color.</p>
+        <p>Vede soltanto le sfumature di un unico colore.</p>
     </template>
   <template ID="Effect.MonochromeOnset.Details">
-        <p>Vision is blurred.</p>
+        <p>La vista è annebbiata.</p>
     </template>
   <template ID="Effect.Phased.Details">
         <p>Non può interagire fisicamente con creature e oggetti a meno che non siano anch'essi sfasati.</p>
