@@ -9,7 +9,7 @@
   <string Context="Redeem Code" ID="Reloading configuration...">Ricaricamento della configurazione...</string>
   <string Context="Redeem Code" ID="Your new pet is ready to love.">Il tuo nuovo animale è pronto ad amarti.</string>
   <string Context="Redeem Code" ID="The pet finished downloading!">Il download dell'animale è completato!</string>
-  <string Context="Ability bar, skill cooldown update" ID=" [=turns.things:turn=]" Value="[=turns= turni]"/>
+  <string Context="Ability bar, skill cooldown update" ID=" [=turns.things:turn=]" Value=" [=turns= turni]"/>
   <string Context="GameManager - Restart status bar" ID="Restarting application...">Riavvio dell'applicazione...</string>
   <string Context="Tutorial BattleRemains inventory nudge" ID="You should view the tooltip before equipping the axe.">Dovresti visualizzare il tooltip prima di equipaggiare l'ascia.</string>
   <string Context="Tutorial BattleRemains odd event" ID="Huh, you somehow destroyed the battle axe. Let's move on.">Beh, hai distrutto in qualche modo l'ascia da battaglia. Andiamo avanti.</string>
@@ -376,8 +376,8 @@
   <string Context="JournalLine category no expander" ID="=category=">=category=</string>
   <string Context="Recipe UI Name Favorite" ID="=glyph:FavHeart= =recipe.name=">=glyph:FavHeart= =recipe.name=</string>
   <string Context="Recipe UI Name" ID="=recipe.name=">=recipe.name=</string>
-  <string Context="JournalLine Recipe Effects Description" ID="=recipe.ingredients=&#10;=recipe.effects= &#10; &#10;" Value="=recipe.ingredients=&#10;=recipe.effects="/>
-  <string Context="JournalLine Recipe Effects Description" ID="=recipe.ingredients=&#10; &#10; &#10;" Value="=recipe.ingredients="/>
+  <string Context="JournalLine Recipe Effects Description" ID="=recipe.ingredients=&#10;=recipe.effects= &#10; &#10;" Value="=recipe.ingredients=&#xA;=recipe.effects= &#xA; &#xA;"/>
+  <string Context="JournalLine Recipe Effects Description" ID="=recipe.ingredients=&#10; &#10; &#10;" Value="=recipe.ingredients=&#xA; &#xA; &#xA;"/>
   <string Context="JournalLine MapNote" ID="=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=">=tracked.checkbox.basic= {{=tradeablecolor=|$}} =journaltext=</string>
   <string Context="JournalLine SultanNote" ID="{{=tradeablecolor=|$}} {{w|[tomb engraving] =journaltext=}}">{{=tradeablecolor=|$}} {{w|[iscrizione tombale] =journaltext=}}</string>
   <string Context="JournalLine StandardNote" ID="{{=tradeablecolor=|$}} =journaltext=">{{=tradeablecolor=|$}} =journaltext=</string>
@@ -396,7 +396,7 @@
   <string Context="JournalStatusScreen Recipe Favorite" ID="Add to favorites">Add to favorites</string>
   <string Context="JournalStatusScreen Recipe Rename" ID="Rename recipe">Rename recipe</string>
   <string Context="JournalStatusScreen Recipe Forget" ID="Forget recipe">Forget recipe</string>
-  <string Context="JournslStatusScreen no entries text" ID=" No entries found." Value="Nessuna voce trovata."/>
+  <string Context="JournslStatusScreen no entries text" ID=" No entries found." Value=" Nessuna voce trovata."/>
   <string Context="JournalStatusScreen CMD_INSERT Button Add" ID="Add">Aggiungi</string>
   <string Context="JournalStatusScreen CMD_FORGET Button Forget" ID="Forget">Forget</string>
   <string Context="JournalStatusScreen CMD_RENAME Button Rename" ID="Rename">Rename</string>
@@ -428,7 +428,7 @@
   <string Context="Skill UI Skill Cost Too High" ID=":: {{R|=skill.cost=}} SP ::">:: {{R|=skill.cost=}} PA ::</string>
   <string Context="Skill UI Power Cost OK" ID=":: {{C|=power.cost=}} SP ::">:: {{C|=power.cost=}} PA ::</string>
   <string Context="Skill UI Power Cost Too High" ID=":: {{R|=power.cost=}} SP ::">:: {{R|=power.cost=}} PA ::</string>
-  <string Context="Skill UI Either Stat Separator" ID=" or " Value="or"/>
+  <string Context="Skill UI Either Stat Separator" ID=" or " Value=" or "/>
   <string Context="Skill UI No Requirements" ID="{{K|[none]}}">{{K|[nessuno]}}</string>
   <string Context="Skill UI Requirement Met" ID="{{G|[=requisite.name=]}}">{{G|[=requisite.name=]}}</string>
   <string Context="Skill UI Requirement Not Met" ID="{{R|[=requisite.name=]}}">{{R|[=requisite.name=]}}</string>
@@ -577,7 +577,7 @@
   <string Context="QudHistoryHelpers GenerateLocationName" ID="=seed|wordRoot|capitalize=platz">=seed|wordRoot|capitalize=platz</string>
   <string Context="QudHistoryHelpers GenerateLocationName" ID="=seed|randomMeaningfulWord|capitalize= City">=seed|randomMeaningfulWord|capitalize= Città</string>
   <string Context="QudHistoryHelpers default Cognomen" ID="the Untitled">il Senza Titolo</string>
-  <string Context="QudHistoryHelpers ListAllCognomen single" ID=" =cognomen=" Value="=cognomen="/>
+  <string Context="QudHistoryHelpers ListAllCognomen single" ID=" =cognomen=" Value=" =cognomen="/>
   <string Context="QudHistoryHelpers ListAllCognomen" ID=", =cognomen.commaList=,">, =cognomen.commaList=,</string>
   <string Context="QudHistoryHelpers GetMaskName" ID="Kesil Face">Faccia di Kesil</string>
   <string Context="QudHistoryHelpers GetMaskName" ID="Shemesh Face">Faccia di Shemesh</string>
@@ -894,15 +894,15 @@
   <string Context="History Worships profaneThing" ID="=spice:commonPhrases.profanity.!random= toward =subject.refname:Worship:long:withTitles|strip=">=spice:commonPhrases.profanity.!random= verso =subject.refname:Worship:long:withTitles|strip=</string>
   <string Context="History Worships Gospel" ID="The villagers of =spice.entity:name= laid offerings at the feet of =subject.refname:Worship:long:withTitles|strip= in exchange for =spice:commonPhrases.wisdom.!random= about =sacredThing=.|=id=">Gli abitanti di =spice.entity:name= deposero offerte ai piedi di =subject.refname:Worship:long:withTitles|strip= in cambio di =spice:commonPhrases.wisdom.!random= su =sacredThing=.|=id=</string>
   <string Context="History Worships itemAdjectiveRoots" ID="=subject.refname:Worship|strip=">=subject.refname:Worship|strip=</string>
-  <string Context="MakeCommaList Default Separator" ID=", " Value=","/>
-  <string Context="MakeCommaList Alternate Separator" ID="; " Value=";"/>
-  <string Context="MakeAndList Default two-word join" ID=" and " Value="e"/>
-  <string Context="MakeAndList Default Separator" ID=", " Value=","/>
-  <string Context="MakeAndList Alternate Separator" ID="; " Value=";"/>
-  <string Context="MakeAndList NoSerialComma Separator" ID=" " Value=""/>
+  <string Context="MakeCommaList Default Separator" ID=", " Value=", "/>
+  <string Context="MakeCommaList Alternate Separator" ID="; " Value="; "/>
+  <string Context="MakeAndList Default two-word join" ID=" and " Value=" e "/>
+  <string Context="MakeAndList Default Separator" ID=", " Value=", "/>
+  <string Context="MakeAndList Alternate Separator" ID="; " Value="; "/>
+  <string Context="MakeAndList NoSerialComma Separator" ID=" " Value=" "/>
   <string Context="MakeAndList Final And" ID="and">e</string>
   <string Context="MakeOrList Default two-word join" ID=" or " Value=" or " />
-  <string Context="MakeOrList Default Separator" ID=", " Value="," />
+  <string Context="MakeOrList Default Separator" ID=", " Value=", " />
   <string Context="MakeOrList Alternate Separator" ID="; " Value="; " />
   <string Context="MakeOrList NoSerialComma Separator" ID=" " Value=" " />
   <string Context="MakeOrList Final Or" ID="or">or</string>
@@ -1044,11 +1044,11 @@
   <string Context="Chargen CustomizeCharacter Option random" ID="&lt;random&gt;">&lt;casuale&gt;</string>
   <string Context="Chargen CustomizeCharacter Option none" ID="&lt;none&gt;">&lt;nessuno&gt;</string>
   <string Context="Chargen CustomizeCharacter Option create new" ID="&lt;create new&gt;">&lt;crea nuovo&gt;</string>
-  <string Context="Chargen CustomizeCharacter PrefixMenuOption Name" ID="Name: " Value="Nome:"/>
-  <string Context="Chargen CustomizeCharacter PrefixMenuOption Gender" ID="Gender: " Value="Genere:"/>
-  <string Context="Chargen CustomizeCharacter PrefixMenuOption PronounSet" ID="Pronoun Set: " Value="Pronomi:"/>
-  <string Context="Chargen CustomizeCharacter PrefixMenuOption Pet" ID="Pet: " Value="Animale:"/>
-  <string Context="Chargen CustomizeCharacter PrefixMenuOption" ID="World Seed: " Value="World Seed:"/>
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Name" ID="Name: " Value="Nome: "/>
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Gender" ID="Gender: " Value="Genere: "/>
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption PronounSet" ID="Pronoun Set: " Value="Pronomi: "/>
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption Pet" ID="Pet: " Value="Animale: "/>
+  <string Context="Chargen CustomizeCharacter PrefixMenuOption" ID="World Seed: " Value="World Seed: "/>
   <string Context="Chargen CustomizeCharacter Popup Name" ID="Enter name:">Inserisci nome:</string>
   <string Context="Chargen Popup Input Seed Title" ID="Enter world seed:">Inserisci seme del mondo:</string>
   <string Context="Chargen CustomizeCharacter Gender Popup" ID="Choose Gender">Scegli Genere</string>
@@ -1101,7 +1101,7 @@
   <string Context="Chargen Subtype Breadcrumb" ID="=subtypeSingularTitle|capitalize=">=subtypeSingularTitle|capitalize=</string>
   <string Context="Chargen Attribute Selection Modifier Text" ID="[=modifier=]">[=modifier=]</string>
   <string Context="Chargen Attribute Selection Title" ID="[=apToRaise=pts]">[=apToRaise=pts]</string>
-  <string Context="GameMain quest step error" ID="Error finishing quest step " Value="Error finishing quest step"/>
+  <string Context="GameMain quest step error" ID="Error finishing quest step " Value="Error finishing quest step "/>
   <string Context="GameMain default death reason" ID="You quit.">Partita abbandonata.</string>
   <string Context="GameMain NoSavedGame" ID="No saved game exists.">Nessun salvataggio trovato.</string>
   <string Context="GameMain Loading Game message" ID="Loading game">Caricamento partita</string>
@@ -1242,7 +1242,7 @@
   <string Context="Genotype Chargen Info" ID="=glyph:ChargenBullet= =extraInfo=">=glyph:ChargenBullet= =extraInfo=</string>
   <string Context="Chargen Subtype Save Bonus Info Item" ID="=glyph:ChargenBullet= =saveDescription=">=glyph:ChargenBullet= =saveDescription=</string>
   <string Context="Chargen Subtype Skill Info Item" ID="=glyph:ChargenBullet= =skill.name=">=glyph:ChargenBullet= =skill.name=</string>
-  <string Context="Chargen Subtype Attached Power Info Item" ID="  =glyph:ChargenBullet= =power.name=" Value="=glyph:ChargenBullet= =power.name="/>
+  <string Context="Chargen Subtype Attached Power Info Item" ID="  =glyph:ChargenBullet= =power.name=" Value="  =glyph:ChargenBullet= =power.name="/>
   <string Context="Chargen Subtype Attached Power Info Item" ID="=glyph:ChargenBullet= =power.disambiguated=">=glyph:ChargenBullet= =power.disambiguated=</string>
   <string Context="Chargen Subtype Builder Info Item" ID="=glyph:ChargenBullet= =builderInfo=">=glyph:ChargenBullet= =builderInfo=</string>
   <string Context="Chargen Subtype Faction Info Item" ID="=glyph:ChargenBullet= =reputation.signed= reputation with =faction.formattedName=">=glyph:ChargenBullet= =reputation.signed= reputazione con =faction.formattedName=</string>
@@ -1270,7 +1270,7 @@
   <string Context="CommonUIStrings MenuOption Unbind" ID="Unbind">Unbind</string>
   <string Context="CommonUIStrings MenuOption BindKey" ID="Bind Key">Bind Key</string>
   <string Context="CommonUIStrings MenuOption UnbindKey" ID="Unbind Key">Unbind Key</string>
-  <string Context="XRLUITradeUI Trade Sides Drams" ID=" {{C|=total1:0.???=}} drams &lt;-&gt; {{C|=total2:0.???=}} drams ── {{W|$=freeDrams=}} " Value="{{C|=total1:0.???=}} sorsi &lt;-&gt; {{C|=total2:0.???=}} sorsi ── {{W|$=freeDrams=}}"/>
+  <string Context="XRLUITradeUI Trade Sides Drams" ID=" {{C|=total1:0.???=}} drams &lt;-&gt; {{C|=total2:0.???=}} drams ── {{W|$=freeDrams=}} " Value=" {{C|=total1:0.???=}} sorsi &lt;-&gt; {{C|=total2:0.???=}} sorsi ── {{W|$=freeDrams=}} "/>
   <string Context="XRLUITradeUI Trade" ID="trade">scambia</string>
   <string Context="XRLUITradeUI Transfer" ID="transfer">trasferisci</string>
   <string Context="XRLUITradeUI No Inventory" ID="=trader.The.name|strip= cannot carry things.">=trader.The.name|strip= non può trasportare oggetti</string>
@@ -1285,7 +1285,7 @@
   <string Context="TradeUI Name of target inventory - Trader's Inventory" ID="[ =subject.the.name's:withTitles|color:W= inventory ]">[ inventario di =subject.the.name's:withTitles|color:W= ]</string>
   <string Context="TradeUI Name of target inventory - non-living container etc" ID="[ =subject.shortname|color:W= ]">[ =subject.shortname|color:W= ]</string>
   <string Context="TradeUI ConsoleUI number selected (gets a color code added to it)" ID="=number=">=number=</string>
-  <string Context="XRLUITradeUI Owned" ID=" {{G|[owned by you]}}" Value="{{G|[di tua proprietà]}}"/>
+  <string Context="XRLUITradeUI Owned" ID=" {{G|[owned by you]}}" Value=" {{G|[di tua proprietà]}}"/>
   <string Context="TradeUI ConsoleUI SelectedItemInfo LeftPrice" ID="{{=color=|$}}{{C|=price=}}">{{=color=|$}}{{C|=price=}}</string>
   <string Context="TradeUI ConsoleUI SelectedItemInfo Weight and Price" ID="{{K|=weight=#}} {{=color=|$}}{{C|=price=}}">{{K|=weight=#}} {{=color=|$}}{{C|=price=}}</string>
   <string Context="TradeUI ConsoleUI WeightOnly" ID="=weight=#">=weight=#</string>
@@ -1298,10 +1298,10 @@
   <string Context="TradeUI ConsoleUI 0-9 Pick" ID="[{{W|0-9}} Pick]">[{{W|0-9}} Scegli]</string>
   <string Context="XRLUITradeUI Transfer" ID="[{{W|=commandKey:CmdTradeOffer=}} Transfer]">[{{W|=commandKey:CmdTradeOffer=}} Trasferisci]</string>
   <string Context="XRLUITradeUI Actions" ID="[{{W|=commandKey:CmdVendorActions=}} Actions]">[{{W|=commandKey:CmdVendorActions=}} Azioni]</string>
-  <string Context="XRLUITradeUI Left Drams Value" ID=" {{C|=total:0.???=}} drams " Value="{{C|=total:0.???=}} sorsi"/>
-  <string Context="Console Trade UI Total" ID=" {{C|=total:0.???=}} drams" Value="{{C|=total:0.???=}} sorsi"/>
-  <string Context="Console Trade UI Free Drams" ID=" {{W|$=freeDrams=}} " Value="{{W|$=freeDrams=}}"/>
-  <string Context="XRLUITradeUI Lbs" ID=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} " Value="{{=color=|=effectiveWeight=/=maxWeight= lbs.}}"/>
+  <string Context="XRLUITradeUI Left Drams Value" ID=" {{C|=total:0.???=}} drams " Value=" {{C|=total:0.???=}} sorsi "/>
+  <string Context="Console Trade UI Total" ID=" {{C|=total:0.???=}} drams" Value=" {{C|=total:0.???=}} sorsi"/>
+  <string Context="Console Trade UI Free Drams" ID=" {{W|$=freeDrams=}} " Value=" {{W|$=freeDrams=}} "/>
+  <string Context="XRLUITradeUI Lbs" ID=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} " Value=" {{=color=|=effectiveWeight=/=maxWeight= lbs.}} "/>
   <string Context="XRLUITradeUI Cant Repair" ID="=trader.T= =trader.verb:do= not have the skill to repair items.">=trader.T= non =trader.verb:ha= le competenze per riparare oggetti.</string>
   <string Context="XRLUITradeUI Cant Recharge" ID="=trader.T= =trader.verb:do= not have the skill to recharge items.">=trader.T= non =trader.verb:ha= le competenze per ricaricare oggetti.</string>
   <string Context="XRLUITradeUI TryRemove" ID="Trade could not be completed, =subject.the.name|strip= couldn't drop object: =object.name=">Scambio non completato: =subject.the.name|strip= non riusciva a depositare: =object.name=</string>
@@ -1377,7 +1377,7 @@
   <string Context="Quest UI Step Finished" ID="=glyph:Check= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Check= {{white|=step.optional.if:Opzionale|colonAfter|spaceAfter==step.name=}}</string>
   <string Context="Quest UI Step Open" ID="=glyph:Bullet= {{white|=step.optional.if:Optional|colonAfter|spaceAfter==step.name=}}">=glyph:Bullet= {{white|=step.optional.if:Opzionale|colonAfter|spaceAfter==step.name=}}</string>
   <string Context="Quest UI Quest Bonus Reward Line" ID="Bonus reward for completing this quest by level &amp;C=level=&amp;y.">Ricompensa bonus per completare questa missione entro il livello &amp;C=level=&amp;y.</string>
-  <string Context="Quest UI Quest Cancel Line" ID=" =commandKeyConsole:Cancel= to exit " Value="=commandKeyConsole:Cancel= per uscire"/>
+  <string Context="Quest UI Quest Cancel Line" ID=" =commandKeyConsole:Cancel= to exit " Value=" =commandKeyConsole:Cancel= per uscire "/>
   <string Context="Skill UI Has Power Has SP" ID="{{W|=skill.name=}} [{{C|=skill.cost=}}sp]">{{W|=skill.name=}} [{{C|=skill.cost=}}pa]</string>
   <string Context="Skill UI Has Power Lacks SP" ID="{{W|=skill.name=}} [{{R|=skill.cost=}}sp]">{{W|=skill.name=}} [{{R|=skill.cost=}}pa]</string>
   <string Context="Skill UI Lacks Power Has SP" ID="{{w|=skill.name=}} [{{C|=skill.cost=}}sp]">{{w|=skill.name=}} [{{C|=skill.cost=}}pa]</string>
@@ -1396,21 +1396,21 @@
   <string Context="Skill UI Modding Error No Implementation Popup" ID="No implementation for =classname=">Nessuna implementazione per =classname=</string>
   <string Context="Skill UI Confirm Purchase Popup" ID="Are you sure you want to buy =name= for {{C|=cost=}} sp?">Confermi di voler acquistare =name= per {{C|=cost=}} pa?</string>
   <string Context="Skill UI Console Title" ID="[ {{W|Buy Skills}} - {{C|=sp=}}sp remaining ]">[ {{W|Acquista Abilità}} - {{C|=sp=}}pa rimanenti ]</string>
-  <string Context="Skill UI Console Commands" ID=" {{W|=commandKeyConsole:Cancel=}} to exit " Value="{{W|=commandKeyConsole:Cancel=}} per uscire"/>
-  <string Context="Skill UI Console Expanded" ID="[-] " Value="[-]"/>
-  <string Context="Skill UI Console Collapsed" ID="[+] " Value="[+]"/>
+  <string Context="Skill UI Console Commands" ID=" {{W|=commandKeyConsole:Cancel=}} to exit " Value=" {{W|=commandKeyConsole:Cancel=}} per uscire "/>
+  <string Context="Skill UI Console Expanded" ID="[-] " Value="[-] "/>
+  <string Context="Skill UI Console Collapsed" ID="[+] " Value="[+] "/>
   <string Context="Skill UI Console Prereq Ok" ID="Ex: {{G|=name=}}">Ex: {{G|=name=}}</string>
   <string Context="Skill UI Console Prereq Fail" ID="Ex: {{R|=name=}}">Ex: {{R|=name=}}</string>
   <string Context="Skill UI Console Exclusion Ok" ID="Ex: {{g|=name=}}">Ex: {{g|=name=}}</string>
   <string Context="Skill UI Console Exclusion Fail" ID="Ex: {{R|=name=}}">Ex: {{R|=name=}}</string>
-  <string Context="Skill UI Console List Element" ID=" - =elements.join=" Value="- =elements.join="/>
+  <string Context="Skill UI Console List Element" ID=" - =elements.join=" Value=" - =elements.join="/>
   <string Context="Skill UI Console Cursor" ID="{{Y|&gt;}}">{{Y|&gt;}}</string>
   <string Context="Skill UI Console Keybinds" ID="[=commandKeyShort:CmdMoveN=-Up =commandKeyShort:CmdMoveS=-Down =commandKeyShort:CmdMoveW=-Collapse =commandKeyShort:CmdMoveE=-Expand =commandKeyShort:Accept=-Buy]">[=commandKeyShort:CmdMoveN=-Su =commandKeyShort:CmdMoveS=-Giù =commandKeyShort:CmdMoveW=-Comprimi =commandKeyShort:CmdMoveE=-Espandi =commandKeyShort:Accept=-Acquista]</string>
   <string Context="Skill UI Console More" ID="{{W|&lt;More...&gt;}}">{{W|&lt;Altro...&gt;}}</string>
   <string Context="Console UI WorldCreationProgress Title" ID="[ Creating World ]">[ Creazione del Mondo ]</string>
   <string Context="Console UI WorldCreationProgress Step Complete" ID="{{G|Complete!}}">{{G|Completo!}}</string>
   <string Context="Message Log Popup Window Title" ID="Message Log">Log Messaggi</string>
-  <string Context="UI.Books nav shortcuts" ID=" [=navLeft=]-Previous Page [=navRight=]-Next Page [=commandKey:Cancel=]-Exit " Value=" [=navLeft=]-Pagina Prec. [=navRight=]-Pagina Succ. [=commandKey:Cancel=]-Esci"/>
+  <string Context="UI.Books nav shortcuts" ID=" [=navLeft=]-Previous Page [=navRight=]-Next Page [=commandKey:Cancel=]-Exit " Value=" [=navLeft=]-Pagina Prec. [=navRight=]-Pagina Succ. [=commandKey:Cancel=]-Esci "/>
   <string Context="UI.Books static book title" ID="[ {{Y|=title=}} ]">[ {{Y|=title=}} ]</string>
   <string Context="UI.Books static book page" ID="[ Page {{C|=page=}} of {{C|=pagecount=}} ]">[ Pagina {{C|=page=}} di {{C|=pagecount=}} ]</string>
   <string Context="UI.Books dynamic book title" ID="[ {{Y|=title=}} ]">[ {{Y|=title=}} ]</string>
@@ -1444,7 +1444,7 @@
   <string Context="Popup ConsoleUI ShowYesNoCancel NoFormatting" ID="[Yes] [No] [ESC-Cancel]">[Sì] [No] [ESC-Annulla]</string>
   <string Context="Popup ConsoleUI ShowYesNoCancel WithFormatting" ID="[{{W|Y}}es] [{{W|N}}o] [{{W|ESC}}-Cancel]">[{{W|S}}ì] [{{W|N}}o] [{{W|ESC}}-Annulla]</string>
   <string Context="Popup DisplayLoadError OneError" ID="There =errorCount.ifPlural:were:was= =errorCount.things:error= while loading this =loadable=.">Si sono verificati =errorCount.things:errore= durante il caricamento di =loadable=.</string>
-  <string Context="Popup DisplayLoadError MissingMods" ID="Missing mods: " Value="Missing mods:"/>
+  <string Context="Popup DisplayLoadError MissingMods" ID="Missing mods: " Value="Missing mods: "/>
   <string Context="Popup DisplayLoadError DoYouWantToExamineErrors" ID="Do you want to examine these errors in the Player.log?">Esaminare gli errori nel Player.log?</string>
   <string Context="BaseScreen GetScreenName" ID="Factions">Fazioni</string>
   <string Context="BaseScreen GetScreenName" ID="Journal">Diario</string>
@@ -2015,7 +2015,7 @@
   <string Context="mutationbgone:mutation wish - not found" ID="Didn't find that one. Try again?">Non trovata. Riprovare?</string>
   <string Context="mutationbgone - success message" ID="Om nom nom! =mutation.name:withAnnotations= is gone! {{w|*belch*}}">Gnammm! =mutation.name:withAnnotations= è scomparsa! {{w|*erutto*}}</string>
   <string Context="ConversationDelegate gain XP message log popup" ID="=subject.Does:gain= =xp|rules= XP!">=subject.Does:gain= =xp|rules= EXP!</string>
-  <string Context="Journal Revealed from conversation" ID=" {{K|-learned from =faction.the.name=}}" Value="{{K|-learned from =faction.the.name=}}"/>
+  <string Context="Journal Revealed from conversation" ID=" {{K|-learned from =faction.the.name=}}" Value=" {{K|-learned from =faction.the.name=}}"/>
   <string ID="Loading Conversations.xml">Caricamento di Conversations.xml</string>
   <string Context="Conversation Choice - End tag" ID="{{K|[End]}}">{{K|[Fine]}}</string>
   <string Context="Converstaion AddSlynthCandidate Tag" ID="{{W|[confirm =sanctuary= as a sanctuary option]}}">{{W|[conferma =sanctuary= come opzione santuario]}}</string>
@@ -2787,15 +2787,15 @@
   <string Context="MarkovBook Decorate Title - (Volume #Roman)" ID="=title=, Vol. =volume.roman=">=title=, Vol. =volume.roman=</string>
   <string Context="MarkovBook Decorate Title - (Unabridged)" ID="=title=: Unabridged">=title=: Non abbreviato</string>
   <string Context="MarkovBook Decorate Title - (n'th edition)" ID="=title=, =edition.ordinal.digits= Edition">=title=, =edition.ordinal.digits= Edizione</string>
-  <string Context="MarkovBook Long Book, Prefix Editor's Note" ID="{{C|Editor's note:}} =note=&#10;&#10;" Value="{{C|Nota dell'editore:}} =note="/>
-  <string Context="MarkovBook Long Book, Prefix Author's Note" ID="{{C|Author's note:}} =note=&#10;&#10;" Value="{{C|Nota dell'autore:}} =note="/>
+  <string Context="MarkovBook Long Book, Prefix Editor's Note" ID="{{C|Editor's note:}} =note=&#10;&#10;" Value="{{C|Nota dell'editore:}} =note=&#xA;&#xA;"/>
+  <string Context="MarkovBook Long Book, Prefix Author's Note" ID="{{C|Author's note:}} =note=&#10;&#10;" Value="{{C|Nota dell'autore:}} =note=&#xA;&#xA;"/>
   <string Context="MerchantRevealer DisplayName" ID="advertisement for =mapnote.text|initLower=">pubblicità per =mapnote.text|initLower=</string>
   <string Context="MerchantRevealer bookText" ID="=spice:advertisements.merchants.!random=">=spice:advertisements.merchants.!random=</string>
   <string Context="AIUrnDuster Dusting Message Log" ID="=subject.Does:dust= =object.a.name=.">=subject.Does:dust= =object.a.name=.</string>
   <string Context="AIWiring - Ignore Conversation Message" ID="=subject.Does:ignore= =object.the.name=.">=subject.Does:ignore= =object.the.name=.</string>
   <string Context="CarryBonus Flat" ID="=bonus.signed= lbs. carry capacity">=bonus.signed= lbs. capacità di trasporto</string>
   <string Context="CarryBonus Percent" ID="=bonus.signed=% carry capacity">=bonus.signed=% capacità di trasporto</string>
-  <string Context="ConversationScript PronounExchange Text Prepend" ID="[=pronounExchange=]&#10;&#10;" Value="[=pronounExchange=]"/>
+  <string Context="ConversationScript PronounExchange Text Prepend" ID="[=pronounExchange=]&#10;&#10;" Value="[=pronounExchange=]&#xA;&#xA;"/>
   <string Context="ConversationScript Fail You Are Incapable" ID="You are in no shape to start a conversation.">Non sei in condizione di iniziare una conversazione.</string>
   <string Context="ConversationScript Fail You Are Confused" ID="You can't seem to make out what =subject.the.name= =subject.is= saying.">Non riesci a capire cosa sta dicendo =subject.the.name=.</string>
   <string Context="ConversationScript Fail Unresponsive" ID="=subject.the.name= =subject.is= utterly unresponsive.">=subject.the.name= =subject.is= totalmente privo di risposta.</string>
@@ -2890,7 +2890,7 @@
   <string Context="FabricateFromSelf MessageLog" ID="=subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= from =source=.">=subject.Does#fabricateVerb= =number.a.or.cardinal.names#sample= da =source=.</string>
   <string Context="FabricateFromSelf TakeDamage Message (TODO:TakeDamage rewrite)" ID="from using =sourceShort= as raw materials.">dall'uso di =sourceShort= come materie prime.</string>
   <string Context="GivesRep Water-sib Description Postfix" ID="You are water-bonded with =object.objective=.">Sei legato dall'acqua con =object.objective=.</string>
-  <string Context="GivesRep Death Curse (fragment, appends PlayerReputation Modify Fragments)" ID="You violated the covenant of the water ritual and killed your bonded kith. You are cursed.&#10;&#10;" Value="Hai violato il patto del rituale dell'acqua e ucciso il tuo fratello d'acqua. Una maledizione cade su di te."/>
+  <string Context="GivesRep Death Curse (fragment, appends PlayerReputation Modify Fragments)" ID="You violated the covenant of the water ritual and killed your bonded kith. You are cursed.&#10;&#10;" Value="Hai violato il patto del rituale dell'acqua e ucciso il tuo fratello d'acqua. Una maledizione cade su di te.&#xA;&#xA;"/>
   <string Context="GivesRep Death Curse Accomplishment" ID="You slew your bonded kith =object.a.name:withTitles=, violating the covenant of the water ritual and earning the emnity of all.">Hai ucciso il tuo fratello d'acqua =object.a.name:withTitles=, violando il patto del rituale dell'acqua e guadagnando l'inimicizia di tutti.</string>
   <string Context="GivesRep DeathCurse Mural Text" ID="Blasphemously, the traitor =object.name= attacked =subject.name=, =object.its= water-sib, and =subject.name= was forced to slay =object.them=. Deep in grief, =subject.name= wept for one year.">Empiamente, =object.name= tradì =subject.name=, suo legame d'acqua, e =subject.name= dovette porre fine alla sua vita. Profondamente in lutto, =subject.name= pianse per un anno.</string>
   <string Context="GivesRep DeathCurse Gospel Text" ID="In the month of =month= of =year=, =subject.name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLiked.factionName=. =name= won and murdered the pretender before tragically realizing =spice:pronouns.subject.!random= was =subject.possessiveAdjective= water-sib.">Nel mese di =month= dell'anno =year=, =subject.name= ricevette sfida da =spice:commonPhrases.pretender.!random= a un duello per i diritti di =mostLiked.factionName=. =name= vinse e assassinò il pretendente prima di rendersi tragicamente conto che era il suo fratello d'acqua.</string>
@@ -3002,7 +3002,7 @@
   <string Context="MakersMark - Get Crafter Name" ID="=subject.refname:MakersMark:long:withTitles|strip=">=subject.refname:MakersMark:long:withTitles|strip=</string>
   <string Context="Notes" ID="Notes: =note=">Notes: =note=</string>
   <string Context="OriginalItemType Snapshot =originalItem=" ID="=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=">=subject.name:asIfKnown:noConfusion:includeAdjunctNoun=</string>
-  <string Context="OriginalItemType Description Prefix" ID="This item is a named =originalItem=.&#10;" Value="This item is a named =originalItem=."/>
+  <string Context="OriginalItemType Description Prefix" ID="This item is a named =originalItem=.&#10;" Value="This item is a named =originalItem=.&#xA;"/>
   <string Context="Opening Story Dialog - Joppa" ID="On the =day= of =month=, you arrive at the oasis-hamlet of {{green|Joppa}}, along the far rim of {{Y|Moghra'yi, the Great Salt Desert}}.&#10;&#10;All around you, moisture farmers tend to groves of viridian watervine. There are huts wrought from rock salt and brinestalk.&#10;&#10;On the horizon, {{r|Qud's}} jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled {{C|Spindle}} rises above the fray and pierces the cloud-ribboned sky." Value="Il =day= di =month=, arrivi all'oasi-borgo di {{green|Joppa}}, lungo il bordo lontano di {{Y|Moghra'yi, il Grande Deserto di Sale}}.&#10;&#10;Intorno a te, contadini dell'umidità curano boschetti di vite d'acqua viridiana. Ci sono capanne ricavate da sale roccioso e brinestalk.&#10;&#10;All'orizzonte, le giungle di {{r|Qud}} strangolano campanili cromati e archi arrugginiti verso la terra. Più in là, il leggendario {{C|Fuso}} si erge sopra la mischia e trafigge il cielo velato di nuvole."/>
   <string Context="Opening Story Dialog - Alternate" ID="On the =day= of =month=, you arrive at the village of {{g|=state.string:villageZeroName=}}.&#10;&#10;On the horizon, {{r|Qud's}} jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled {{C|Spindle}} rises above the fray and pierces the cloud-ribboned sky." Value="Il =day= di =month=, arrivi al villaggio di {{g|=state.string:villageZeroName=}}.&#10;&#10;All'orizzonte, le giungle di {{r|Qud}} strangolano campanili cromati e archi arrugginiti verso la terra. Più in là, il leggendario {{C|Fuso}} si erge sopra la mischia e trafigge il cielo velato di nuvole."/>
   <string Context="OpeningStory Accomplishment" ID="On the =day= of =month=, you arrived at =villageName=.">Il =day= di =month=, hai raggiunto =villageName=.</string>
@@ -3057,8 +3057,8 @@
   <string ID="You cannot close =object.t==reason=.">Non puoi chiudere =object.t==reason=.</string>
   <string ID="=subject.T= cannot be closed with =object.t= in the way.">=subject.T= non può essere chiuso con =object.t= nel mezzo.</string>
   <string ID="=subject.T= cannot be closed with =object.t= in the way =subject.to.its.direction#object=.">=subject.T= non può essere chiuso con =object.t= nel mezzo =subject.to.its.direction#object=.</string>
-  <string Context="door open reason" ID=" because you cannot figure out how" Value="perché non riesci a capire come"/>
-  <string Context="EaterUrn engraving" ID="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;&#10;" Value="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;"/>
+  <string Context="door open reason" ID=" because you cannot figure out how" Value=" perché non riesci a capire come"/>
+  <string Context="EaterUrn engraving" ID="=spice:tombstones.urnIntroByFaction.$faction=&#10;&#10;&#10;=name=&#10;&#10;&#10;&quot;=shortMarkov=&quot;&#10;" Value="=spice:tombstones.urnIntroByFaction.$faction=&#xA;&#xA;&#xA;=name=&#xA;&#xA;&#xA;&quot;=shortMarkov=&quot;&#xA;"/>
   <string Context="EaterUrn inscription finalize" ID="=engraving|urn=">=engraving|urn=</string>
   <string Context="Rebekahs tombstone name" ID="Rebekah">Rebekah</string>
   <string Context="Rebekahs tombstone engraving" ID="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;Succumbed to glotrot.&#10;&#10;=stringgamestate:MarkOfDeath=" Value="=spice:tombstones.intro.!random=&#10;&#10;=name=&#10;&#10;Soccombette alla glottorrea.&#10;&#10;=stringgamestate:MarkOfDeath="/>
@@ -3071,7 +3071,7 @@
   <string Context="Shrine choose liquid popup title" ID="Choose a desecration liquid">Scegli un liquido per la profanazione</string>
   <string Context="Shrine choose liquid choice" ID="=liquid.name=">=liquid.name=</string>
   <string Context="SultanShrine Description" ID="The shrine depicts a significant event from the life of the ancient sultan =sultanName=:&#10;&#10;=gospel=" Value="Il santuario raffigura un evento significativo dalla vita dell'antico sultano =sultanName=:&#10;&#10;=gospel="/>
-  <string Context="SultanShrine Known By Joppa" ID=" {{K|-known by =faction.formattedName=}}" Value="{{K|-noto a =faction.formattedName=}}"/>
+  <string Context="SultanShrine Known By Joppa" ID=" {{K|-known by =faction.formattedName=}}" Value=" {{K|-noto a =faction.formattedName=}}"/>
   <string Context="SultanShrine Relic Discovery Mural" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= recovered =relic=, a historic relic once thought lost to the sands of time.">=spice:commonPhrases.intrepid.!random|capitalize= =name= recuperò =relic=, una reliquia storica un tempo ritenuta perduta nelle sabbie del tempo.</string>
   <string Context="SultanShrine Relic Discovery Gospel" ID="In an excavation at a site of deep history near =location=, =name= recovered =relic=, the historic relic once thought lost to the sands of time.">In uno scavo in un sito di profonda storia vicino a =location=, =name= recuperò =relic=, la reliquia storica un tempo ritenuta perduta nelle sabbie del tempo.</string>
   <string Context="TeleportGate DisplayName Base" ID="secant" OrderAdjust="-5">secante</string>
@@ -4091,7 +4091,7 @@
   <string Context="ModEngraved Story Marred" ID="&lt;marred and unreadable&gt;">&lt;rovinato e illeggibile&gt;</string>
   <string Context="ModExtradimensional Techscanning NameForStatus" ID="***ERROR***">***ERRORE***</string>
   <string Context="ModExtradimensional DisplayName Adjective" ID="{{extradimensional|extradimensional}}" OrderAdjust="0">{{extradimensional|extradimensionale}}</string>
-  <string Context="ModExtraDimensional Description" ID="Extradimensional: This item recently materialized in this dimension having inherited some properties from its home dimension, {{O|=dimensionName=}}.&#10;" Value="Extradimensionale: Questo oggetto si è materializzato di recente in questa dimensione, ereditando alcune proprietà dalla sua dimensione d'origine, {{O|=dimensionName=}}."/>
+  <string Context="ModExtraDimensional Description" ID="Extradimensional: This item recently materialized in this dimension having inherited some properties from its home dimension, {{O|=dimensionName=}}.&#10;" Value="Extradimensionale: Questo oggetto si è materializzato di recente in questa dimensione, ereditando alcune proprietà dalla sua dimensione d'origine, {{O|=dimensionName=}}.&#xA;"/>
   <string Context="ModExtraDimensional Make Popup Title" ID="Pick item">Scegli un oggetto</string>
   <string Context="ModFactionSlayer Techscanning NameForStatus" ID="ProfilingEngine">ProfilingEngine</string>
   <string Context="ModFactionSlayer Short Description" ID="=chance=% chance to behead =faction.formattedName= on hit.">=chance=% di probabilità di decapitare =faction.formattedName= al colpo.</string>
@@ -4149,12 +4149,12 @@
   <string Context="ModLanterned Display Adjective" ID="{{lanterned|lanterned}}" OrderAdjust="0">{{lanterned|lanternato}}</string>
   <string Context="ModLanterned Description" ID="Lanterned: This item provides light.">Lanternato: Questo oggetto fornisce luce.</string>
   <string Context="ModLiquidCooled Techscanning NameForStatus" ID="CoolantSystem">CoolantSystem</string>
-  <string Context="ModLiquidCooled Empty Colorful Volume" ID=" [{{=color=|empty}}]" Value="[{{=color=|empty}}]"/>
-  <string Context="ModLiquidCooled Empty Colorless Volume" ID=" [empty]" Value="[empty]"/>
-  <string Context="ModLiquidCooled Colorful Volume" ID=" [{{=color=|=amount=}}]" Value="[{{=color=|=amount=}}]" />
-  <string Context="ModLiquidCooled Colorless Volume" ID=" [=amount=]" Value="[=amount=]" />
-  <string Context="ModLiquidCooled NonPure Colorful Volume" ID=" [{{=color=|?}}]" Value="[{{=color=|?}}]"/>
-  <string Context="ModLiquidCooled NonPure Colorless Volume" ID=" [?]" Value="[?]"/>
+  <string Context="ModLiquidCooled Empty Colorful Volume" ID=" [{{=color=|empty}}]" Value=" [{{=color=|empty}}]"/>
+  <string Context="ModLiquidCooled Empty Colorless Volume" ID=" [empty]" Value=" [empty]"/>
+  <string Context="ModLiquidCooled Colorful Volume" ID=" [{{=color=|=amount=}}]" Value=" [{{=color=|=amount=}}]" />
+  <string Context="ModLiquidCooled Colorless Volume" ID=" [=amount=]" Value=" [=amount=]" />
+  <string Context="ModLiquidCooled NonPure Colorful Volume" ID=" [{{=color=|?}}]" Value=" [{{=color=|?}}]"/>
+  <string Context="ModLiquidCooled NonPure Colorless Volume" ID=" [?]" Value=" [?]"/>
   <string Context="ModLiquidCooled Already Full" ID="=subject.Does:are= already full of =volume.liquid.name=.">=subject.Does:are= già pieno di =volume.liquid.name=.</string>
   <string Context="ModLiquidCooled No Necessary Liquid" ID="You have no =liquid.name|strip= for =object.the.name=.">Non hai =liquid.name|strip= per =object.the.name=.</string>
   <string Context="ModLiquidCooled Liquid Dump Message" ID="You dump the =volume.liquid.name= out of =object.the.name=.">Svuoti =volume.liquid.name= da =object.the.name=.</string>
@@ -4700,7 +4700,7 @@
   <string Context="Physics (Inventory) Category" ID="Water Containers">Contenitori d'Acqua</string>
   <string Context="EnergyCellSocket No Cell DisplayName Tag" ID="{{y|[{{K|no cell}}]}}" OrderAdjust="-5">{{y|[{{K|nessuna cella}}]}}</string>
   <string Context="EnergyCellSocket DisplayName Tag" ID="{{y|[=cell.long=]}}" OrderAdjust="-5">{{y|[=cell.long=]}}</string>
-  <string Context="EnergyCellSocket Cell Short Description" ID="&#10;{{rules|=cell.name|strip=: =chargeStatus=}}" Value="{{rules|=cell.name|strip=: =chargeStatus=}}"/>
+  <string Context="EnergyCellSocket Cell Short Description" ID="&#10;{{rules|=cell.name|strip=: =chargeStatus=}}" Value="&#xA;{{rules|=cell.name|strip=: =chargeStatus=}}"/>
   <string Context="EnergyCellSocket Remove Failure" ID="You can't remove =cell.the.name=!">Non puoi rimuovere =cell.the.name=!</string>
   <string Context="EnergyCellSocket Remove Cell From Device" ID="=subject.Does:pop= =object.the.name:notAsPossessed= out of =device.the.name:itsSubjectPossessor=.">=subject.Does:pop= =object.the.name:notAsPossessed= da =device.the.name:itsSubjectPossessor=.</string>
   <string Context="EnergyCellSocket Attempt Replacing Cell, Not Owned" ID="=object.IndicativeDistal= =object.is= not owned by you. Are you sure you want to access =object.its= energy cell?">=object.IndicativeDistal= =object.is= non è di tua proprietà. Confermi di voler accedere alla sua cella energetica?</string>
@@ -4791,8 +4791,8 @@
   <string Context="Campfire CookFromIngredients error" ID="You aren't hungry. Instead, you relax by the warmth of the fire.">Non hai fame. Invece, ti rilassi al calore del fuoco.</string>
   <string Context="Campfire CookFromIngredients ingredient name" ID="=subject.cookingIngredientName=">=subject.cookingIngredientName=</string>
   <string Context="Campfire CookFromIngredients Error" ID="You don't have the Cooking and Gathering skill.">Non hai l'abilità Cucina e Raccolta.</string>
-  <string Context="Campfire CookFromIngredients remaining, selected &lt; max" ID="&#10;{{y|[up to =n= remaining]}}" Value="{{y|[fino a =n= rimanenti]}}"/>
-  <string Context="Campfire CookFromIngredients remaining, selected = max" ID="&#10;{{y|[0 remaining]}}" Value="{{y|[0 rimanenti]}}"/>
+  <string Context="Campfire CookFromIngredients remaining, selected &lt; max" ID="&#10;{{y|[up to =n= remaining]}}" Value="&#xA;{{y|[fino a =n= rimanenti]}}"/>
+  <string Context="Campfire CookFromIngredients remaining, selected = max" ID="&#10;{{y|[0 remaining]}}" Value="&#xA;{{y|[0 rimanenti]}}"/>
   <string Context="Campfire CookFromIngredients - select ingredients cook action" ID="{{W|Cook with the {{=color=|=n=}} selected ingredients.}}=remaining=">{{W|Cucina con gli {{=color=|=n=}} ingredienti selezionati.}}=remaining=</string>
   <string Context="Campfire CookFromIngredients ingredient selector menu" ID="=selected.checkbox.color=  =name= {{K|x=count=}}">=selected.checkbox.color=  =name= {{K|x=count=}}</string>
   <string Context="Campfire CookFromIngredients ingredient selector menu title" ID="Choose ingredients to cook with.">Scegli gli ingredienti con cui cucinare.</string>
@@ -4897,7 +4897,7 @@
   <string Context="Harvestry Ability Name" ID="Harvest Plants">Raccogli Piante</string>
   <string Context="CookingRecipe GetDisplayName" ID="=chefName|'s= =displayName=">=chefName|'s= =displayName=</string>
   <string Context="CookingRecipe GetDisplayName no ChefName" ID="=displayName=">=displayName=</string>
-  <string Context="CookingRecipe - multi-ingredient join string" ID=", " Value="," />
+  <string Context="CookingRecipe - multi-ingredient join string" ID=", " Value=", " />
   <string Context="CookingRecipe GetAnnotatedDisplayName (component fragment, show quantity)" ID="=component.name={{K|(=component.quantity=)}}">=component.name={{K|(=component.quantity=)}}</string>
   <string Context="CookingRecipe GetAnnotatedDisplayName (component fragment)" ID="=component.name=">=component.name=</string>
   <string Context="CookingRecipe GetAnnotatedDisplayName missing ingredients, multi-line" ID="{{K|=displayName|strip=}}&#xA;=components.commaList=" Value="{{K|=displayName|strip=}}&#xA;=components.commaList=" />
@@ -5282,10 +5282,10 @@
   <string Context="RelicGenerator personNounPossessive" ID="=spice:personNouns.!random|possessive=">=spice:personNouns.!random|possessive=</string>
   <string Context="RelicGenerator Name" ID="=spice:history.relics.names.!random|title=">=spice:history.relics.names.!random|title=</string>
   <string Context="RelicGenerator Name By Region" ID="=spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= of =spice.entity:newName|title=">=spice:elements.$element.adjectives.!random|title= =spice:itemTypes.$itemType.!random|title= di =spice.entity:newName|title=</string>
-  <string Context="RelicGenerator Element Bestowal" ID=" =subject.It.is= =spice:instancesOf.stamped_VAR.!random=." Value="=subject.It.is= =spice:instancesOf.stamped_VAR.!random=."/>
-  <string Context="RelicGenerator Liked Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=." Value="Reca incisione di =faction.factionName= =spice:instancesOf.venerated.!random=."/>
-  <string Context="RelicGenerator Loved Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=." Value="Reca incisione di =faction.factionName= =spice:instancesOf.venerated.!random=."/>
-  <string Context="RelicGenerator Liked Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.disparaged.!random=." Value="Reca incisione di =faction.factionName= =spice:instancesOf.disparaged.!random=."/>
+  <string Context="RelicGenerator Element Bestowal" ID=" =subject.It.is= =spice:instancesOf.stamped_VAR.!random=." Value=" =subject.It.is= =spice:instancesOf.stamped_VAR.!random=."/>
+  <string Context="RelicGenerator Liked Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=." Value=" Reca incisione di =faction.factionName= =spice:instancesOf.venerated.!random=."/>
+  <string Context="RelicGenerator Loved Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.venerated.!random=." Value=" Reca incisione di =faction.factionName= =spice:instancesOf.venerated.!random=."/>
+  <string Context="RelicGenerator Liked Factions" ID=" There's an engraving of =faction.factionName= being =spice:instancesOf.disparaged.!random=." Value=" Reca incisione di =faction.factionName= =spice:instancesOf.disparaged.!random=."/>
   <string Context="Skill UI PowerEntry Skill Exclusion Popup" ID="You may not learn this skill if you already have =skill.name=.">Non puoi imparare questa abilità se hai già =skill.name=.</string>
   <string Context="Skill UI PowerEntry Mutation Exclusion Popup" ID="You may not learn this skill if you have =mutation.name=.">Non puoi imparare questa abilità se hai =mutation.name=.</string>
   <string Context="Skill UI PowerEntry Skill Requirement Popup" ID="You may not learn this skill until you have =skillname=.">Non puoi imparare questa abilità finché non hai =skillname=.</string>
@@ -5293,7 +5293,7 @@
   <string Context="Skill UI PowerEntry Has SP" ID="{{g|=power.name=}} [{{C|=power.cost=}}sp]">{{g|=power.name=}} [{{C|=power.cost=}}pa]</string>
   <string Context="Skill UI PowerEntry Doesnt Have SP" ID="{{g|=power.name=}} [{{R|=power.cost=}}sp]">{{g|=power.name=}} [{{R|=power.cost=}}pa]</string>
   <string Context="Skill UI PowerEntry Doesnt Meet Requirements" ID="{{K|=power.name=}} [{{K|=power.cost=}}sp]">{{K|=power.name=}} [{{K|=power.cost=}}pa]</string>
-  <string Context="Skill UI PowerEntry or joiner" ID=" or " Value="or"/>
+  <string Context="Skill UI PowerEntry or joiner" ID=" or " Value=" or "/>
   <string Context="Skill UI PowerEntryRequirements Attribute Too Low Popup" ID="Your =attribute.statCapDisplayName= isn't high enough to buy =powerEntry.name=!">Il tuo =attribute.statCapDisplayName= non è abbastanza alto per acquistare =powerEntry.name=!</string>
   <string Context="Skill UI PowerEntryRequirements Content" ID="{{C|=minimums=}} {{=color=|=stat_title=}}">{{C|=minimums=}} {{=color=|=stat_title=}}</string>
   <string Context="Skill UI PowerEntryRequirement List" ID="=elements.join=">=elements.join=</string>
@@ -5372,7 +5372,7 @@
   <string Context="Settlements Generate Farm Name fallback nameRoot" ID="Urist">Urist</string>
   <string Context="Settlements pig farm name 15%" ID="=spice:commonPhrases.secluded.!random|Article= pig farm">=spice:commonPhrases.secluded.!random|Article= allevamento di maiali</string>
   <string Context="Settlements starapple farm name 15%" ID="=spice:commonPhrases.secluded.!random|Article= starapple farm">=spice:commonPhrases.secluded.!random|Article= fattoria di starapple</string>
-  <string Context="Settlements farm name random article prefix" ID="the " Value="il"/>
+  <string Context="Settlements farm name random article prefix" ID="the " Value="il "/>
   <string Context="Settlements farm name random prefix" ID="=name|'s=">=name|'s=</string>
   <string Context="Settlements Generate Farm Name TitleFinal chance" ID="=prefixPlusSuffix|title=">=prefixPlusSuffix|title=</string>
   <string Context="Settlements Generate Farm Name TitleFinal chance" ID="=article|spaceAfter==prefix|title= =suffix|title=">=article|spaceAfter==prefix|title= =suffix|title=</string>
@@ -5424,7 +5424,7 @@
   <string Context="ModGigantic Description Replacer - Cant Be Wielded By Others" ID="=optionalIt=can only be equipped by gigantic creatures">=optionalIt=solo creature gigantesche possono equipaggiarlo</string>
   <string Context="ModGigantic Description Replacer - Dig" ID="=optionalIt==subject.verb:dig= twice as fast">=optionalIt==subject.verb:dig= due volte più veloce</string>
   <string Context="ModGigantic Description Replacer - Finalize No Weapon Properties" ID="=subject.isPlural:These:This= =subject.pluralize#what= =otherProps.andList=.">=subject.isPlural:These:This= =subject.pluralize#what= =otherProps.andList=.</string>
-  <string Context="ModGigantic Description Replacer - =optionalIt=" ID="=subject.They= " Value="=subject.They="/>
+  <string Context="ModGigantic Description Replacer - =optionalIt=" ID="=subject.They= " Value="=subject.They= "/>
   <string Context="ModGigantic Description Replacer - Finalize Both Properties" ID="=subject.isPlural:These:This= =subject.pluralize#what= =weaponProps.andList=. =otherProps.andList=.">=subject.isPlural:These:This= =subject.pluralize#what= =weaponProps.andList=. =otherProps.andList=.</string>
   <string Context="Replacer =GameObject.skin.of.name= Proper Name" ID="=subject.fragment:Skin:skin= of =subject.refname=">=subject.fragment:Skin:skin= di =subject.refname=</string>
   <string Context="Replacer =GameObject.skin.of.name= Not Proper Name" ID="=subject.refname= =subject.fragment:Skin:skin=">=subject.refname= =subject.fragment:Skin:skin=</string>
@@ -5454,10 +5454,10 @@
   <string Context="ActivePart OperationalScope" ID="=overallItems.orList=">=overallItems.orList=</string>
   <string Context="ActivePart OperationalScope (default)" ID="=subject.its= operating area">area operativa di =subject.its=</string>
   <string Context="DelegatesJournal RevealedText" ID="The location of =secret.text|initLowerIfArticle=">The location of =secret.text|initLowerIfArticle=</string>
-  <string Context="DelegatesJournal Effects Line 2+ Prefix (15 chars wide)" ID="&#10;             {{K|/}} " Value="{{K|/}}"/>
-  <string Context="DelegatesJournal Effects Prefix (15 chars wide)" ID="{{K|Effects:}}     {{K|/}} " Value="{{K|Effetti:}}     {{K|/}}"/>
-  <string Context="DelegatesJournal Ingredients Separator" ID=", " Value=","/>
-  <string Context="DelegatesJournal Ingredients Prefix" ID="{{K|Ingredients:}} " Value="{{K|Ingredienti:}}"/>
+  <string Context="DelegatesJournal Effects Line 2+ Prefix (15 chars wide)" ID="&#10;             {{K|/}} " Value="&#xA;             {{K|/}} "/>
+  <string Context="DelegatesJournal Effects Prefix (15 chars wide)" ID="{{K|Effects:}}     {{K|/}} " Value="{{K|Effetti:}}     {{K|/}} "/>
+  <string Context="DelegatesJournal Ingredients Separator" ID=", " Value=", "/>
+  <string Context="DelegatesJournal Ingredients Prefix" ID="{{K|Ingredients:}} " Value="{{K|Ingredienti:}} "/>
   <string Context="Liquid Volume - Get compound name" ID="=adjectives.join: |spaceAfter==primaryNoun=">=adjectives.join: |spaceAfter==primaryNoun=</string>
   <string Context="Base Liquid - drams of liquid template with color" ID="=amount|color#amountColor= =amount.pluralize:dram= of =liquid.name=">=amount|color#amountColor= =amount.pluralize:dram= of =liquid.name=</string>
   <string Context="Base Liquid - drams of liquid template no color" ID="=amount= =amount.pluralize:dram= of =liquid.name=">=amount= =amount.pluralize:dram= of =liquid.name=</string>
@@ -5466,23 +5466,23 @@
   <string Context="Liquid Volume - drams of liquid template (for sorting)" ID="=amount:D6= =amount.pluralize:dram= of =container.liquid.name=">=amount:D6= sorsi di =container.liquid.name=</string>
   <string Context="Liquid Volume - drams of liquid template" ID="=amount|rules= =amount.pluralize:dram= of =container.liquid.name=">=amount|rules= sorsi di =container.liquid.name=</string>
   <string Context="Liquid Volume - drams of liquid template (no rules)" ID="=amount= =amount.pluralize:dram= of =container.liquid.name=">=amount= =amount.pluralize:dram= of =container.liquid.name=</string>
-  <string Context="Text Replacer listDirectionsTo separate givers (last, and previous had direction)" ID=", or " Value=", oppure"/>
-  <string Context="Text Replacer listDirectionsTo separate giver (last, and previous had no direction)" ID=" or " Value="or"/>
-  <string Context="Text Replacer listDirectionsTo separate giver (not last)" ID=", " Value=","/>
+  <string Context="Text Replacer listDirectionsTo separate givers (last, and previous had direction)" ID=", or " Value=", oppure "/>
+  <string Context="Text Replacer listDirectionsTo separate giver (last, and previous had no direction)" ID=" or " Value=" or "/>
+  <string Context="Text Replacer listDirectionsTo separate giver (not last)" ID=", " Value=", "/>
   <string Context="Text Replacer listDirectionsTo append direction" ID=", =sameDirection.if:also ::==direction=">, =sameDirection.if:anche ::==direction=</string>
   <string Context="AggregatedAndList replacer - aggregate key" ID="=subject.shortname:withTitles=">=subject.shortname:withTitles=</string>
   <string Context="AggregatedAndList replacer - =aggregate= list item" ID="=count.a.or.cardinal.names:withTitles#item=">=count.a.or.cardinal.names:withTitles#item=</string>
   <string Context="ProperAndList replacer - collect names" ID="=subject.shortname=">=subject.shortname=</string>
   <string Context="ProperAndList replacer - pluralize name" ID="=name|pluralize=">=name=</string>
   <string Context="ProperAndList replacer - proper names" ID="=properNames.andList=">=properNames.andList=</string>
-  <string Context="ProperAndList replacer - join proper and regular names" ID=" and " Value="e"/>
+  <string Context="ProperAndList replacer - join proper and regular names" ID=" and " Value=" e "/>
   <string Context="ProperAndList replacer - regular names" ID="=owner.its= =regularNames.andList=">=owner.its= =regularNames.andList=</string>
   <string Context="ProperAndList replacer - item name" ID="=subject.shortsingle=">=subject.shortsingle=</string>
   <string Context="ProperAndList replacer - item name (asIfKnown)" ID="=subject.shortsingle:asIfKnown=">=subject.shortsingle:asIfKnown=</string>
   <string Context="ProperAndList replacer - item name (proper)" ID="=subject.the.name:asIfKnown=">=subject.the.name:asIfKnown=</string>
   <string Context="ProperAndList replacer - proper names and regular names" ID="=properNames.andList= and =owner.its= =regularNames.andList=">=properNames.andList= and =owner.its= =regularNames.andList=</string>
-  <string Context="DelegatesMutations this rank =mutation.details= replacer" ID="{{w|This rank}}:&#10;" Value="{{w|This rank}}:"/>
-  <string Context="DelegatesMutations next rank =mutation.details= replacer" ID="&#10;&#10;{{w|Next rank}}:&#10;" Value="{{w|Next rank}}:"/>
+  <string Context="DelegatesMutations this rank =mutation.details= replacer" ID="{{w|This rank}}:&#10;" Value="{{w|This rank}}:&#xA;"/>
+  <string Context="DelegatesMutations next rank =mutation.details= replacer" ID="&#10;&#10;{{w|Next rank}}:&#10;" Value="&#xA;&#xA;{{w|Next rank}}:&#xA;"/>
   <string Context="damage penetrations" ID="(x=number.toString=)">(x=number.toString=)</string>
   <string Context="numberbox (zero/empty)" ID="[ ]">[ ]</string>
   <string Context="numberbox (value)" ID="[=num=]">[=num=]</string>
@@ -5503,7 +5503,7 @@
   <string Context="StatLineNode xml template" ID="=node.displayName=: =node.statNode#stats=">=node.displayName=: =node.statNode#stats=</string>
   <string Context="StatNode xml template - invalid node name" ID="{{K|%%}}">{{K|%%}}</string>
   <string Context="XML stat / statline node - Unit pluralization template" ID="=unit|value.pluralize=">=unit|value.pluralize=</string>
-  <string Context="TextBuilder.Compound - default space" ID=" " Value=""/>
+  <string Context="TextBuilder.Compound - default space" ID=" " Value=" "/>
   <string Context="Agolgot Lair Maker - CradleDisplayName" ID="The cradle of Agolgot">La culla di Agolgot</string>
   <string Context="Bethsaida Lair Maker - CradleDisplayName" ID="The cradle of Bethsaida">La culla di Bethsaida</string>
   <string Context="Bethsaida Lair Maker - SplitOnDeath Message" ID="=subject.T= =verb:split= in two!">=subject.T= =verb:split= in due!</string>
@@ -5513,27 +5513,27 @@
   <string Context="Shug Lair Maker - CradleDisplayName" ID="The cradle of Shug'ruith">La culla di Shug'ruith</string>
   <string Context="Shug Lair Builder - Creature DisplayNameAdjective" ID="burrowing" OrderAdjust="0">scavatore</string>
   <string Context="KithAndKinGameState ItemClue 0" ID="I found a bloody patch of fur near the village paths, a sign of recent violence.">Ho trovato una macchia di pelliccia insanguinata vicino ai sentieri del villaggio, segno di recente violenza.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 0" ID="Is that a patch of hindren fur? There's blood on it...  " Value="È una ciocca di pelliccia hindren? C'è del sangue sopra..."/>
+  <string Context="KithAndKinGameState ItemClueReveal 0" ID="Is that a patch of hindren fur? There's blood on it...  " Value="È una ciocca di pelliccia hindren? C'è del sangue sopra...  "/>
   <string Context="KithAndKinGameState ItemClue 1" ID="I discovered a patch of watervine stained red with blood, a sign of recent violence.">Ho scoperto un tratto di vite d'acqua macchiato di sangue, segno di recente violenza.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 1" ID="How odd, this watervine is stained red with blood.  " Value="Strano, questa vite d'acqua è macchiata di sangue."/>
+  <string Context="KithAndKinGameState ItemClueReveal 1" ID="How odd, this watervine is stained red with blood.  " Value="Strano, questa vite d'acqua è macchiata di sangue.  "/>
   <string Context="KithAndKinGameState ItemClue 2" ID="I found a weapon haft, broken from use, on the paths, a sign of recent violence.">Ho trovato un manico d'arma spezzato sui sentieri, segno di recente violenza.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 2" ID="How odd, the broken haft of a weapon, a sign of recent violence.  " Value="Strano, il manico spezzato di un'arma, segno di recente violenza."/>
+  <string Context="KithAndKinGameState ItemClueReveal 2" ID="How odd, the broken haft of a weapon, a sign of recent violence.  " Value="Strano, il manico spezzato di un'arma, segno di recente violenza.  "/>
   <string Context="KithAndKinGameState ItemClue 3" ID="Someone left a sealed merchant's waterskin on the paths, a sign of recent trade.">Qualcuno ha lasciato un otre di mercante sigillato sui sentieri, segno di recente commercio.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 3" ID="Hmm, this waterskin is still sealed with wax.  " Value="Hmm, quest'otre è ancora sigillato con la cera."/>
+  <string Context="KithAndKinGameState ItemClueReveal 3" ID="Hmm, this waterskin is still sealed with wax.  " Value="Hmm, quest'otre è ancora sigillato con la cera.  "/>
   <string Context="KithAndKinGameState ItemClue 4" ID="Someone dropped a copper nugget on the paths, a sign of recent trade.">Qualcuno ha lasciato cadere una pepita di rame sui sentieri, segno di recente commercio.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 4" ID="How odd, there's a copper nugget just lying on the ground.  " Value="Strano, una pepita di rame abbandonata per terra."/>
+  <string Context="KithAndKinGameState ItemClueReveal 4" ID="How odd, there's a copper nugget just lying on the ground.  " Value="Strano, una pepita di rame abbandonata per terra.  "/>
   <string Context="KithAndKinGameState ItemClue 5" ID="I discovered a footprint from a great saltback on the paths, a sign of recent trade.">Ho scoperto l'impronta di un grande saltaback sui sentieri, segno di recente commercio.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 5" ID="Now that's a huge footprint.  " Value="Che impronta enorme."/>
+  <string Context="KithAndKinGameState ItemClueReveal 5" ID="Now that's a huge footprint.  " Value="Che impronta enorme.  "/>
   <string Context="KithAndKinGameState ItemClue 6" ID="I found a detached tongue on the ground, rotted with infection: a sign of recent illness.">Ho trovato una lingua staccata sul terreno, marcia d'infezione: segno di recente malattia.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 6" ID="Oh gross, there's a rotten tongue on the ground!  " Value="Che schifo, c'è una lingua marcia per terra!"/>
+  <string Context="KithAndKinGameState ItemClueReveal 6" ID="Oh gross, there's a rotten tongue on the ground!  " Value="Che schifo, c'è una lingua marcia per terra!  "/>
   <string Context="KithAndKinGameState ItemClue 7" ID="I found the discarded husks of the curative yuckwheat plant, a sign of recent illness.">Ho trovato i gusci scartati della pianta curativa yuckwheat, segno di recente malattia.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 7" ID="How odd, some discarded chaff from a yuckwheat plant.  " Value="Strano, della pula scartata da una pianta yuckwheat."/>
+  <string Context="KithAndKinGameState ItemClueReveal 7" ID="How odd, some discarded chaff from a yuckwheat plant.  " Value="Strano, della pula scartata da una pianta yuckwheat.  "/>
   <string Context="KithAndKinGameState ItemClue 8" ID="I found a few scraps from some kind of leatherworking project, a sign of recent craft.">Ho trovato alcuni ritagli di un lavoro di conciatura, segno di recente artigianato.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 8" ID="How odd, someone dropped some scraps of cut leather here.  " Value="Strano, qualcuno ha lasciato cadere dei ritagli di cuoio qui."/>
+  <string Context="KithAndKinGameState ItemClueReveal 8" ID="How odd, someone dropped some scraps of cut leather here.  " Value="Strano, qualcuno ha lasciato cadere dei ritagli di cuoio qui.  "/>
   <string Context="KithAndKinGameState ItemClue 9" ID="Someone discarded a worn but still functional leather bracer on the paths, a sign of recent craft.">Qualcuno ha abbandonato un bracciale di cuoio consumato sui sentieri, segno di recente artigianato.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 9" ID="This leather bracer has seen some use. Why is it out here?  " Value="Questo bracciale di cuoio ha visto uso. Perché è qui?"/>
+  <string Context="KithAndKinGameState ItemClueReveal 9" ID="This leather bracer has seen some use. Why is it out here?  " Value="Questo bracciale di cuoio ha visto uso. Perché è qui?  "/>
   <string Context="KithAndKinGameState ItemClue 10" ID="I found a small leatherworking hammer on the paths, a sign of recent craft.">Ho trovato un piccolo martello da conciatura sui sentieri, segno di recente artigianato.</string>
-  <string Context="KithAndKinGameState ItemClueReveal 10" ID="Someone has left a small hammer on the path.  " Value="Qualcuno ha lasciato un piccolo martello sul sentiero."/>
+  <string Context="KithAndKinGameState ItemClueReveal 10" ID="Someone has left a small hammer on the path.  " Value="Qualcuno ha lasciato un piccolo martello sul sentiero.  "/>
   <string Context="KithAndKinGameState RumorClue 0" ID="One villager was frightened by sounds of fighting at night, indicating recent violence.">Un abitante del villaggio è stato spaventato da rumori di combattimento notturno, a indicare recente violenza.</string>
   <string Context="KithAndKinGameState RumorClueConvo 0" ID="I heard the sounds of fighting the other night! I stayed in the next day, so afeared was I.">Ho sentito rumori di combattimento l'altra notte! Il giorno dopo non sono uscito, tanta era la paura.</string>
   <string Context="KithAndKinGameState RumorClue 1" ID="One of Bey Lah's scouts heard a fight in the watervine paddies, indicating recent violence.">Uno degli esploratori di Bey Lah ha sentito una rissa nelle risaie di vite d'acqua, a indicare recente violenza.</string>
@@ -5551,9 +5551,9 @@
   <string Context="KithAndKinGameState RumorClue 7" ID="The scouts heard someone doing work with tools late at night, indicating recent craft.">Gli esploratori hanno sentito qualcuno lavorare con attrezzi a tarda notte, a indicare recente artigianato.</string>
   <string Context="KithAndKinGameState RumorClueConvo 7" ID="I heard someone doing some kind of toolwork during a night watch shift. I didn't interrupt, but it seemed peculiar.">Ho sentito qualcuno fare lavori con attrezzi durante un turno di guardia notturno. Non ho interrotto, ma sembrava strano.</string>
   <string Context="KithAndKinGameState MotiveEvidence Keh ItemClue 0" ID="I found an empty injector near the Hindriarch's bedroll. Why doesn't anyone know she was sick?">Ho trovato un iniettore vuoto vicino al giaciglio della Hindriarca. Perché nessuno sapeva che fosse malata?</string>
-  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClueReveal 0" ID="Hmm. This injector has been used. " Value="Hmm. Questo iniettore è già stato usato."/>
+  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClueReveal 0" ID="Hmm. This injector has been used. " Value="Hmm. Questo iniettore è già stato usato. "/>
   <string Context="KithAndKinGameState MotiveEvidence Keh ItemClue 1" ID="I found a bloody arrow on the paths of Bey Lah. Its fletching resembles the ones in Hindriarch Keh's quiver.">Ho trovato una freccia insanguinata sui sentieri di Bey Lah. La sua impennatura somiglia a quelle nella faretra della Hindriarca Keh.</string>
-  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClueReveal 1" ID="Why, this arrow is covered with blood!  " Value="Questa freccia è coperta di sangue!"/>
+  <string Context="KithAndKinGameState MotiveEvidence Keh ItemClueReveal 1" ID="Why, this arrow is covered with blood!  " Value="Questa freccia è coperta di sangue!  "/>
   <string Context="KithAndKinGameState MotiveEvidence Keh RumorClue 0" ID="Apparently, the Hindriarch isolated herself to work on a mystery project, possibly to hide Kindrish.">A quanto pare, la Hindriarca si è isolata per lavorare a un progetto misterioso, forse per nascondere Kindrish.</string>
   <string Context="KithAndKinGameState MotiveEvidence Keh RumorClueConvo 0" ID="You know, Grand-Doe spent some late nights working on something she wouldn't talk about. I wonder what that was.">Sai, Grand-Doe ha passato diverse notti tardi a lavorare a qualcosa di cui non parlava. Mi chiedo cosa fosse.</string>
   <string Context="KithAndKinGameState MotiveEvidence Keh RumorClue 1" ID="Rumor has it that the village is flush with water, perhaps because Keh made a big trade.">Si dice che il villaggio sia abbondante d'acqua, forse perché Keh ha concluso un grande scambio.</string>
@@ -5564,18 +5564,18 @@
   <string Context="KithAndKinGameState MotiveEvidence Esk RumorClueConvo 1" ID="You know auntie Eskhind's little sister, Liihart? She's always been quiet, but she didn't talk at all for, uh, two whole weeks before they left!">Conosci la sorellina della zia Eskhind, Liihart? È sempre stata silenziosa, ma non ha detto una parola per due intere settimane prima che partissero!</string>
   <string Context="KithAndKinGameState MotiveEvidence Esk ItemClue 0" ID="I found the village stores of Bey Lah untouched; Eskhind must have traded something for her basics.">Ho trovato intatti i depositi di Bey Lah; Eskhind deve aver scambiato qualcosa per i beni di prima necessità.</string>
   <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 0" ID="Whoever stole Kindrish didn't steal from the village stores. These chests are simply packed with dried lah, vinewafers, and waterskins.">Chi ha rubato Kindrish non ha toccato i depositi. Questi forzieri sono pieni di lah essiccato, vine-wafer e otri.</string>
-  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClue 1" ID="Eskhind is showing signs of a leg injury. Perhaps she was in a fight. " Value="Eskhind mostra segni di una lesione alla gamba. Forse è stata in una rissa."/>
-  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 1" ID="Eskhind appears to be favoring a leg, though she has concealed any injury. " Value="Eskhind sembra prediligere una gamba, pur avendo nascosto eventuali ferite."/>
+  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClue 1" ID="Eskhind is showing signs of a leg injury. Perhaps she was in a fight. " Value="Eskhind mostra segni di una lesione alla gamba. Forse è stata in una rissa. "/>
+  <string Context="KithAndKinGameState MotiveEvidence Esk ItemClueReveal 1" ID="Eskhind appears to be favoring a leg, though she has concealed any injury. " Value="Eskhind sembra prediligere una gamba, pur avendo nascosto eventuali ferite. "/>
   <string Context="KithAndKinGameState MotiveEvidence Esk LookText 1" ID="Eskhind is favoring a leg.">Eskhind protegge una gamba.</string>
   <string Context="KithAndKinGameState MotiveEvidence Kese RumorClue 0" ID="The faundren tell me that Kesehind went quiet for a few weeks, only to become louder than ever again.">I faundren mi dicono che Kesehind è stato silenzioso per alcune settimane, solo per tornare più chiassoso che mai.</string>
   <string Context="KithAndKinGameState MotiveEvidence Kese RumorClueConvo 0" ID="For weeks and weeks, Kesehind was so quiet, but now he's talking more than ever! He's so loud!">Per settimane e settimane Kesehind era così silenzioso, ma ora parla più che mai! È così rumoroso!</string>
   <string Context="KithAndKinGameState MotiveEvidence Kese RumorClue 1" ID="Rumor has it that Kesehind has always worn hand-me-down armor, but he was recently seen with a brand new set.">Si dice che Kesehind abbia sempre indossato armature di seconda mano, ma di recente è stato visto con un set nuovissimo.</string>
   <string Context="KithAndKinGameState MotiveEvidence Kese RumorClueConvo 1" ID="Did you see Kesehind's armor? He always used to wear hand-me-downs from the scouts, but what he's wearing now looks brand new!">Hai visto l'armatura di Kesehind? Indossava sempre quelle smesse degli esploratori, ma quella che porta ora sembra nuova di zecca!</string>
   <string Context="KithAndKinGameState MotiveEvidence Kese ItemClue 0" ID="I found a worn-out bracer abandoned near Kesehind's bedroll.">Ho trovato un bracciale consumato abbandonato vicino al giaciglio di Kesehind.</string>
-  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClueReveal 0" ID="That's strange. This bracer is heavily worn, but surprisingly clean.  " Value="Strano. Questo bracciale è molto consumato, ma sorprendentemente pulito."/>
-  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClue 1" ID="Kesehind tried to clean blood off his armor, but missed a spot. " Value="Kesehind ha cercato di pulire il sangue dalla propria armatura, ma ha mancato un punto."/>
-  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClueReveal 1" ID="Carmine streaks on Kesehind's armor suggest that he tried and failed to wipe away spilled blood. " Value="Striature carminio sull'armatura di Kesehind suggeriscono un tentativo fallito di pulire sangue versato."/>
-  <string Context="KithAndKinGameState MotiveEvidence Kese LookText 1" ID="Kesehind's armor has bloodstains that he failed to remove. " Value="L'armatura di Kesehind ha macchie di sangue che non è riuscito a rimuovere."/>
+  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClueReveal 0" ID="That's strange. This bracer is heavily worn, but surprisingly clean.  " Value="Strano. Questo bracciale è molto consumato, ma sorprendentemente pulito.  "/>
+  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClue 1" ID="Kesehind tried to clean blood off his armor, but missed a spot. " Value="Kesehind ha cercato di pulire il sangue dalla propria armatura, ma ha mancato un punto. "/>
+  <string Context="KithAndKinGameState MotiveEvidence Kese ItemClueReveal 1" ID="Carmine streaks on Kesehind's armor suggest that he tried and failed to wipe away spilled blood. " Value="Striature carminio sull'armatura di Kesehind suggeriscono un tentativo fallito di pulire sangue versato. "/>
+  <string Context="KithAndKinGameState MotiveEvidence Kese LookText 1" ID="Kesehind's armor has bloodstains that he failed to remove. " Value="L'armatura di Kesehind ha macchie di sangue che non è riuscito a rimuovere. "/>
   <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClue 0" ID="The Bey Lah scouts have had trouble with violent kendren. What if one slipped by?">Gli esploratori di Bey Lah hanno avuto problemi con kendren violenti. E se uno fosse passato inosservato?</string>
   <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClueConvo 0" ID="The kendren are becoming more brazen in their hostility. I've had to misdirect and fight them off several times this month alone.">I kendren diventano sempre più sfacciati. Ho dovuto distrarli e combatterli più volte solo questo mese.</string>
   <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClue 1" ID="The scouts have seen kendren treasure hunters about. That type will take anything not nailed down.">Gli esploratori hanno visto cacciatori di tesori kendren in giro. Quel tipo prende tutto ciò che non è inchiodato.</string>
@@ -5583,7 +5583,7 @@
   <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClue 2" ID="Theft by kendren is very common during an outbreak of disease like the one the villagers describe.">I furti da parte dei kendren sono comuni durante epidemie come quella descritta dagli abitanti.</string>
   <string Context="KithAndKinGameState MotiveEvidence Kendren RumorClueConvo 2" ID="I've heard that there is an outbreak of glotrot in the kendren villages outside of Bey Lah. Now I want to leave here even less!">Ho sentito che c'è un'epidemia di glotrot nei villaggi kendren fuori da Bey Lah. Ora voglio andarmene ancora meno!</string>
   <string Context="KithAndKinGameState MotiveEvidence Kendren ItemClue 0" ID="I found a set of foreign leatherworking tools on the village paths. A kendren crafter has been here.">Ho trovato attrezzi da conciatura stranieri sui sentieri del villaggio. Un artigiano kendren è passato di qui.</string>
-  <string Context="KithAndKinGameState MotiveEvidence Kendren ItemClueReveal 0" ID="This set of leatherworking tools is shockingly well-made.  " Value="Questi attrezzi da conciatura sono sorprendentemente ben fatti."/>
+  <string Context="KithAndKinGameState MotiveEvidence Kendren ItemClueReveal 0" ID="This set of leatherworking tools is shockingly well-made.  " Value="Questi attrezzi da conciatura sono sorprendentemente ben fatti.  "/>
   <string Context="PopTableZoneBuilder - Apply Zone Faction - DisplayName Adjective for faction swap" ID="domesticated" OrderAdjust="0">addomesticato</string>
   <string Context="SultanDungeon - Member Of Social Role Display Name" ID="member of the =cultName=">membro del =cultName=</string>
   <string Context="SultanDungeon - Member Of Social Role Display Name" ID="{{W|leader of the =cultName=}}">{{W|capo del =cultName=}}</string>
@@ -5599,7 +5599,7 @@
   <string Context="Village Warden friend reason" ID="defending their village">difendendo il loro villaggio</string>
   <string Context="Village Warden Conversation dialog" ID="=spice:villages.warden.introDialog.!random=">=spice:villages.warden.introDialog.!random=</string>
   <string Context="Village Warden Conversation response" ID="Live and drink.">Vivi e bevi.</string>
-  <string Context="Village mayor teaches dish conversation prompt" ID="What a savory smell! Teach me to cook the favorite dish of =villageName=.&#10;" Value="Che profumo saporito! Insegnami a cucinare il piatto preferito di =villageName=."/>
+  <string Context="Village mayor teaches dish conversation prompt" ID="What a savory smell! Teach me to cook the favorite dish of =villageName=.&#10;" Value="Che profumo saporito! Insegnami a cucinare il piatto preferito di =villageName=.&#xA;"/>
   <string Context="Village mayor conversation welcome message" ID="=spice:villages.mayor.introDialog.!random=">=spice:villages.mayor.introDialog.!random=</string>
   <string Context="Village Mayor conversation prompt" ID="Live and drink, =pronouns.formalAddressTerm=.">Vivi e bevi, =pronouns.formalAddressTerm=.</string>
   <string Context="Village merchant conversation intro" ID="Welcome, =player.species=. What do you desire?">Benvenuto, =player.species=. Cosa desideri?</string>
@@ -5668,7 +5668,7 @@
   <string Context="JoppaWorldBulder Encounter Build Quests" ID="Seeding personalities...">Generazione delle personalità...</string>
   <string Context="JoppaWorldBulder Encounter Build Clams" ID="Shucking clams...">Sgusciatura delle conchiglie...</string>
   <string Context="JoppaWorldBulder Encounter Build Gossip" ID="Spreading gossip...">Diffusione dei pettegolezzi...</string>
-  <string ID=" {{K|-learned from =factionname=}}" Value="{{K|-learned from =factionname=}}"/>
+  <string ID=" {{K|-learned from =factionname=}}" Value=" {{K|-learned from =factionname=}}"/>
   <string ID="You discover an abandoned village. Would you like to investigate?">Scopri un villaggio abbandonato. Vorresti investigare?</string>
   <string ID="You discover a village. Would you like to investigate?">Scopri un villaggio. Vorresti investigare?</string>
   <string Context="JoppaWorldBuilder ZoneName - Village Outskirts" ID="outskirts">periferia</string>
@@ -5680,7 +5680,7 @@
   <string Context="JoppaWorldBuilder ZoneName - Village underground" ID="undervillage">sottovilla</string>
   <string Context="JoppaWorldBuilder ZoneName Article - Village underground" ID="the">il</string>
   <string ID="You discover =regionName=.">Scopri =regionName=.</string>
-  <string ID=" {{K|-known by =faction.t:Joppa=}}" Value="{{K|-known by =faction.t:Joppa=}}"/>
+  <string ID=" {{K|-known by =faction.t:Joppa=}}" Value=" {{K|-known by =faction.t:Joppa=}}"/>
   <string ID="You discover some historic ruins. Would you like to investigate?">Scopri alcune rovine storiche. Vorresti investigare?</string>
   <string Context="sultan dungeon" ID="liminal floor">piano liminale</string>
   <string ID="Building forts...">Costruendo forti...</string>
