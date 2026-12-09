@@ -132,7 +132,7 @@ def compare_elements(en_elem, it_elem, file):
                 and it_text
                 and len(en_text) > 3
                 and re.search(r"[A-Za-z]", en_text)
-                and en_text == it_text
+                and en_text_bare == it_text.replace("▶", "").strip()
             ):
                 warnings.append(
                     f"[Line {en_elem.sourceline}] "
@@ -141,10 +141,11 @@ def compare_elements(en_elem, it_elem, file):
 
     if len(en_children) != len(it_children):
         def _elem_key(e):
-            # For Relics, Name uses "▶english,▶italian" format — normalize to first part only
+            # For Relics, Name uses "english,italian" format — normalize to first part only.
+            # EN keeps the ▶ marker, IT must not: compare without it.
             attrs = []
             for a in KEY_ATTRS:
-                v = e.get(a, "")
+                v = e.get(a, "").replace("▶", "")
                 if a == "Name" and "," in v:
                     v = v.split(",")[0]
                 attrs.append(v)
@@ -226,6 +227,12 @@ for en_file in files:
         it_tree.getroot(),
         rel
     )
+
+# ▶ marks translatable text in ExampleLanguage only: the game prints it verbatim (issue #4).
+for it_file in sorted(IT_DIR.iterdir()):
+    n = it_file.read_text(encoding="utf-8-sig").count("▶")
+    if n:
+        errors.append(f"Marker ▶ left in {it_file.name}: {n} occurrences")
 
 if warnings:
     print("\nWARNINGS:")
