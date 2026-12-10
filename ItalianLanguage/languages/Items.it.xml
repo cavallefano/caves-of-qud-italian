@@ -140,7 +140,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Il plasma quark-gluone si è raffreddato rapidamente ed è stato spento sulle vette del vuoto del primo universo, tranne dove i globuli si sono intrappolati nelle pieghe 6D dello spaziotempo. Lì hanno planato nella scia per miliardi di anni finché gli esseri non li hanno scoperti, costruito macchine per estrarli e raffreddarli, e riscaldarli nelle loro fornaci stellari." />
   </object>
   <object Name="Maghammer" Load="Merge">
-    <part Name="Render" DisplayName="{{c-C-Y-W alternation|maghammer}}" />
+    <part Name="Render" DisplayName="{{c-C-Y-W alternation|magmartello}}" />
     <part Name="Description" Short="Fasce di lodestone acquamarina a forma di toro avvolgono la parte percussiva di un pesante manganello a doppio pugno. Sul manico inferiore c'è uno slot per una batteria che alimenta i magneti." />
     <part Name="LatchesOn" BehaviorDescription="Si aggrappa a oggetti metallici per 8-12 round." />
   </object>
@@ -498,14 +498,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectileLaserRifle" Load="Merge">
     <part Name="Render" DisplayName="{{C|raggio laser}}" />
     <part Name="Projectile" PassByVerb="sfrecciare" />
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!" />
+    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.name=!" />
   </object>
   <object Name="Chain Laser" Load="Merge">
     <part Name="Render" DisplayName="{{C|laser}} a catena" />
     <part Name="Description" Short="Tre canne di acciaio al carbonio si uniscono in un triangolo dal bordo arcuato di ritualismo luminoso. Stringono il punto a specchio all'interno." />
   </object>
   <object Name="Eigenrifle" Load="Merge">
-    <part Name="Render" DisplayName="eigenrifle" />
+    <part Name="Render" DisplayName="eigenfucile" />
     <part Name="Description" Short="Perpendicolare alla canna neon azzurra c'è uno scope con piastre quadrate incastonato con una grande lente oculare. La vista attraverso la lente si distorce quando il fucile si inclina, ma il vettore tracciato rimane invariato." />
   </object>
   <object Name="ProjectileEigenrifle" Load="Merge">
@@ -521,13 +521,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Projectile" PassByVerb="crepitare" />
   </object>
   <object Name="Hypertractor" Load="Merge">
-    <part Name="Render" DisplayName="{{hypertractor|hypertractor}}" />
+    <part Name="Render" DisplayName="{{hypertractor|ipertrattore}}" />
     <part Name="Description" Short="Un prisma rigato rifrange e rifocalizza la luce per attirare oggetti verso il suo utilizzatore. I sofisti lo chiamano 'raggio qui'." />
   </object>
   <object Name="ProjectileHookRay" Load="Merge">
     <part Name="Render" DisplayName="{{R|fascio energetico}}" />
     <part Name="Projectile" PassByVerb="ronzare" />
-    <part Name="TreatAsSolid" Message="=subject.T= =verb:collapse= sotto la pressione della normalità." />
+    <part Name="TreatAsSolid" Message="=subject.Name= — collasso sotto la pressione della normalità." />
   </object>
   <object Name="Light Rail" Load="Merge">
     <part Name="Render" DisplayName="{{W|luce}} rail" />
@@ -536,7 +536,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectileLightrail" Load="Merge">
     <part Name="Render" DisplayName="{{W|fotone lungo}}" />
     <part Name="Projectile" PassByVerb="ronzare" />
-    <part Name="TreatAsSolid" Message="L'oscurità divora =subject.t=!" />
+    <part Name="TreatAsSolid" Message="L'oscurità divora =subject.name=!" />
   </object>
   <object Name="Spaser Rifle" Load="Merge">
     <part Name="Render" DisplayName="{{spaser|spaser}} fucile" />
@@ -553,7 +553,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectilePhaseCannon" Load="Merge">
     <part Name="Render" DisplayName="{{M|bullone energetico}}" />
     <part Name="Projectile" PassByVerb="sfrecciare" />
-    <part Name="TreatAsSolid" Message="=subject.T= =verb:collapse= sotto la pressione della normalità." />
+    <part Name="TreatAsSolid" Message="=subject.Name= — collasso sotto la pressione della normalità." />
   </object>
   <object Name="Short Bow" Load="Merge">
     <part Name="Render" DisplayName="arco corto" />
@@ -576,7 +576,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Projectile" PassByVerb="sfrecciare" />
   </object>
   <object Name="Turbow" Load="Merge">
-    <part Name="Render" DisplayName="{{turbow|turbow}}" />
+    <part Name="Render" DisplayName="{{turbow|turboarco}}" />
     <part Name="EnergyAmmoLoader" NameForStatus="AssistenteServo" />
     <part Name="MagazineAmmoLoader" NameForStatus="AncoraggioProiettile" />
     <part Name="Description" Short="I servi scattano nelle scanalature rotanti e una mini turbina ad aria esagera il tiro della corda dell'arco." />
@@ -772,7 +772,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectileLaserPistol" Load="Merge">
     <part Name="Render" DisplayName="{{C|raggio laser}}" />
     <part Name="Projectile" PassByVerb="sfrecciare" />
-    <part Name="TreatAsSolid" Message="L'oscurità divora =subject.t=!" />
+    <part Name="TreatAsSolid" Message="L'oscurità divora =subject.name=!" />
   </object>
   <object Name="Eigenpistol" Load="Merge">
     <part Name="Render" DisplayName="eigenpistola" />
@@ -806,7 +806,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectileHandrail" Load="Merge">
     <part Name="Render" DisplayName="{{W|fotone lungo}}" />
     <part Name="Projectile" PassByVerb="sfrecciare" />
-    <part Name="TreatAsSolid" Message="L'oscurità divora =subject.t=!" />
+    <part Name="TreatAsSolid" Message="L'oscurità divora =subject.name=!" />
   </object>
   <object Name="Di-Thermo Beam" Load="Merge">
     <part Name="Render" DisplayName="{{R|di-thermo}} raggio" />
@@ -831,7 +831,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectileBloodGradientHandVacuumPulse" Load="Merge">
     <part Name="Render" DisplayName="{{r|vuoto al plasma sanguigno}}" />
     <part Name="Projectile" PassByVerb="stridere" />
-    <part Name="TreatAsSolid" Message="=subject.T= =verb:collapse= sotto la pressione della normalità." />
+    <part Name="TreatAsSolid" Message="=subject.Name= — collasso sotto la pressione della normalità." />
   </object>
   <object Name="Spaser Pistol" Load="Merge">
     <part Name="Render" DisplayName="{{spaser|spaser}} pistola" />
@@ -1274,7 +1274,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectileLightManipulation" Load="Merge">
     <part Name="Render" DisplayName="{{Y|lampo di luce}}" />
     <part Name="Projectile" PassByVerb="saettare" />
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!" />
+    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.name=!" />
   </object>
   <object Name="Black Robes" Load="Merge">
     <part Name="Render" DisplayName="vesti nere" />
@@ -2085,7 +2085,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="ProjectilePointDefenseLaser" Load="Merge">
     <part Name="Render" DisplayName="{{B|raggio laser}}" />
     <part Name="Projectile" PassByVerb="striscia" />
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!" />
+    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.name=!" />
   </object>
   <object Name="Chiral Rings" Load="Merge">
     <part Name="Render" DisplayName="{{chiral|anelli chirali}}" />
@@ -2096,8 +2096,8 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Render" DisplayName="{{K|nero}} granello" />
     <part Name="Description" Short="Una particella nera sfida il mondo inondata di luce e traccia un'orbita elicoidale." />
     <part Name="EquipStatBoost" NameForStatus="SistemaDeformazioneLuce" />
-    <part Name="CancelRangedAttacks" Message="=subject.T= =verb:swallow= =object.t=!" NameForStatus="SistemaDeformazioneSpazio" />
-    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.T= =verb:stumble= dentro =object.t=!" NameForStatus="SensoreProssimità" />
+    <part Name="CancelRangedAttacks" Message="=subject.Name=: inghiottito =object.name=!" NameForStatus="SistemaDeformazioneSpazio" />
+    <part Name="RandomLongRangeTeleportOnDamage" Message="=subject.Name= — inciampo fatale dentro =object.name=!" NameForStatus="SensoreProssimità" />
   </object>
   <object Name="BaseNephilimLightCircle" Load="Merge">
     <part Name="Render" DisplayName="cerchio di luce" />
@@ -2178,7 +2178,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Kindrish" Load="Merge">
       <part Name="Render" DisplayName="{{g-G-y-Y-Y-y-G-g alternation|Kindrish}}" />
     <part Name="Description" Short="Perline di dente di cinghiale sull'antico amuleto sono consumate fino ai monconi dalla cartilagine del tempo, ma il cavo flessibile che le tiene insieme è forte come il giorno in cui fu intrecciato. Pendente dal braccialetto vi è una statuetta di un cervo, intagliata da una misteriosa sostanza che spacca la luce come il cristallo ma pesa come il metallo, producendo una vividezza ombreggiata altrove inedita." />
-    <part Name="TakenAccomplishment" Text="Hai recuperato il braccialetto ancestrale degli hindren, =this.refname=." Hagiograph="Attraverso la dimostrazione dell'straordinaria astuzia di =player.possessive=, =name= fu in grado di recuperare =this.refname=, il braccialetto ancestrale degli hindren, e così ottenne il titolo di Grande-Cerva." Gospel="In una taverna nelle profondità dei selvaggi di =terrain.t=, =name= perse il suo prezioso braccialetto Kindrish per mano di un ladro locale. =name= assassinò il ladro =spice:elements.entity@elements[random].murdermethods.!random= e recuperò immediatamente il caro cimelio." />
+    <part Name="TakenAccomplishment" Text="Hai recuperato il braccialetto ancestrale degli hindren, =this.refname=." Hagiograph="Dando prova di straordinaria astuzia, =name= riuscì a recuperare =this.refname=, il braccialetto ancestrale degli hindren, e così ottenne il titolo di Grande-Cerva." Gospel="In una taverna sperduta nel cuore delle terre selvagge (=terrain.name=), =name= si vide sottrarre da un ladro del luogo il prezioso braccialetto Kindrish. =name= assassinò il ladro =spice:elements.entity@elements[random].murdermethods.!random= e recuperò all'istante l'amato cimelio." />
     <xtagGrammar Proper="true" />
   </object>
   <object Name="BarathrumiteSafetyBand" Load="Merge">
@@ -2197,7 +2197,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <xtagGrammar Proper="true" />
     <tag Name="IndefiniteArticle" Value="il" />
     <tag Name="DefiniteArticle" Value="il" />
-    <part Name="TakenAccomplishment" Text="L'Orso-Celeste vola di nuovo! Dalle grinfie del passato gelato, hai recuperato =this.refname=." Hagiograph="Il respiro caldo e umido del sottosuolo ha defosilizzato l'Orso-Celeste e ci ha rivelato questa verità: =name= è Saad Amus, Saad Amus è =name=." Gospel="Per tutto il mese di =month=, =name= =spice:commonPhrases.ravaged.!random= la provincia di Bethesda Susa sul proprio jetpack, =spice:elements.entity@elements[random].ravaging.!random= di =mostHatedFaction.t= e =secondMostHatedFaction.t=. =player.Subjective= acquisì fama come =spice:commonPhrases.scourge.!random|capitalize= di Bethesda." />
+    <part Name="TakenAccomplishment" Text="L'Orso-Celeste vola di nuovo! Dalle grinfie del passato gelato, hai recuperato =this.refname=." Hagiograph="Il respiro caldo e umido del sottosuolo ha defossilizzato l'Orso-Celeste e ci ha rivelato questa verità: =name= è Saad Amus, Saad Amus è =name=." Gospel="Per tutto il mese di =month=, =name= =spice:commonPhrases.ravaged.!random= Bethesda Susa in lungo e in largo, in groppa al proprio propulsore a razzo, =spice:elements.entity@elements[random].ravaging.!random= — a farne le spese: =mostHatedFaction.name= e =secondMostHatedFaction.name=. Ne nacque un appellativo destinato a durare: =spice:commonPhrases.scourge.!random|capitalize= di Bethesda." />
   </object>
   <object Name="MurmurMask" Load="Merge">
     <part Name="Render" DisplayName="{{K-C-K sequence|mormorio}} {{Y-y-y-Y sequence|maschera}}" />
@@ -3043,7 +3043,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Una piastra corporea di plasteel sagomata assorbe lo shock d'impatto e si disintegra nel flusso sanguigno." />
     <part Name="Render" DisplayName="{{Y|piastra traumatica reattiva}}" />
     <part Name="CyberneticsBaseItem" BehaviorDescription="Neutralizza una fonte di danno che causerebbe una quantità letale di danni o infliggerebbe almeno il 50% dei tuoi HP massimi. Questo impianto viene distrutto nel processo." />
-    <part Name="LifeSaver" LethalMessage="=subject.Name's= =object.name= =object.verb:burst= verso l'esterno, distruggendo =objpronouns.reflexive= per prevenire danni potenzialmente letali." MaxHitpointsThresholdMessage="=subject.Name's= =object.name= =object.verb:burst= verso l'esterno, distruggendo =objpronouns.reflexive= per prevenire danni catastrofici." NameForStatus="SistemaIntervenzioneTauma" />
+    <part Name="LifeSaver" LethalMessage="=subject.Name= — =object.name=: deflagrazione verso l'esterno e autodistruzione, per scongiurare danni potenzialmente letali." MaxHitpointsThresholdMessage="=subject.Name= — =object.name=: deflagrazione verso l'esterno e autodistruzione, per scongiurare danni catastrofici." NameForStatus="SistemaIntervenzioneTrauma" />
   </object>
   <object Name="GunRack" Load="Merge">
     <part Name="Description" Short="La rastrelliera per armi montata sulla schiena in cromo lucido ha due slot per pistole da tenere sopra ogni spalla o per un fucile da tenere sopra la spalla preferita." />
@@ -3550,25 +3550,25 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Render" DisplayName="recoiler di Joppa" />
   </object>
   <object Name="Grit Gate Recoiler" Load="Merge">
-    <part Name="Render" DisplayName="{{c|Grit Gate}} recoiler" />
+    <part Name="Render" DisplayName="recoiler di {{c|Grit Gate}}" />
   </object>
   <object Name="Golgotha Recoiler" Load="Merge">
-    <part Name="Render" DisplayName="{{g|Golgotha}} recoiler" />
+    <part Name="Render" DisplayName="recoiler di {{g|Golgotha}}" />
   </object>
   <object Name="Kyakukya Recoiler" Load="Merge">
-    <part Name="Render" DisplayName="{{R|Kyakukya}} recoiler" />
+    <part Name="Render" DisplayName="recoiler di {{R|Kyakukya}}" />
   </object>
   <object Name="Six Day Stilt Recoiler" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|Six Day Stilt}} recoiler" />
+    <part Name="Render" DisplayName="recoiler del {{Y|Six Day Stilt}}" />
   </object>
   <object Name="Bethesda Susa Recoiler" Load="Merge">
-    <part Name="Render" DisplayName="{{C|Bethesda Susa}} recoiler" />
+    <part Name="Render" DisplayName="recoiler di {{C|Bethesda Susa}}" />
   </object>
   <object Name="Ezra Recoiler" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Ezra}} recoiler" />
+    <part Name="Render" DisplayName="recoiler di {{W|Ezra}}" />
   </object>
   <object Name="Yd Freehold Recoiler" Load="Merge">
-    <part Name="Render" DisplayName="{{W|Yd Freehold}} recoiler" />
+    <part Name="Render" DisplayName="recoiler dello {{W|Yd Freehold}}" />
   </object>
   <object Name="Ruin Recoiler" Load="Merge">
     <part Name="Render" DisplayName="recoiler a punto casuale" />
@@ -3590,7 +3590,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="Desalination Pellet" Load="Merge">
     <part Name="Render" DisplayName="granulo di desalinizzazione" />
     <part Name="Description" Short="Un cappuccio gessoso bianco di reticolo di riso assorbe il sale dai volumi liquidi. La lettera 'H' è incisa sulla sua faccia." />
-    <part Name="DesalinationPellet" Message="=subject.T= =verb:fizzle= per alcuni secondi." DestroyMessage="=subject.T= =verb:fizzle= per alcuni secondi, poi =verb:evaporate=." ConvertMessage="=object.T= =object.verb:react= stranamente con =subject.t= e =object.verb:convert= =pronouns.objective= in =volume.drams.of.liquid|strip=." />
+    <part Name="DesalinationPellet" Message="=subject.Name= — sfrigolio per alcuni secondi." DestroyMessage="=subject.Name= — sfrigolio per alcuni secondi, poi evaporazione." ConvertMessage="=object.Name=: strana reazione con =subject.name=; esito della conversione: =volume.drams.of.liquid|strip=." />
   </object>
   <object Name="Metamorphic Polygel" Load="Merge">
     <part Name="Render" DisplayName="{{metamorphic|poligel metamorfico}}" />
@@ -3692,7 +3692,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Sfrecciò nel vuoto impattata in una roccia nera e si schiantò, lucente e libera, sul nostro mondo. Tutti i suoi bordi grezzi sono stati lucidati a lucido." />
   </object>
   <object Name="Random Figurine" Load="Merge">
-    <part Name="Description" Short="Questa statuetta lavorata in =material= raffigura intricatamente =creature.a.name:withTitles|strip=:&#xA;&#xA;=creature.description.short=" />
+    <part Name="Description" Short="Questa statuetta, lavorata in =material=, ritrae con intricata minuzia una figura: =creature.name:withTitles|strip=.&#xA;&#xA;=creature.description.very.short=" />
   </object>
   <object Name="Random Copper Figurine" Load="Merge">
     <part Name="Render" DisplayName="statuetta di {{w|rame}} di {{|=creature.name|strip=}}" />

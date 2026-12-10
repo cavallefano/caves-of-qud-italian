@@ -33,12 +33,12 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <subtype Name="Horticulturist" DisplayName="Orticoltore" />
       <subtype Name="Priest of All Suns" DisplayName="Sacerdote di Tutti i Soli" />
       <subtype Name="Priest of All Moons" DisplayName="Sacerdote di Tutte le Lune" />
-      <subtype Name="Syzygyrior" DisplayName="Syzygyrior" />
+      <subtype Name="Syzygyrior" DisplayName="Siziguerriero" />
     </category>
     <category Name="Ibul" DisplayName="{{C|L'Arcologia Rivestita di Ghiaccio di Ibul}}">
-      <subtype Name="Artifex" DisplayName="Artifex" />
-      <subtype Name="Consul" DisplayName="Consul" />
-      <subtype Name="Praetorian" DisplayName="Praetorian" />
+      <subtype Name="Artifex" DisplayName="Artefice" />
+      <subtype Name="Consul" DisplayName="Console" />
+      <subtype Name="Praetorian" DisplayName="Pretoriano" />
       <subtype Name="Eunuch" DisplayName="Eunuco" />
     </category>
     <category Name="Yawningmoon" DisplayName="{{R|I Mortai Crostali di Yawningmoon}}">
@@ -50,7 +50,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   </class>
   <class ID="Callings" ChargenTitle="scegli vocazione" SingularTitle="vocazione">
     <subtype Name="Apostle" DisplayName="Apostolo" />
-    <subtype Name="Arconaut" DisplayName="Arconaut">
+    <subtype Name="Arconaut" DisplayName="Arconauta">
       <!--(Strings.appendix)
 string Context="subtype.Arconaut.extrainfo" ID="Starts with random junk and artifacts"
 -->

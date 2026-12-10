@@ -60,7 +60,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <option ID="OptionDisableFullscreenWarpEffects" DisplayText="Disabilita gli effetti di distorsione a schermo intero" Category="Accessibilità" />
   <option ID="OptionBrighterGreyWeights" DisplayText="Mostra i pesi in una tonalità di grigio più chiara" Category="Accessibilità" />
   <option ID="OptionModernUI" DisplayText="Abilita interfaccia moderna" Category="Interfaccia" />
-  <option ID="OptionPrereleaseStageScale" DisplayText="Scala UI" Category="Interfaccia" Values="auto|auto,auto x1.25|auto x1.25,auto x1.5|auto x1.5,.5|.5,.75|.75,1.0|1.0,1.25|1.25,1.5|1.5,2|2" />
+  <option ID="OptionPrereleaseStageScale" DisplayText="Scala UI" Category="Interfaccia" Values="auto|automatica,auto x1.25|automatica x1.25,auto x1.5|automatica x1.5,.5|.5,.75|.75,1.0|1.0,1.25|1.25,1.5|1.5,2|2" />
   <option ID="OptionModernCharacterSheet" DisplayText="Abilita scheda personaggio moderna" Category="Interfaccia" />
   <option ID="OptionCharacterSheetAdditionalScale" DisplayText="Percentuale scala scheda personaggio" Category="Interfaccia" />
   <option ID="OptionPlayScale" DisplayText="Scala area di gioco" Category="Interfaccia" SearchKeywords="Adatta Copri Pixel Perfect" Values="Fit|Adatta,Cover|Copri,Pixel Perfect|Pixel Perfect">
@@ -85,7 +85,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <option ID="OptionDockOpacity" DisplayText="Opacità sfondo ancora" Category="Interfaccia" />
   <option ID="OptionMouseCursor" DisplayText="Aspetto cursore mouse" Category="Interfaccia" Values="System|Sistema,Default|Predefinito,Alternate|Alternativo" />
   <option ID="OptionMouseAutoHideCursorEnabled" DisplayText="Nascondi automaticamente il cursore mouse quando inattivo" Category="Interfaccia" />
-  <option ID="OptionControllerFont" DisplayText="Aspetto pulsanti gamepad" Category="Interfaccia" Values="Auto|Auto,KBM|KBM,XBox|XBox,PS|PS,XBox Filled|XBox Filled,PS Filled|PS Filled,Switch|Switch" />
+  <option ID="OptionControllerFont" DisplayText="Aspetto pulsanti gamepad" Category="Interfaccia" Values="Auto|Automatico,KBM|Tastiera e mouse,XBox|XBox,PS|PS,XBox Filled|XBox (stile pieno),PS Filled|PS (stile pieno),Switch|Switch" />
   <option ID="OptionFloatingKeyboard" DisplayText="Mostra tastiera overlay per input su dispositivi supportati" Category="Interfaccia" />
   <option ID="OptionZoomSensitivity" DisplayText="Sensibilità zoom" Category="Interfaccia" />
   <option ID="OptionTooltipDelay" DisplayText="Ritardo tooltip (ms)" Category="Interfaccia" />
@@ -197,7 +197,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <option ID="OptionEnablePrereleaseContent" DisplayText="Abilita contenuto non finito e non supportato" Category="Debug" />
   <option ID="OptionDisableDefectLimit" DisplayText="Permetti alle creature di avere più difetti" Category="Debug" />
   <option ID="OptionEnableColorTextInput" DisplayText="Abilita menu colori per input testo" Category="Debug" />
-  <option ID="OptionDisableAchievements" DisplayText="Disabilita achievement" Category="Debug" />
+  <option ID="OptionDisableAchievements" DisplayText="Disabilita gli obiettivi" Category="Debug" />
   <option ID="OptionShowQuickstart" DisplayText="Mostra opzione avvio rapido durante la creazione del personaggio" Category="Debug" />
   <option ID="OptionDisablePlayerbrain" DisplayText="Disabilita il dirottamento cerebrale sui personaggi controllati dal giocatore" Category="Debug" />
   <option ID="OptionDisableZoneCaching2" DisplayText="Disabilita cache zone" Category="Debug" />

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <objects Lang="it" Encoding="utf-8">
   <object Name="Creature" Load="Merge">
-    <tag Name="PetResponse" Value="=subject.T= fissa =object.t= con aria assente."/>
+    <tag Name="PetResponse" Value="=subject.Name=: uno sguardo fisso, con aria assente."/>
     <tag Name="SimpleConversation" Value="Luna e Sole. Saggezza e volontà.~Che la terra sia generosa con noi questa stagione.~Pace, =player.formalAddressTerm=."/>
-    <xtagTextFragments Skin="pelle" PoeticFeatures="denti lucenti,capelli ispidi,occhi infossati" YounglingNoise="*heh*" Activity="vagabondare oziosamente" VillageActivity="dormire nelle nostre case" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="l'atto della procreazione" ArableLand="terra arabile" ValuedOre="metalli preziosi"/>
+    <xtagTextFragments Skin="pelle" PoeticFeatures="denti lucenti,capelli ispidi,occhi infossati" YounglingNoise="*ehe*" Activity="vagabondare oziosamente" VillageActivity="dormire nelle nostre case" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="l'atto della procreazione" ArableLand="terra arabile" ValuedOre="metalli preziosi"/>
     <stag Name="HardMaterial" Value="osso"/>
   </object>
   <object Name="BaseAnimal" Load="Merge">
-    <xtagTextFragments Skin="pelle" PoeticFeatures="denti lucenti,pelle ispida,zoccoli sferici" YounglingNoise="*whine*" Activity="vagabondare oziosamente,rovistare in cerca di cibo,sonnecchiare sotto l'alto sole salino" VillageActivity="dormire nelle nostre case,mangiare il nostro cibo" GuestActivity="spezzare il pane" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="l'atto della procreazione,l'ombra dal sole salino,sonnellini,cibo abbondante" ArableLand="pascolo" ValuedOre="ombra e cibarie"/>
+    <xtagTextFragments Skin="pelle" PoeticFeatures="denti lucenti,pelle ispida,zoccoli sferici" YounglingNoise="*uggiola*" Activity="vagabondare oziosamente,rovistare in cerca di cibo,sonnecchiare sotto l'alto sole salino" VillageActivity="dormire nelle nostre case,mangiare il nostro cibo" GuestActivity="spezzare il pane" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="l'atto della procreazione,l'ombra dal sole salino,sonnellini,cibo abbondante" ArableLand="pascolo" ValuedOre="ombra e cibarie"/>
     <tag Name="SimpleConversation" Value="{{emote|*ringhio sommesso*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= ringhia sommessamente."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un ringhio sommesso."/>
   </object>
   <object Name="BaseAntelope" Load="Merge">
     <tag Name="SimpleConversation" Value="{{emote|*pascoleggia pigramente*}}"/>
@@ -22,69 +22,69 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Meditativo,Saggio,Sensato,Vigile,Grande,Vivace"/>
     <tag Name="HeroNameTitleMayorSyn" Value="orso spirito,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Orso Spirito,Sindaco,Anziano"/>
-    <xtagTextFragments Skin="pelliccia" PoeticFeatures="spalle imponenti,naso untuoso,occhi senza età" YounglingNoise="*growl*" Activity="ruggire ai pesci luminescenti" VillageActivity="ibernare accanto al nostro focolare" SacredThing="miele"/>
+    <xtagTextFragments Skin="pelliccia" PoeticFeatures="spalle imponenti,naso untuoso,occhi senza età" YounglingNoise="*grrr*" Activity="ruggire ai pesci luminescenti" VillageActivity="ibernare accanto al nostro focolare" SacredThing="miele"/>
   </object>
   <object Name="BaseBird" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Erudito,Grande,Colorato,Chiacchierone,Rumoroso,Sensato,Astuto,Vociante,A piena gola,Sonoro"/>
     <tag Name="HeroNameTitleMayorSyn" Value="oratore,predicatore,cantatrice,saggio,sindaco,anziano-uccello"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Oratore,Predicatore,Cantatrice,Saggio,Sindaco,Anziano-Uccello"/>
-    <xtagTextFragments Skin="piume" PoeticFeatures="becco sagittale,ali cherubiche,portamento fiero" YounglingNoise="*chirp*" Activity="cinguettare coi pari,cantare il canto degli uccelli,fare il nido,scaldarsi al sole" VillageActivity="cinguettare a noi,scaldarsi al sole,intonare il canto degli uccelli" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,da nascondere nel mio nido,a cui cinguettare" SacredThing="l'arte della parola e del canto,chiacchiere,il dono del volo,vermi,l'aria cosparsa di sale" ArableLand="rami alti" ValuedOre="gingilli cromati,gingilli lucenti"/>
-    <tag Name="PetResponse" Value="=subject.T= cinguetta."/>
+    <xtagTextFragments Skin="piume" PoeticFeatures="becco sagittale,ali cherubiche,portamento fiero" YounglingNoise="*cip*" Activity="cinguettare coi pari,cantare il canto degli uccelli,fare il nido,scaldarsi al sole" VillageActivity="cinguettare a noi,scaldarsi al sole,intonare il canto degli uccelli" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,da nascondere nel mio nido,a cui cinguettare" SacredThing="l'arte della parola e del canto,chiacchiere,il dono del volo,vermi,l'aria cosparsa di sale" ArableLand="rami alti" ValuedOre="gingilli cromati,gingilli lucenti"/>
+    <tag Name="PetResponse" Value="=subject.Name=: un cinguettio."/>
   </object>
   <object Name="BaseCat" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Elegante,Sfinge,Simile alla Sfinge,Astuto,Aggraziato,Flessuoso,Saggio,Sapiente,Sofistico"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sfinge,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sfinge,Sindaco,Anziano"/>
-    <tag Name="PetResponse" Value="=subject.T= miagola."/>
-    <xtagTextFragments Skin="pelliccia" PoeticFeatures="orecchie triangolari,baffi perlacei,occhi senza età" YounglingNoise="*mew*,*prrrup*" Activity="dormire e inseguire uccelli per tutta la giornata" VillageActivity="dormire nelle nostre case" SacredThing="silenzio giudicante"/>
+    <tag Name="PetResponse" Value="=subject.Name=: un miagolio."/>
+    <xtagTextFragments Skin="pelliccia" PoeticFeatures="orecchie triangolari,baffi perlacei,occhi senza età" YounglingNoise="*miao*,*prrr*" Activity="dormire e inseguire uccelli per tutta la giornata" VillageActivity="dormire nelle nostre case" SacredThing="silenzio giudicante"/>
   </object>
   <object Name="BaseClam" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Invitante,Allettante,Aperto,Spalancato,Ospitale,Seducente"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dio delle vongole,sindaco delle vongole,anziana vongola"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dio delle Vongole,Sindaco delle Vongole,Anziana Vongola"/>
-    <xtagTextFragments Skin="conchiglia" PoeticFeatures="perle abbaglianti,bellezza geometrica,portamento senza età" YounglingNoise="*shloop*" Activity="stare aperta in modo invitante" VillageActivity="stare aperta in modo invitante" SacredThing="dimensioni tascabili,la sicurezza dell'enclosure"/>
+    <xtagTextFragments Skin="conchiglia" PoeticFeatures="perle abbaglianti,bellezza geometrica,portamento senza età" YounglingNoise="*slurp*" Activity="stare aperta in modo invitante" VillageActivity="stare aperta in modo invitante" SacredThing="dimensioni tascabili,la sicurezza del chiuso"/>
     <stag Name="HardMaterial" Value="conchiglia"/>
     <tag Name="SimpleConversation" Value="{{emote|*aperta in modo invitante*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= slurpa."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un umido risucchio."/>
   </object>
   <object Name="BaseCrab" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Grande,Sapiente,Giudizioso,Gigante,Denso,Spesso,Dal guscio ornato"/>
     <tag Name="HeroNameTitleMayorSyn" Value="re,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Re,Sindaco,Anziano"/>
-    <xtagTextFragments Skin="chitina" PoeticFeatures="ripiano senza età del guscio,chele titaniche,occhi stilizzati" YounglingNoise="*click*,*croak*" Activity="camminare di fianco senza meta" VillageActivity="rinforzare le pareti delle nostre case" SacredThing="l'arte del pizzicare"/>
+    <xtagTextFragments Skin="chitina" PoeticFeatures="ripiano senza età del guscio,chele titaniche,occhi peduncolati" YounglingNoise="*clic*,*cra*" Activity="camminare di fianco senza meta" VillageActivity="rinforzare le pareti delle nostre case" SacredThing="l'arte del pizzicare"/>
     <stag Name="HardMaterial" Value="chitina"/>
     <tag Name="SimpleConversation" Value="{{emote|*gracidio raucoso*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= gracchia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un roco gracchiare."/>
   </object>
   <object Name="BaseDog" Load="Merge">
-    <tag Name="PetResponse" Value="=subject.T= abbaia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un latrato."/>
   </object>
   <object Name="BaseFish" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Antico,Grande,Gigante,Con pinne ornate,Veloce,Con molte pinne"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dio dei pesci,sindaco dei pesci,anziano-pesce"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dio dei Pesci,Sindaco dei Pesci,Anziano-Pesce"/>
-    <xtagTextFragments Skin="scaglie" PoeticFeatures="pinne sagomate,iridescenza,sottile dimensionalità" YounglingNoise="*blub*" Activity="nuotare in cerchio,brucare alghe,deporre uova,annidarsi nella brineweed" VillageActivity="annidarsi nella nostra brineweed,deponendo le uova" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,da nascondere nell'acqua" SacredThing="la necessità dell'acqua,l'acqua,lo scavare,la pinna" ArableLand="pozze d'acqua,fiumi,laghi" ValuedOre="tesori sommersi"/>
+    <xtagTextFragments Skin="scaglie" PoeticFeatures="pinne sagomate,iridescenza,sottile dimensionalità" YounglingNoise="*blub*" Activity="nuotare in cerchio,brucare alghe,deporre uova,annidarsi tra le alghe saline" VillageActivity="annidarsi tra le nostre alghe saline,deporre le uova" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,da nascondere nell'acqua" SacredThing="la necessità dell'acqua,l'acqua,lo scavare,la pinna" ArableLand="pozze d'acqua,fiumi,laghi" ValuedOre="tesori sommersi"/>
     <stag Name="HardMaterial" Value="scaglia"/>
     <tag Name="SimpleConversation" Value="{{emote|*ti fissa senza battere ciglio*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= gorgoglia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un gorgoglio."/>
   </object>
   <object Name="BaseInsect" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Grande,Vivace,Variopinto,Agile,Gigante,Impupato"/>
     <tag Name="HeroNameTitleMayorSyn" Value="regina,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Regina,Sindaco,Anziano"/>
-    <xtagTextFragments Skin="chitina" PoeticFeatures="ali diafane,spiracoli ariosi,occhi fotofractal" YounglingNoise="*bzzz*" Activity="ronzare per l'alveare,scavare nella terra,frugare nello sterco" VillageActivity="fare il nido meticolosamente,moltiplicarsi in massa,deporre uova e schioccare" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per fare il nido più efficacemente,per il mio alveare" SacredThing="cinguettare alla luce della Luna degli Scarabei,xenofagia,esapodi,larve,chitina,la protezione di un esoscheletro" ArableLand="zone di nidificazione,zone di alveari" ValuedOre="polline"/>
+    <xtagTextFragments Skin="chitina" PoeticFeatures="ali diafane,spiracoli ariosi,occhi fotofrattali" YounglingNoise="*bzzz*" Activity="ronzare per l'alveare,scavare nella terra,frugare nello sterco" VillageActivity="fare il nido meticolosamente,moltiplicarsi in massa,deporre uova e schioccare" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per fare il nido più efficacemente,per il mio alveare" SacredThing="frinire alla luce della Luna degli Scarabei,xenofagia,esapodi,larve,chitina,la protezione di un esoscheletro" ArableLand="zone di nidificazione,zone di alveari" ValuedOre="polline"/>
     <stag Name="HardMaterial" Value="chitina"/>
     <tag Name="SimpleConversation" Value="{{emote|*schiocco acuto*}}~{{emote|*ronzio sommesso*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= ronza."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un ronzio."/>
   </object>
   <object Name="BaseOoze" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Grande,Sapiente,Giudizioso,Gigante,Sofico,Erudito,Cubico,Regolare,Sferico,Platonico,Simmetrico,Triangolare"/>
     <tag Name="HeroNameTitleMayorSyn" Value="filosofo,sindaco,anziano,teorico,sofista"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Filosofo,Sindaco,Anziano,Teorico,Sofista"/>
-    <xtagTextFragments Skin="membrana" PoeticFeatures="geometria impeccabile,traslucenza,quieto schizzo" YounglingNoise="*squish*,*spurt*" Activity="riassorbire materia,ondulare,liquefarsi e rapprendersi" VillageActivity="tremare ritmicamente,ondulare,liquefarsi e rapprendersi" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per scopi di riassorbimento,per poterlo inghiottire,per assorbirlo" SacredThing="solidi platonici,ooze,gelatina,fluidodinamica,la membrana" ArableLand="pozze di liquido,materia libera,gelatina" ValuedOre="materia,vita"/>
+    <xtagTextFragments Skin="membrana" PoeticFeatures="geometria impeccabile,traslucenza,quieto schizzo" YounglingNoise="*ciac*,*spruzz*" Activity="riassorbire materia,ondulare,liquefarsi e rapprendersi" VillageActivity="tremare ritmicamente,ondulare,liquefarsi e rapprendersi" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per scopi di riassorbimento,per poterlo inghiottire,per assorbirlo" SacredThing="solidi platonici,melma,gelatina,fluidodinamica,la membrana" ArableLand="pozze di liquido,materia libera,gelatina" ValuedOre="materia,vita"/>
     <stag Name="HardMaterial" Value="membrana"/>
     <tag Name="SimpleConversation" Value="{{emote|*trasuda rumorosamente*}}~{{emote|*gorgoglio sommesso*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= spruzza."/>
+    <tag Name="PetResponse" Value="=subject.Name=: uno spruzzo."/>
   </object>
   <object Name="BaseReptile" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Giudizioso,Cauto,Astuto,Caldo,Abbronzato dal sole,Immobile"/>
@@ -93,7 +93,7 @@
     <xtagTextFragments Skin="scaglie" PoeticFeatures="immobilità pietrosa,iridescenza,occhi a palpebre pesanti" YounglingNoise="*ssss*" Activity="scaldarsi al sole,sdraiarsi su rocce calde,sibilare sotto la Luna degli Scarabei,inghiottire insetti" VillageActivity="scaldarsi al sole,sdraiarsi su rocce calde,sibilare sotto la Luna degli Scarabei" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,su cui sedermi per tenermi caldo,a cui sibilare" SacredThing="rocce calde,il sole salino,larve di insetti,calore,tane" ArableLand="rocce calde" ValuedOre="larve di insetti,rocce calde"/>
     <stag Name="HardMaterial" Value="scaglia"/>
     <tag Name="SimpleConversation" Value="{{w|*sibilo sommesso*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= sibila."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un sibilo."/>
   </object>
   <object Name="BaseFrog" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Giudizioso,Cauto,Astuto,Caldo,Abbronzato dal sole,Immobile"/>
@@ -102,13 +102,13 @@
     <xtagTextFragments Skin="pelle" PoeticFeatures="immobilità pietrosa,iridescenza,occhi a palpebre pesanti" YounglingNoise="*bthp*" Activity="scaldarsi al sole,sdraiarsi su rocce calde,gracidare sotto la Luna degli Scarabei,inghiottire insetti" VillageActivity="scaldarsi al sole,sdraiarsi su rocce calde,gracidare sotto la Luna degli Scarabei" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,su cui sedermi per tenermi caldo,a cui gracidare" SacredThing="rocce calde,il sole salino,larve di insetti,calore,stagni" ArableLand="rocce calde" ValuedOre="larve di insetti,rocce calde"/>
     <stag Name="HardMaterial" Value="osso"/>
     <tag Name="SimpleConversation" Value="{{emote|*gracida*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= gracchia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un gracidio."/>
   </object>
   <object Name="BaseSpider" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Astuto,Cauto,Erudito,Grande,Gigante,Multipodale"/>
     <tag Name="HeroNameTitleMayorSyn" Value="tessitore,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Tessitore,Sindaco,Anziano"/>
-    <xtagTextFragments Skin="chitina" PoeticFeatures="otto zampe,cento lenti,portamento senza età" YounglingNoise="*click*" Activity="aspettare insetti erranti" VillageActivity="tessere ragnatele nelle nostre case" SacredThing="teoria dei grafi"/>
+    <xtagTextFragments Skin="chitina" PoeticFeatures="otto zampe,cento lenti,portamento senza età" YounglingNoise="*clic*" Activity="aspettare insetti erranti" VillageActivity="tessere ragnatele nelle nostre case" SacredThing="teoria dei grafi"/>
     <stag Name="HardMaterial" Value="chitina"/>
     <tag Name="SimpleConversation" Value="{{emote|*tesse pigramente*}}"/>
   </object>
@@ -116,7 +116,7 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Cauto,Erudito,Grande,Gigante,Lungo,Grosso,Spesso"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dio stella,sindaco stella,anziana stella"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dio Stella,Sindaco Stella,Anziana Stella"/>
-    <xtagTextFragments Skin="branchie" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*xxxff*" Activity="vagare sulla curvatura" VillageActivity="trascinarsi qua e là,essere inscrutabile" SacredThing="alterità,pentaloge,quinconce"/>
+    <xtagTextFragments Skin="branchie" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*xxxff*" Activity="vagare sulla curvatura" VillageActivity="trascinarsi qua e là,essere inscrutabile" SacredThing="alterità,pentalogie,quinconci"/>
     <stag Name="HardMaterial" Value="spine"/>
     <tag Name="SimpleConversation" Value="{{emote|*inscrutabilmente esistente*}}"/>
     <tag Name="PetResponse" Value="{{emote|*xxxff*}}"/>
@@ -125,40 +125,40 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Cauto,Erudito,Grande,Gigante,Dal guscio ornato,Lento,Simile a una pietra"/>
     <tag Name="HeroNameTitleMayorSyn" Value="saggio,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Saggio,Sindaco,Anziano"/>
-    <xtagTextFragments Skin="cheratina" PoeticFeatures="immobilità pietrosa,portamento senza età,occhi a palpebre pesanti" YounglingNoise="*croak*" Activity="camminare a fatica,dentro i gusci,sonnecchiare all'ombra" VillageActivity="dormire dentro il suo guscio" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,da nascondere nel mio guscio" SacredThing="il santuario di un luogo cavo,il carapace,verdure,pace e tranquillità,la casa" ArableLand="prati silenziosi,angoli ombrosi" ValuedOre="pace e tranquillità"/>
+    <xtagTextFragments Skin="cheratina" PoeticFeatures="immobilità pietrosa,portamento senza età,occhi a palpebre pesanti" YounglingNoise="*cra*" Activity="camminare a fatica,dentro i gusci,sonnecchiare all'ombra" VillageActivity="dormire dentro il suo guscio" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,da nascondere nel mio guscio" SacredThing="il santuario di un luogo cavo,il carapace,verdure,pace e tranquillità,la casa" ArableLand="prati silenziosi,angoli ombrosi" ValuedOre="pace e tranquillità"/>
     <stag Name="HardMaterial" Value="guscio"/>
     <tag Name="SimpleConversation" Value="{{emote|*sniffa e starnutisce*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= gracchia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un roco gracchiare."/>
   </object>
   <object Name="BaseUrchin" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Cauto,Erudito,Grande,Gigante,Ampio,Bulboso"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dio dei ricci,sindaco dei ricci,anziano riccio"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dio dei Ricci,Sindaco dei Ricci,Anziano Riccio"/>
-    <xtagTextFragments Skin="anelli" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*undulate*" Activity="ondulare serenamente" VillageActivity="bagnarsi nei nostri stufati,ondulare vicino ai nostri stufati" SacredThing="non avere né braccia né gambe né testa"/>
+    <xtagTextFragments Skin="anelli" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*ondula*" Activity="ondulare serenamente" VillageActivity="bagnarsi nei nostri stufati,ondulare vicino ai nostri stufati" SacredThing="non avere né braccia né gambe né testa"/>
     <stag Name="HardMaterial" Value="spine"/>
     <tag Name="SimpleConversation" Value="{{w|*ondula pigramente*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= ondeggia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un lento ondulare."/>
   </object>
   <object Name="BaseWorm" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Cauto,Erudito,Grande,Gigante,Lungo,Grosso,Spesso"/>
     <tag Name="HeroNameTitleMayorSyn" Value="dio dei vermi,sindaco dei vermi,anziano verme"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Dio dei Vermi,Sindaco dei Vermi,Anziano Verme"/>
-    <xtagTextFragments Skin="anelli" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*slither*" Activity="scavare tunnel nella terra" VillageActivity="bagnarsi nei nostri stufati,trasformare i nostri stufati in stufati di vermi" SacredThing="non avere né braccia né gambe"/>
+    <xtagTextFragments Skin="anelli" PoeticFeatures="ondulazione,semplicità geometrica,portamento senza età" YounglingNoise="*striscia*" Activity="scavare tunnel nella terra" VillageActivity="bagnarsi nei nostri stufati,trasformare i nostri stufati in stufati di vermi" SacredThing="non avere né braccia né gambe"/>
     <stag Name="HardMaterial" Value="bozzolo"/>
     <tag Name="SimpleConversation" Value="{{emote|*ondula pigramente*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= striscia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un sinuoso strisciare."/>
   </object>
   <object Name="Robot" Load="Merge">
-    <tag Name="PetResponse" Value="=subject.T= emette bip e boop."/>
+    <tag Name="PetResponse" Value="=subject.Name=: bip e bop."/>
     <stag Name="HardMaterial" Value="involucro"/>
   </object>
   <object Name="BaseRobot" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Infallibile,Aggiornato,Antiruggine,Oracolare,Simile all'uomo,Simile alla donna,Senza perdite,Invariante,Certo"/>
     <tag Name="HeroNameTitleMayorSyn" Value="veggente,amministratore,oracolo,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Veggente,Amministratore,Oracolo,Sindaco,Anziano"/>
-    <xtagTextFragments Skin="telaio" PoeticFeatures="lucentezza del cromo,diodi lampeggianti,prese d'aria" YounglingNoise="*beep*,*boop*" Activity="ricomporre significato da secoli di flip di bit" VillageActivity="emettere un impulso monotono" SacredThing="vita meccanica"/>
+    <xtagTextFragments Skin="telaio" PoeticFeatures="lucentezza del cromo,diodi lampeggianti,prese d'aria" YounglingNoise="*bip*,*bop*" Activity="ricomporre significato da secoli di inversioni di bit" VillageActivity="emettere un impulso monotono" SacredThing="vita meccanica"/>
     <stag Name="HardMaterial" Value="involucro"/>
-    <tag Name="SimpleConversation" Value="{{emote|*beep boop*}}~{{emote|*boop beep*}}~{{emote|*beep boop beep*}}~{{emote|*boop beep boop*}}"/>
+    <tag Name="SimpleConversation" Value="{{emote|*bip bop*}}~{{emote|*bop bip*}}~{{emote|*bip bop bip*}}~{{emote|*bop bip bop*}}"/>
   </object>
   <object Name="BaseMiner" Load="Merge">
     <part Name="Render" DisplayName="minatore"/>
@@ -176,9 +176,9 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Meditativo,Saggio,Sensato,Astuto,Grande,Vivace,Giudizioso"/>
     <tag Name="HeroNameTitleMayorSyn" Value="re,regina,sindaco,anziano"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Re,Regina,Sindaco,Anziano"/>
-    <xtagTextFragments Skin="pelliccia" PoeticFeatures="spalle imponenti,sguardo gentile,occhi pensierosi" YounglingNoise="*hoot*" Activity="ammazzare le cose a bastonate" VillageActivity="sedersi in una posa meditativa" SacredThing="bacche e ramoscelli"/>
+    <xtagTextFragments Skin="pelliccia" PoeticFeatures="spalle imponenti,sguardo gentile,occhi pensierosi" YounglingNoise="*uh uh*" Activity="ammazzare le cose a bastonate" VillageActivity="sedersi in una posa meditativa" SacredThing="bacche e ramoscelli"/>
     <tag Name="SimpleConversation" Value="{{emote|*si percuote il petto*}}"/>
-    <tag Name="PetResponse" Value="=subject.T= balbetta."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un balbettio sconnesso."/>
   </object>
   <object Name="BaseBaboon" Load="Merge">
     <part Name="Render" DisplayName="babbuino"/>
@@ -195,7 +195,7 @@
     <part Name="Description" Short="Il vento preme una thawb sbiancata dal sole e un abito da collo contro una forma umanoide. Il tessuto è ricamato in modo da riecheggiare i motivi nel sale."/>
   </object>
   <object Name="BaseMopango" Load="Merge">
-    <xtagTextFragments YounglingNoise="*squeak*" Activity="trovare artefatti strani" VillageActivity="comunicare con gli oggetti" SacredThing="la Kasaphescenza"/>
+    <xtagTextFragments YounglingNoise="*squit*" Activity="trovare artefatti strani" VillageActivity="comunicare con gli oggetti" SacredThing="la Kasaphescenza"/>
   </object>
   <object Name="Mopango Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavere mopango"/>
@@ -212,17 +212,17 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Erudito,Sensato,Sofico,Frondoso,Verdeggiante,Fiorito,Antico,Maturo"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sultano,monarca,sindaco-pianta,anziana-pianta"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultano,Monarca,Sindaco-Pianta,Anziana-Pianta"/>
-    <xtagTextFragments Skin="cuticola" PoeticFeatures="radici intrecciate,quieta immobilità,portamento verdeggiante" YounglingNoise="*sway*" Activity="scaldarsi al sole,ondeggiare nel vento,affondare le radici nel terreno,essere strisciata dagli insetti" VillageActivity="scaldarsi al sole,affondare le radici nel terreno,ondeggiare nel vento" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per seppellire nel terreno,per impressionare le altre piante" SacredThing="anidride carbonica,il sole,l'acqua,affondare le radici,bere acqua dal terreno,ogni sfumatura di verde" ArableLand="abbondante luce solare" ValuedOre="acqua,anidride carbonica,luce solare"/>
+    <xtagTextFragments Skin="cuticola" PoeticFeatures="radici intrecciate,quieta immobilità,portamento verdeggiante" YounglingNoise="*ondeggia*" Activity="scaldarsi al sole,ondeggiare nel vento,affondare le radici nel terreno,essere strisciata dagli insetti" VillageActivity="scaldarsi al sole,affondare le radici nel terreno,ondeggiare nel vento" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per seppellire nel terreno,per impressionare le altre piante" SacredThing="anidride carbonica,il sole,l'acqua,affondare le radici,bere acqua dal terreno,ogni sfumatura di verde" ArableLand="abbondante luce solare" ValuedOre="acqua,anidride carbonica,luce solare"/>
     <stag Name="Plank" Value="tavola"/>
     <stag Name="HardMaterial" Value="legno"/>
     <tag Name="SimpleConversation" Value="{{emote|*La pianta non dà alcun segno di comprensione*.}}"/>
-    <tag Name="PetResponse" Value="=subject.T= si dondola dolcemente."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un dolce dondolio."/>
   </object>
   <object Name="MutatedPlant" Load="Merge">
     <tag Name="HeroNameTitleMayorSyn" Value="sindaco-pianta,anziana-pianta"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sindaco-Pianta,Anziana-Pianta"/>
-    <xtagTextFragments Skin="cuticola" PoeticFeatures="radici intrecciate,quieta immobilità,portamento verdeggiante" YounglingNoise="*sway*" Activity="scaldarsi al sole,ondeggiare nel vento,affondare le radici nel terreno,essere strisciata dagli insetti" VillageActivity="scaldarsi al sole,affondare le radici nel terreno,ondeggiare nel vento" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per seppellire nel terreno,per impressionare le altre piante" SacredThing="anidride carbonica,il sole,l'acqua,affondare le radici,bere acqua dal terreno,ogni sfumatura di verde" ArableLand="abbondante luce solare" ValuedOre="acqua,anidride carbonica,luce solare"/>
-    <tag Name="PetResponse" Value="=subject.T= si dondola dolcemente."/>
+    <xtagTextFragments Skin="cuticola" PoeticFeatures="radici intrecciate,quieta immobilità,portamento verdeggiante" YounglingNoise="*ondeggia*" Activity="scaldarsi al sole,ondeggiare nel vento,affondare le radici nel terreno,essere strisciata dagli insetti" VillageActivity="scaldarsi al sole,affondare le radici nel terreno,ondeggiare nel vento" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per seppellire nel terreno,per impressionare le altre piante" SacredThing="anidride carbonica,il sole,l'acqua,affondare le radici,bere acqua dal terreno,ogni sfumatura di verde" ArableLand="abbondante luce solare" ValuedOre="acqua,anidride carbonica,luce solare"/>
+    <tag Name="PetResponse" Value="=subject.Name=: un dolce dondolio."/>
     <stag Name="Plank" Value="striscia"/>
     <stag Name="HardMaterial" Value="stelo"/>
   </object>
@@ -245,20 +245,20 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Erudito,Sensato,Sofico,Frangiato,Pallido,Fecondo,Antico,Sporifero"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sultano,monarca,sindaco-fungo,anziano-fungo"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultano,Monarca,Sindaco-Fungo,Anziano-Fungo"/>
-    <xtagTextFragments Skin="gambo" PoeticFeatures="branchie ansimanti,turgidezza,fame di cose morte" YounglingNoise="*squish*" Activity="scaldarsi all'ombra" VillageActivity="scaldarsi all'ombra" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="biomassa necrotica" ArableLand="cadaveri maturi" ValuedOre="materia organica"/>
+    <xtagTextFragments Skin="gambo" PoeticFeatures="branchie ansimanti,turgidezza,fame di cose morte" YounglingNoise="*ciac*" Activity="scaldarsi all'ombra" VillageActivity="scaldarsi all'ombra" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="biomassa necrotica" ArableLand="cadaveri maturi" ValuedOre="materia organica"/>
     <stag Name="HardMaterial" Value="carne"/>
-    <tag Name="PetResponse" Value="=subject.T= schiaccia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un suono molle e umido."/>
   </object>
   <object Name="MutatedFungus" Load="Merge">
     <tag Name="HeroNameTitleWiseDescriptor" Value="Saggio,Sapiente,Erudito,Sensato,Sofico,Frangiato,Pallido,Fecondo,Antico,Sporifero"/>
     <tag Name="HeroNameTitleMayorSyn" Value="sultano,monarca,sindaco-fungo,anziano-fungo"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Sultano,Monarca,Sindaco-Fungo,Anziano-Fungo"/>
-    <xtagTextFragments PoeticFeatures="branchie ansimanti,turgidezza,fame di cose morte" YounglingNoise="*squish*" Activity="scaldarsi all'ombra" VillageActivity="scaldarsi all'ombra" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="biomassa necrotica" ArableLand="cadaveri maturi" ValuedOre="materia organica"/>
+    <xtagTextFragments PoeticFeatures="branchie ansimanti,turgidezza,fame di cose morte" YounglingNoise="*ciac*" Activity="scaldarsi all'ombra" VillageActivity="scaldarsi all'ombra" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="biomassa necrotica" ArableLand="cadaveri maturi" ValuedOre="materia organica"/>
     <stag Name="HardMaterial" Value="carne"/>
-    <tag Name="PetResponse" Value="=subject.T= schiaccia."/>
+    <tag Name="PetResponse" Value="=subject.Name=: un suono molle e umido."/>
   </object>
   <object Name="BaseNest" Load="Merge">
-    <xtagTextFragments YounglingNoise="*squish*" Activity="incubare larve" VillageActivity="incubare larve" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="nidificare" ArableLand="un posto umido" ValuedOre="umidità"/>
+    <xtagTextFragments YounglingNoise="*ciac*" Activity="incubare larve" VillageActivity="incubare larve" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale" SacredThing="nidificare" ArableLand="un posto umido" ValuedOre="umidità"/>
   </object>
   <object Name="NaturalWeapon" Load="Merge">
     <part Name="Description" Short=""/>
@@ -492,7 +492,7 @@
     <part Name="Description" Short="L'allevatore di maiali si curva nel caldo. Un cappello di cuoio consumato è abbassato sugli occhi e il sudore brilla sui ciuffi di peli sulle guance. Le sue mani sono incrostate di fango e sale."/>
   </object>
   <object Name="Prickler" Load="Merge">
-    <part Name="Render" DisplayName="{{g|prickler}}"/>
+    <part Name="Render" DisplayName="{{g|spinabulbo}}"/>
     <part Name="Description" Short="Noduli bulbosi di pianta sono raggruppati in varie dimensioni. Le spine trapassano la stuoia polverosa di ragnatele che li riveste."/>
   </object>
   <object Name="Qudzu" Load="Merge">
@@ -547,7 +547,7 @@
   <object Name="Snapjaw" Load="Merge">
     <part Name="Render" DisplayName="snapjaw"/>
     <part Name="Description" Short="Ciuffi di pelo ricoprono la pelle tesa su muscoli tesi. Si tiene dritto sulle zampe, ma sembra pronto a cadere su tutte e quattro. Il suo muso ringhia e le orecchie fremono. Abbaia, e la tribù iena risponde."/>
-    <xtagTextFragments YounglingNoise="*heh*,*heheh*,*heheheh*" Activity="cacciare e raccogliere,razziare villaggi,ululare alla Luna degli Scarabei,rosicchiare la carne dalle ossa" VillageActivity="dormire nei sacchi a pelo e sedersi sulle sedie,oziare in giro,leggere libri,sbucciare e mangiare musa,ululare alla luna,rosicchiare la carne dalle ossa scartate" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per ispirare la mia arte,per ispirare la mia poesia,a cui ringhiare inutilmente,come qualcosa a cui ululare,per essere la mia musa,per aiutare col lavoro in fattoria,per i giochi che facciamo sotto la Luna degli Scarabei" SacredThing="l'atto della procreazione,filosofia,le terre coltivate degli altri,ululare alla Luna degli Scarabei,ringhiare,rosicchiare la carne dalle ossa,alcol,grani della terra,frutta con nocciolo,arte,poesia,pasti caldi,pane e vino,ceramica,pittura" ArableLand="villaggi indifesi,contadini sventurati,le case delle creature sedentarie" ValuedOre="carne e ossa,carne fresca,tracce"/>
+    <xtagTextFragments YounglingNoise="*ehe*,*eheh*,*eheheh*" Activity="cacciare e raccogliere,razziare villaggi,ululare alla Luna degli Scarabei,rosicchiare la carne dalle ossa" VillageActivity="dormire nei sacchi a pelo e sedersi sulle sedie,oziare in giro,leggere libri,sbucciare e mangiare musa,ululare alla luna,rosicchiare la carne dalle ossa scartate" NeedsItemFor="per la mia collezione,per saziare la mia avidità,per il suo valore commerciale,per ispirare la mia arte,per ispirare la mia poesia,a cui ringhiare inutilmente,come qualcosa a cui ululare,per essere la mia musa,per aiutare col lavoro in fattoria,per i giochi che facciamo sotto la Luna degli Scarabei" SacredThing="l'atto della procreazione,filosofia,le terre coltivate degli altri,ululare alla Luna degli Scarabei,ringhiare,rosicchiare la carne dalle ossa,alcol,grani della terra,frutta con nocciolo,arte,poesia,pasti caldi,pane e vino,ceramica,pittura" ArableLand="villaggi indifesi,contadini sventurati,le case delle creature sedentarie" ValuedOre="carne e ossa,carne fresca,tracce"/>
   </object>
   <object Name="Snapjaw Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavere di snapjaw"/>
@@ -655,7 +655,7 @@
   <object Name="Projectile_GlowmothGaze" Load="Merge">
     <part Name="Render" DisplayName="{{G|lampo al neon}}"/>
     <part Name="Projectile" PassByVerb="guizzare"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Glowmoth Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavere di glowmoth"/>
@@ -914,7 +914,7 @@
     <tag Name="HeroNameTitleWiseDescriptor" Value="Prudente,Attento,Giudizioso,Protettivo,Intrepido,Saldo"/>
     <tag Name="HeroNameTitleMayorSyn" Value="anziano,gran-cerva,gran-cervo,gran-cervo-adulto"/>
     <tag Name="HeroNameTitleMayorSynCap" Value="Anziano,Gran-Cerva,Gran-Cervo,Gran-Cervo-Adulto"/>
-    <xtagTextFragments YounglingNoise="*bleat*" Activity="mantenere il lah addomesticato" VillageActivity="curare i nostri campi" SacredThing="la serenità della sicurezza"/>
+    <xtagTextFragments YounglingNoise="*beee*" Activity="mantenere il lah addomesticato" VillageActivity="curare i nostri campi" SacredThing="la serenità della sicurezza"/>
   </object>
   <object Name="Hindren Corpse" Load="Merge">
     <part Name="Render" DisplayName="cadavere hindren"/>
@@ -979,7 +979,7 @@
     <part Name="Description" Short="Un uovo greebled di metallo e vetro a circuiti fu pescato dalla chromefall per essere saldato e servire come centro di massa spirituale per un minian di woodsprogs. Il suo pannello sensoriale è fuso ai punti di giunzione con la stessa maschera dei propri creatori/sudditi, legato con nastri di crescita di muschio e filo."/>
   </object>
   <object Name="Agolfly" Load="Merge">
-    <part Name="Render" DisplayName="agolfly"/>
+    <part Name="Render" DisplayName="agolmosca"/>
     <part Name="Description" Short="Il suo torace è verrucoso di sacche metastatiche, e le zampe da mosca dipinte a puntini spasimano per cieco istinto. Una luce sinistra e itterica pervade il torace e accende il filamento sulle ali sottili come carta."/>
   </object>
   <object Name="Girshfly_Mandibles" Load="Merge">
@@ -993,7 +993,7 @@
     <part Name="Projectile" PassByVerb="ronzare"/>
   </object>
   <object Name="Agolmaggot" Load="Merge">
-    <part Name="Render" DisplayName="agolmaggot"/>
+    <part Name="Render" DisplayName="agolverme"/>
     <part Name="Description" Short="È un verme pallido e contorcente, e pustole di gas nocivo imbottiscono l'addome gonfio."/>
   </object>
   <object Name="YithMaggotBite" Load="Merge">
@@ -1014,7 +1014,7 @@
     <part Name="Render" DisplayName="{{Y|scimmia albina}} cadavere"/>
   </object>
   <object Name="BaseArconaut" Load="Merge">
-    <part Name="Render" DisplayName="arconaut"/>
+    <part Name="Render" DisplayName="arconauta"/>
     <part Name="Description" Short="Un cappuccio protegge il viso dal sole salino e dalle lampade alogene del sottosuolo abbandonato. Il suo mantello si gonfia attorno a una borsa di rottami legata in vita, e il nucleo è teso con la promessa dell'inseguimento."/>
   </object>
   <object Name="Barkbiter" Load="Merge">
@@ -1052,7 +1052,7 @@
     <part Name="Description" Short="I muscoli intrecciati lungo la colonna vertebrale si sono ridotti a quasi niente, e le pieghe nel kittel ornamentale cedono nella loro assenza. Vibra alla frequenza di un altro tempo-luogo."/>
   </object>
   <object Name="Drillbot" Load="Merge">
-    <part Name="Render" DisplayName="{{c|drillbot}}"/>
+    <part Name="Render" DisplayName="{{c|robot trivellatore}}"/>
     <part Name="Description" Short="Nodi lucenti ruotano sulla schiena di metallo a lastre e, dalla nuca, antenne argentate leccano e assaggiano l'aria. Attaccati ai moncherini delle braccia c'è una coppia di punte da trapano coniche mostruose, in rotazione, per polverizzare e scavare pietra o osso."/>
   </object>
   <object Name="Drillbot_Drill" Load="Merge">
@@ -1113,7 +1113,7 @@
     <part Name="Description" Short="Strati di pelle del nido si gonfiano e contraggono come se la cosa stesse respirando. Le sue cavità oscure brillano di larve che fremono per nascere."/>
   </object>
   <object Name="Girshworm" Load="Merge">
-    <part Name="Render" DisplayName="girshworm"/>
+    <part Name="Render" DisplayName="girshverme"/>
     <part Name="Description" Short="I nefridii ruttano e tremano lungo il tubo rigido dell'out-sofago. Le sue setae sono umide come radici che succhiano, e i segmenti spingono e tirano al ritmo lunare."/>
   </object>
   <object Name="Girshworm_Crush" Load="Merge">
@@ -1173,7 +1173,7 @@
     <part Name="Render" DisplayName="cadavere di rustacean"/>
   </object>
   <object Name="Sawhander" Load="Merge">
-    <part Name="Render" DisplayName="{{W|saw-hander}}"/>
+    <part Name="Render" DisplayName="{{W|manisega}}"/>
     <part Name="Description" Short="Cingoli d'acciaio ruotano attorno a un pignone motore, trasportando una colonna cromata e un array di sensori privo di caratteristiche. Attaccate alle braccia d'acciaio scanalate ci sono due grandi seghe rotanti, opacizzate dalla ruggine."/>
   </object>
   <object Name="Sawhander_Saw" Load="Merge">
@@ -1222,7 +1222,7 @@
   <object Name="Goatfolk" Load="Merge">
     <part Name="Render" DisplayName="gente-capra"/>
     <part Name="Description" Short="Una treccia di pelle di rana arrostita si tende sui pettorali gonfi e fissa una borsa all'anca. I suoi zoccoli sono macchiati di una miscela non classificata di sangue, e la saliva vola dalla bocca belante in un ciuffo di barba arruffata."/>
-    <xtagTextFragments YounglingNoise="*rrrraaah*,*rrraah*,*rrah*" Activity="abbuffarsi della carne delle bestie alla luce delle stelle" VillageActivity="speronare le cose con @their@ corna"/>
+    <xtagTextFragments YounglingNoise="*rrrraaah*,*rrraah*,*rrah*" Activity="abbuffarsi della carne delle bestie alla luce delle stelle" VillageActivity="prendere ogni cosa a cornate"/>
   </object>
   <object Name="Goatfolk_Horns" Load="Merge">
     <part Name="Render" DisplayName="corna ricce"/>
@@ -1319,7 +1319,7 @@
     <part Name="Render" DisplayName="artigiano torretta mitragliatrice"/>
   </object>
   <object Name="Cloneling" Load="Merge">
-    <part Name="Render" DisplayName="{{c|cloneling}}"/>
+    <part Name="Render" DisplayName="{{c|clonatore}}"/>
     <part Name="Description" Short="Una piramide di metallo spazzolato fluttua sul posto e porta un array di articolatori con stelo, alcuni che reggono bisturi, altri suturatori, e tutti gocciolanti con il beverone amniotico della vita."/>
   </object>
   <object Name="Cloneling_Scalpel" Load="Merge">
@@ -1408,7 +1408,7 @@
     <part Name="Render" DisplayName="{{C|pseudopodio gigante}}"/>
   </object>
   <object Name="Hyrkhound" Load="Merge">
-    <part Name="Render" DisplayName="{{Y|hyrkhound}}"/>
+    <part Name="Render" DisplayName="{{Y|mastino hyrk}}"/>
     <part Name="Description" Short="Un groviglio di pelo bruciato drappeggia i gioghi di un mastino ringhiante e cattivo, e due lunghezze di osso canino acuto gocciolano la saliva sbiancante."/>
   </object>
   <object Name="Hyrkhound_Bite" Load="Merge">
@@ -1419,7 +1419,7 @@
     <part Name="Description" Short="La sua pinna a vela aquilone e l'ampio aspetto sporgono nel bassorilievo di pietra dei fregi, nell'inchiostro sbavato dei margini, nelle ossa fotoniche della scultura luminosa. Ovunque lo sguardo mediato si volga, l'ixlthyxl si materializza. Ma vederne uno nel mondo denso e naturale di legno, corallo e edera? Cosa significa?"/>
   </object>
   <object Name="Juice Sap" Load="Merge">
-    <part Name="Render" DisplayName="juice sap"/>
+    <part Name="Render" DisplayName="succhiacorrente"/>
     <part Name="Description" Short="La corrente sale lungo la lunghezza di una proboscide ad ago, e le vene circuitali incise sotto le ali brillano."/>
   </object>
   <object Name="Livid Creeper" Load="Merge">
@@ -1453,7 +1453,7 @@
     <part Name="Description" Short="La tesa del cappello sgualcita proietta un'ombra sull'enigma senza volto, e solo una manciata di peli del mento sfuggono alla luce. Indossa una tunica cimmeriana tessuta da lana a nastri e ricamata in polvere, e le dita battono al ritmo lunare."/>
   </object>
   <object Name="Plastronoid" Load="Merge">
-    <part Name="Render" DisplayName="plastronoid"/>
+    <part Name="Render" DisplayName="plastronoide"/>
     <part Name="Description" Short="Rondure di cromo si lanciano lungo le orbite di un giroscopio magnetico invisibile. A intervalli imperscrutabili, una fuoriesce dal piano trasverso con violento slancio."/>
   </object>
   <object Name="Plastronoid_Whacker" Load="Merge">
@@ -1613,13 +1613,13 @@
     <part Name="Render" DisplayName="zampa mediana spinosa"/>
   </object>
   <object Name="Aloe Fugues" Load="Merge">
-    <part Name="Render" DisplayName="aloe fugues"/>
+    <part Name="Render" DisplayName="aloe fughe"/>
     <part Name="Description" Short="Canali fogliari screziati si dispiegano a rosetta. Portano tutti le stesse imperfezioni."/>
   </object>
   <object Name="Baetyl" Load="Merge">
     <part Name="Render" DisplayName="{{G|baetyl}}"/>
-    <part Name="PartsGas" NameForStatus="ParticulateRepulsion"/>
-    <xtagTextFragments Skin="chassis" PoeticFeatures="lucentezza al cromo,diodi lampeggianti,prese d'aria" YounglingNoise="*beep*,*boop*" Activity="ricomporre significato da secoli di inversioni di bit" VillageActivity="emettere un impulso monotono" SacredThing="vita meccanica"/>
+    <part Name="PartsGas" NameForStatus="RepulsioneParticellare"/>
+    <xtagTextFragments Skin="telaio" PoeticFeatures="lucentezza del cromo,diodi lampeggianti,prese d'aria" YounglingNoise="*bip*,*bop*" Activity="ricomporre significato da secoli di inversioni di bit" VillageActivity="emettere un impulso monotono" SacredThing="vita meccanica"/>
   </object>
   <object Name="SparkingBaetyl" Load="Merge">
     <part Name="Render" DisplayName="{{W|baetyl scintillante}}"/>
@@ -1639,7 +1639,7 @@
     <part Name="Food" Message="La carne sa di segatura senza tempo."/>
   </object>
   <object Name="Boosterbot" Load="Merge">
-    <part Name="Render" DisplayName="{{B|boosterbot}}"/>
+    <part Name="Render" DisplayName="{{B|robot potenziatore}}"/>
     <part Name="Description" Short="Una faccia a sella di materiale metallico scrutabile mostra pittogrammi di guarigione e trasformazione. Ruota su un cardine che si biforca in due braccia di cromo, ciascuna dotata di una mano a scatto rapido con dita scanalate per il potenziamento."/>
   </object>
   <object Name="Boosterbot_Claw" Load="Merge">
@@ -1665,7 +1665,7 @@
     <part Name="Description" Short="La materia organica viene liquefatta dagli agenti della decomposizione e pressurizzata dagli spazi angusti in forme prismatoidi. Galvanizzata da un istinto affine alla fame, l'entità gelatinosa ora si estrude in avanti in forma di prisma."/>
   </object>
   <object Name="Gyrohumor" Load="Merge">
-    <part Name="Render" DisplayName="gyrohumor"/>
+    <part Name="Render" DisplayName="giroumore"/>
     <part Name="Description" Short="Gli umori sono i frammenti erosi della terra: polvere scagliata da un muro di scisto millenario, salamoia che cola attraverso una crepa sottilissima nel cromo, rugiada aggrappata all'imboccatura di un tubo dopo che ha eruttato il suo vapore settico. Nelle condizioni giuste, a scale temporali impenetrabili ai conoscenti, i frammenti vengono ammucchiati dalla geometria dell'entropia e ridati forma di materia prima."/>
   </object>
   <object Name="Gyrohumor_Pseudopod" Load="Merge">
@@ -1701,11 +1701,11 @@
     <part Name="Render" DisplayName="artigiano di torrette laser"/>
   </object>
   <object Name="Ickslug" Load="Merge">
-    <part Name="Render" DisplayName="ickslug"/>
+    <part Name="Render" DisplayName="lumacaccia"/>
     <part Name="Description" Short="Una distesa inzuppata di tessuto molle si salda al pavimento. Crolla di vita ardente."/>
   </object>
   <object Name="Ickslug Bite" Load="Merge">
-    <part Name="VibroWeapon" NameForStatus="VibroTeeth"/>
+    <part Name="VibroWeapon" NameForStatus="VibroDenti"/>
   </object>
   <object Name="Irritable Palm" Load="Merge">
     <part Name="Render" DisplayName="palma irritabile"/>
@@ -1733,7 +1733,7 @@
   </object>
   <object Name="Molting Basilisk Bite" Load="Merge">
     <part Name="Render" DisplayName="morso pietroso"/>
-    <part Name="VibroWeapon" NameForStatus="VibroTeeth"/>
+    <part Name="VibroWeapon" NameForStatus="VibroDenti"/>
   </object>
   <object Name="Molting Basilisk Husk" Load="Merge">
     <part Name="Render" DisplayName="spoglia di basilisco in muta"/>
@@ -1745,7 +1745,7 @@
   </object>
   <object Name="Point-Defense Laser" Load="Merge">
     <part Name="Render" DisplayName="laser di difesa puntuale"/>
-    <part Name="RespondToEvent" NameForStatus="TrackingDataProcessor"/>
+    <part Name="RespondToEvent" NameForStatus="ProcessoreDatiTracciamento"/>
     <part Name="Description" Short="È un mezzo occhio robotico sormontato da un telaio biforcuto e abbellito con ciglia antenna. Un minuscolo canna sbuca dalla sua pupilla e vibra. La palpebra interna è articolata, permettendo al drone di scansionare i proiettili in arrivo e abbatterli."/>
   </object>
   <object Name="Bot Mallet" Load="Merge">
@@ -1778,7 +1778,7 @@
     <part Name="Render" DisplayName="mano rossa"/>
   </object>
   <object Name="Rimewyk" Load="Merge">
-    <part Name="Render" DisplayName="rimewyk"/>
+    <part Name="Render" DisplayName="brinalucerta"/>
     <part Name="Description" Short="Granelli di polvere congelati per eoni pietrosi marmorano il giogolare di un'iguana blu gigante."/>
   </object>
   <object Name="Rimewyk_Bite" Load="Merge">
@@ -1939,7 +1939,7 @@
   <object Name="ProjectileLightLock" Load="Merge">
     <part Name="Render" DisplayName="{{W|fotone grasso}}"/>
     <part Name="Projectile" PassByVerb="crepitare"/>
-    <part Name="TreatAsSolid" Message="L'oscurità divora =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Eaters' Crest" Load="Merge">
     <part Name="Render" DisplayName="{{Y|cresta dei Mangiatori}}"/>
@@ -2088,7 +2088,7 @@
     <part Name="Render" DisplayName="pala per la cenere"/>
   </object>
   <object Name="Vantabud" Load="Merge">
-    <part Name="Render" DisplayName="vantabud"/>
+    <part Name="Render" DisplayName="bocciolo vanta"/>
     <part Name="Description" Short="Petali scuri si inclinano verso un punto interiore di armonia e formano la promessa di un bellissimo calice floreale. La luce gocciola dal confine della sua influenza e si infiltra nel vuoto."/>
   </object>
   <object Name="BaseElderBreather" Load="Merge">
@@ -2197,7 +2197,7 @@
   <object Name="ProjectileLaserColumn" Load="Merge">
     <part Name="Render" DisplayName="{{Y|colonna laser}}"/>
     <part Name="Projectile" PassByVerb="ronza"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Eigenturret Tinker" Load="Merge">
     <part Name="Render" DisplayName="meccanico eigenturret"/>
@@ -2262,7 +2262,7 @@
   <object Name="ProjectileStoneGaze" Load="Merge">
     <part Name="Render" DisplayName="{{K|sguardo funesto}}"/>
     <part Name="Projectile" PassByVerb="crepita"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Memory Eater" Load="Merge">
     <part Name="Render" DisplayName="mangiamemorie"/>
@@ -2422,7 +2422,7 @@
   <object Name="ProjectileCrungleGaze" Load="Merge">
     <part Name="Render" DisplayName="{{B|sguardo crunglente}}"/>
     <part Name="Projectile" PassByVerb="svolazza"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Sated Dreamcrungle" Load="Merge">
     <part Name="Render" DisplayName="dreamcrungle sazio"/>
@@ -2438,7 +2438,7 @@
   <object Name="ProjectileNaserCannon" Load="Merge">
     <part Name="Render" DisplayName="{{K|raggio naser}}"/>
     <part Name="Projectile" PassByVerb="ronza"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Gamma Moth" Load="Merge">
     <part Name="Render" DisplayName="falena gamma"/>
@@ -2451,7 +2451,7 @@
   <object Name="ProjectileGammaMothGaze" Load="Merge">
     <part Name="Render" DisplayName="{{M|lampo di luce}}"/>
     <part Name="Projectile" PassByVerb="guizza"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Grand Newfather" Load="Merge">
     <part Name="Render" DisplayName="grande nuovo padre"/>
@@ -2532,7 +2532,7 @@
     <part Name="Description" Short="Una forma bianca crolla come una città collinare abbandonata. I suoi gagliardetti viola sono fermi."/>
   </object>
   <object Name="Vantabloom" Load="Merge">
-    <part Name="Render" DisplayName="vantabloom"/>
+    <part Name="Render" DisplayName="fiore vanta"/>
     <part Name="Description" Short="Petali scuri si inclinano verso un punto interiore di armonia e formano un bellissimo calice floreale. La luce gocciola dal confine della sua influenza e si infiltra nel vuoto."/>
   </object>
   <object Name="Zero Jell" Load="Merge">
@@ -2566,7 +2566,7 @@
   <object Name="ProjectileShoulderMountedLightCannon" Load="Merge">
     <part Name="Render" DisplayName="{{Y|raggio protonico}}"/>
     <part Name="Projectile" PassByVerb="crepita"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="VehicleTemplarMech3" Load="Merge">
     <part Name="Render" DisplayName="mecha del tempio mk II"/>
@@ -2586,7 +2586,7 @@
   <object Name="ProjectileVerticalLauncher" Load="Merge">
     <part Name="Render" DisplayName="{{b|raggio di mira}}"/>
     <part Name="Projectile" PassByVerb="sfreccia"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="VLImpactTarget" Load="Merge">
     <part Name="Render" DisplayName=""/>
@@ -2642,7 +2642,7 @@
   </object>
   <object Name="Barathrumite Tinker" Load="Merge">
     <part Name="Render" DisplayName="meccanico"/>
-    <part Name="DisplayNameFactionAdjective" FactionAdjective="Barathrumite" NonFactionAdjective="urshiib"/>
+    <part Name="DisplayNameFactionAdjective" FactionAdjective="Barathrumita" NonFactionAdjective="urshiib"/>
   </object>
   <object Name="Barathrumite Arconaut" Load="Merge">
     <part Name="Render" DisplayName="arconauta"/>
@@ -3124,13 +3124,13 @@
     <part Name="Render" DisplayName="morso cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Bite" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic bite}}"/>
+    <part Name="Render" DisplayName="{{c|morso cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Pistil" Load="Merge">
     <part Name="Render" DisplayName="pistillo cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Pistil" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic pistil}}"/>
+    <part Name="Render" DisplayName="{{c|pistillo cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Claw" Load="Merge">
     <part Name="Render" DisplayName="artiglio cherubico"/>
@@ -3139,82 +3139,82 @@
     <part Name="Render" DisplayName="artiglio cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Claw" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic claw}}"/>
+    <part Name="Render" DisplayName="{{c|artiglio cherubico meccanico}}"/>
   </object>
   <object Name="Mechanical Cherubic Hand Claw" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic claw}}"/>
+    <part Name="Render" DisplayName="{{c|artiglio cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Fist" Load="Merge">
     <part Name="Render" DisplayName="pugno cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Fist" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic fist}}"/>
+    <part Name="Render" DisplayName="{{c|pugno cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Nodule" Load="Merge">
     <part Name="Render" DisplayName="nodulo cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Nodule" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic nodule}}"/>
+    <part Name="Render" DisplayName="{{c|nodulo cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Handle" Load="Merge">
     <part Name="Render" DisplayName="impugnatura cherubica"/>
   </object>
   <object Name="Mechanical Cherubic Handle" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic handle}}"/>
+    <part Name="Render" DisplayName="{{c|impugnatura cherubica meccanica}}"/>
   </object>
   <object Name="Cherubic Strangle" Load="Merge">
     <part Name="Render" DisplayName="strangolamento cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Strangle" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic stranglehold}}"/>
+    <part Name="Render" DisplayName="{{c|strangolamento cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Spines" Load="Merge">
     <part Name="Render" DisplayName="spine cherubiche"/>
   </object>
   <object Name="Mechanical Cherubic Spines" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic spines}}"/>
+    <part Name="Render" DisplayName="{{c|spine cherubiche meccaniche}}"/>
   </object>
   <object Name="Cherubic Bark" Load="Merge">
     <part Name="Render" DisplayName="corteccia cherubica"/>
   </object>
   <object Name="Mechanical Cherubic Bark" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic bark}}"/>
+    <part Name="Render" DisplayName="{{c|corteccia cherubica meccanica}}"/>
   </object>
   <object Name="Cherubic Spade" Load="Merge">
     <part Name="Render" DisplayName="vanga cherubica"/>
   </object>
   <object Name="Mechanical Cherubic Spade" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic spade}}"/>
+    <part Name="Render" DisplayName="{{c|vanga cherubica meccanica}}"/>
   </object>
   <object Name="Cherubic Bands" Load="Merge">
     <part Name="Render" DisplayName="fasce cherubiche"/>
   </object>
   <object Name="Mechanical Cherubic Bands" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic bands}}"/>
+    <part Name="Render" DisplayName="{{c|fasce cherubiche meccaniche}}"/>
   </object>
   <object Name="Cherubic Pseudopod" Load="Merge">
     <part Name="Render" DisplayName="pseudopodio cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Pseudopod" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic pseudopod}}"/>
+    <part Name="Render" DisplayName="{{c|pseudopodio cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Foot" Load="Merge">
     <part Name="Render" DisplayName="piede cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Foot" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic foot}}"/>
+    <part Name="Render" DisplayName="{{c|piede cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Kick" Load="Merge">
     <part Name="Render" DisplayName="calcio cherubico"/>
   </object>
   <object Name="Mechanical Cherubic Kick" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic kick}}"/>
+    <part Name="Render" DisplayName="{{c|calcio cherubico meccanico}}"/>
   </object>
   <object Name="Cherubic Talons" Load="Merge">
     <part Name="Render" DisplayName="artigli cherubici"/>
   </object>
   <object Name="Mechanical Cherubic Talons" Load="Merge">
-    <part Name="Render" DisplayName="{{c|mechanical cherubic talons}}"/>
+    <part Name="Render" DisplayName="{{c|artigli cherubici meccanici}}"/>
   </object>
   <object Name="BaseNephal" Load="Merge">
     <part Name="Render" DisplayName="nephal"/>
@@ -3227,9 +3227,9 @@
     <part Name="Render" DisplayName="artiglio"/>
   </object>
   <object Name="ProjectileIrisdualBeam" Load="Merge">
-    <part Name="Render" DisplayName="{{rainbow|flash of neon}}"/>
+    <part Name="Render" DisplayName="{{rainbow|lampo al neon}}"/>
     <part Name="Projectile" PassByVerb="guizzare"/>
-    <part Name="TreatAsSolid" Message="L'oscurità consuma =subject.t=!"/>
+    <part Name="TreatAsSolid" Message="=subject.Name= — preda dell'oscurità!"/>
   </object>
   <object Name="Agolgot" Load="Merge">
     <part Name="Render" DisplayName="Agolgot"/>
@@ -3973,7 +3973,7 @@
     <part Name="Description" Short="Tutta muscolatura agile e dura vigilanza, Neelahind diventa la sua occupazione come guardiana di Bey Lah. Sboccia per riempire le falde dell'armatura di esso, ma l'occhio attento che incontra il suo scorge una verità segreta: dentro il corpo robusto e solido della guerriera si nasconde una faundren spaventata e confusa."/>
   </object>
   <object Name="Keh" Load="Merge">
-    <part Name="Render" DisplayName="Hindriarch Keh"/>
+    <part Name="Render" DisplayName="Hindriarca Keh"/>
     <xtagGrammar Proper="true"/>
     <part Name="Description" Short="Il tempo ha messo rughe nelle orecchie di esso e un profondo solco nella gola di esso. La voce acuta così prodotta avvia e ferma il moto della vita nel prato. L'arco della tradizione l'ha nominata Hindriarch, iscritto nel taglio a ghirlanda dei capelli di esso, e il declino del tempo l'ha resa un punto di riferimento nelle menti delle faundren come Grand-Doe. Per tutti a Bey Lah, è la legge sovrana."/>
   </object>
@@ -4086,7 +4086,7 @@
   <object Name="Asphodel" Load="Merge">
     <part Name="Render" DisplayName="Asphodel"/>
     <part Name="Titles" Primary="Conte di Omonporch"/>
-    <part Name="Description" Short="Asphodel (chiamata la Bella) =subject.verb:turn= le sue antere inclinate ad angoli seducenti. Tutti i dorati brillanti del sole del raccolto e della buccia di banana sono guarnizioni alla fragile bellezza del suo petalo. Rivendica la linea estetica di Hegelrut, e da quell'argomentazione fiorisce il suo diritto su Omonporch e l'intera Grande Ombra del boschetto."/>
+    <part Name="Description" Short="Asphodel (che chiamano l'Amabile) volge le antere oscillanti ad angoli seducenti. Tutti gli ori splendenti del sole del raccolto e della buccia di musa non sono che guarnizione alla fragile bellezza del suo petalo. Rivendica la discendenza estetica di Hegelrut, e da tale argomento fiorisce il suo diritto su Omonporch e sull'intera Grande Ombra del boschetto."/>
     <xtagGrammar Proper="true"/>
     <tag Name="PronounSet" Value="xe/xem/xyr"/>
   </object>

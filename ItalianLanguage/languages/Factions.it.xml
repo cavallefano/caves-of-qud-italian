@@ -24,7 +24,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <faction Name="Joppa" DisplayName="abitanti di Joppa" FormatWithArticle="true" />
   <faction Name="Kyakukya" DisplayName="abitanti di Kyakukya" FormatWithArticle="true" />
   <faction Name="Ezra" DisplayName="abitanti di Ezra" FormatWithArticle="true" />
-  <faction Name="Snapjaws" DisplayName="snapjaws" />
+  <faction Name="Snapjaws" DisplayName="snapjaw" />
   <faction Name="Baboons" DisplayName="babbuini" />
   <faction Name="Apes" DisplayName="scimmie" />
   <faction Name="Crabs" DisplayName="granchi" />
@@ -47,7 +47,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <faction Name="Mollusks" DisplayName="molluschi" />
   <faction Name="Tortoises" DisplayName="tartarughe" />
   <faction Name="Robots" DisplayName="robot" />
-  <faction Name="Baetyls" DisplayName="baetyls" />
+  <faction Name="Baetyls" DisplayName="baetyl" />
   <faction Name="Dromad" DisplayName="mercanti dromadi" />
   <faction Name="Entropic" DisplayName="esseri altamente entropici" />
   <faction Name="Antelopes" DisplayName="antilopi" />
@@ -73,7 +73,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <faction Name="Hindren" DisplayName="hindren di Bey Lah" FormatWithArticle="true" />
   <faction Name="Mopango" DisplayName="mopango" FormatWithArticle="true" />
   <faction Name="Girsh" DisplayName="Girsh" FormatWithArticle="true" />
-  <faction Name="Barathrumites" DisplayName="Barathrumites" FormatWithArticle="true">
+  <faction Name="Barathrumites" DisplayName="Barathrumiti" FormatWithArticle="true">
     <ranks>
       <rank Name="apprentice" DisplayName="apprendista" />
       <rank Name="journeyfriend" DisplayName="compagno di viaggio" />
@@ -81,13 +81,13 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <rank Name="meyvn" DisplayName="meyvn" />
     </ranks>
   </faction>
-  <faction Name="Consortium" DisplayName="Consortium of Phyta" FormatWithArticle="true" Plural="false" />
+  <faction Name="Consortium" DisplayName="Consorzio di Phyta" FormatWithArticle="true" Plural="false" />
   <faction Name="Templar" DisplayName="Putus Templar" FormatWithArticle="true">
     <interests>
       <interest Tags="ruins,tech,historic,sultan,cybernetics,rebekah,sultanTombPropaganda" WillBuy="true" WillSell="false" MatchAny="true" Inverse="true" Description="il mondo moderno" />
     </interests>
   </faction>
-  <faction Name="Mechanimists" DisplayName="Mechanimists" FormatWithArticle="true" />
+  <faction Name="Mechanimists" DisplayName="Mechanimisti" FormatWithArticle="true" />
   <faction Name="Gyre Wights" DisplayName="spettri del Gyre" FormatWithArticle="true" />
   <faction Name="Mamon" DisplayName="Figli di Mamon" FormatWithArticle="true" />
   <faction Name="Seekers" DisplayName="Cercatori della Via Senza Sguardo" FormatWithArticle="true" />

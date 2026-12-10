@@ -3,7 +3,7 @@
 Caves of Qud - Generated Localizable XML 2.0.212.32
 -->
 <quests Lang="it" Encoding="utf-8">
-  <quest ID="What's Eating the Watervine?" Name="Cosa Sta Mangiando la Vigna d'Acqua?" Accomplishment="Hai risolto il mistero della vigna d'acqua rosicchiata e avvertito i villagers di Joppa dei Girsh." Hagiograph="Nel mese di =month= del =year=, =name= camminò sotto gli archi cromati, respinse la folla di girshling e guarì i raccolti appassiti." Gospel="Nella sanguinosa Battaglia di Roccia Rossa, =name= combatté le forze combinate di girshling e babbuini per liberare i villagers di Joppa. In =player.t's= onore, il popolo =spice:history.gospels.Celebration.LateSultanate.!random=.">
+  <quest ID="What's Eating the Watervine?" Name="Cosa Sta Mangiando la Vigna d'Acqua?" Accomplishment="Hai risolto il mistero della vigna d'acqua rosicchiata e avvertito i villagers di Joppa dei Girsh." Hagiograph="Nel mese di =month= del =year=, =name= camminò sotto gli archi cromati, respinse la folla di girshling e guarì i raccolti appassiti." Gospel="Nella sanguinosa Battaglia di Roccia Rossa, =name= combatté le forze congiunte di girshling e babbuini per liberare i villici di Joppa. In suo onore, il popolo =spice:history.gospels.Celebration.LateSultanate.!random=.">
     <step ID="Travel to Red Rock" Name="Viaggia verso Roccia Rossa" XP="50">
       <text>Percorri due parasanghe a nord di Joppa fino a Roccia Rossa.</text>
     </step>
@@ -49,7 +49,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <text>Consegna il filo ad Argyve.</text>
     </step>
   </quest>
-  <quest ID="A Canticle for Barathrum" Name="Un Cantico per Barathrum" Accomplishment="Hai parlato con i Barathrumiti nel loro enclave a Grit Gate." Hagiograph="=name= scrisse e cantò un cantico per gli irenci orsiporcospini che vivono sotto terra." Gospel="Vagando nella giungla verso ovest, =name= si imbatté in un clan di urshiib che celebrava un rituale segreto. Per via dei =player.t's= occhi a disco, accettarono =name= nel loro gruppo e insegnarono a =player.objective= i loro segreti.">
+  <quest ID="A Canticle for Barathrum" Name="Un Cantico per Barathrum" Accomplishment="Hai parlato con i Barathrumiti nel loro enclave a Grit Gate." Hagiograph="=name= scrisse e cantò un cantico per gli irenci orsiporcospini che vivono sotto terra." Gospel="Vagando per la giungla di ponente, =name= si imbatté in un clan di urshiib intento a celebrare un rituale segreto. Per via dei suoi occhi a disco, gli urshiib accolsero =name= nella propria cerchia, cui dischiusero i loro segreti.">
     <step ID="Travel to Grit Gate" Name="Viaggia verso Grit Gate" XP="500">
       <text>Viaggia fino al portale rovinato sotterraneo a nordest di Joppa.</text>
     </step>
@@ -60,7 +60,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <text>Chiedi ai Barathrumiti dello strano segnale di Argyve.</text>
     </step>
   </quest>
-  <quest ID="A Signal in the Noise" Name="Un Segnale nel Rumore" Accomplishment="Hai parlato con i Barathrumiti nel loro enclave a Grit Gate." Hagiograph="=name= scrisse e cantò un cantico per gli irenci orsiporcospini che vivono sotto terra." Gospel="Vagando nella giungla verso ovest, =name= si imbatté in un clan di urshiib che celebrava un rituale segreto. Per via dei =player.t's= occhi a disco, accettarono =name= nel loro gruppo e insegnarono a =player.objective= i loro segreti.">
+  <quest ID="A Signal in the Noise" Name="Un Segnale nel Rumore" Accomplishment="Hai parlato con i Barathrumiti nel loro enclave a Grit Gate." Hagiograph="=name= scrisse e cantò un cantico per gli irenci orsiporcospini che vivono sotto terra." Gospel="Vagando per la giungla di ponente, =name= si imbatté in un clan di urshiib intento a celebrare un rituale segreto. Per via dei suoi occhi a disco, gli urshiib accolsero =name= nella propria cerchia, cui dischiusero i loro segreti.">
     <step ID="Travel to Grit Gate" Name="Viaggia verso Grit Gate" XP="500">
       <text>Viaggia fino al portale rovinato sotterraneo nella giungla occidentale.</text>
     </step>
@@ -71,7 +71,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <text>Chiedi ai Barathrumiti dello strano segnale.</text>
     </step>
   </quest>
-  <quest ID="More Than a Willing Spirit" Name="Più di un Animo Volenteroso" Accomplishment="Hai affrontato Golgotha e dimostrato le tue abilità ai Barathrumiti." Hagiograph="Nel mese di =month= del =year=, =name= emerse dagli scivoli dei rifiuti di Golgotha, vittorioso e ricoperto di melma." Gospel="Vagando nella giungla verso ovest, =name= si imbatté in un clan di urshiib che celebrava un rituale segreto. Per via del =player.t's= rivestimento di melma fetida, accettarono =name= nel loro gruppo e insegnarono a =player.objective= i loro segreti.">
+  <quest ID="More Than a Willing Spirit" Name="Più di un Animo Volenteroso" Accomplishment="Hai affrontato Golgotha e dimostrato le tue abilità ai Barathrumiti." Hagiograph="Nel mese di =month= del =year=, =name= emerse dagli scivoli dei rifiuti di Golgotha, vittorioso e ricoperto di melma." Gospel="Vagando per la giungla di ponente, =name= si imbatté in un clan di urshiib intento a celebrare un rituale segreto. Per via del suo rivestimento di melma fetida, gli urshiib accolsero =name= nella propria cerchia, cui dischiusero i loro segreti.">
     <step ID="Travel to Golgotha" Name="Viaggia verso Golgotha" XP="250">
       <text>Viaggia verso la grande caverna Golgotha a nord di Grit Gate.</text>
     </step>
@@ -104,7 +104,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <text>Attraversa il Grande Deserto di Sale per visitare il bazar dei mercanti e la cattedrale Meccanomista, dove un proselita ti ha chiesto di fare un'offerta di un ninnolo.</text>
     </step>
   </quest>
-  <quest ID="The Earl of Omonporch" Name="Il Conte di Omonporch" Accomplishment="Hai gestito la faccenda di Asphodel e assicurato i terreni alla base dello Spindle." Hagiograph="Nel mese di =month= del =year=, =name= nominò Asphodel il Bello conte di Omonporch e Protettore dello Spindle Gjaus." Gospel="Nel =year=, =name= nominò il corrotto amministratore Asphodel come conte e ministro di Omonporch. Là xe impose la pratica di =spice:elements.entity@elements[random].practices.!random= in =player.t's= nome.">
+  <quest ID="The Earl of Omonporch" Name="Il Conte di Omonporch" Accomplishment="Hai gestito la faccenda di Asphodel e assicurato i terreni alla base dello Spindle." Hagiograph="Nel mese di =month= del =year=, =name= nominò Asphodel il Bello conte di Omonporch e Protettore dello Spindle Gjaus." Gospel="Nel =year=, =name= nominò il corrotto amministratore Asphodel conte e ministro di Omonporch. Là, in nome di =name=, Asphodel impose la pratica di =spice:elements.entity@elements[random].practices.!random=.">
     <step ID="Travel to Omonporch" Name="Viaggia verso Omonporch" XP="1000">
       <text>Viaggia verso nord fino allo Spindle a Omonporch.</text>
     </step>

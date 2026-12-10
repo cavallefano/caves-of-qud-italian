@@ -1404,7 +1404,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
         <template Name="Godhed of the =noun1=" />
         <template Name="Godhed of the =noun1=-=noun2=" Weight="2" />
         <template Name="Godhed of the =adj=-=noun1=" Weight="2" />
-        <template Name="Godhed of =noun1|pluralize=" />
+        <template Name="Godhed di =noun1=" />
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="noun1">

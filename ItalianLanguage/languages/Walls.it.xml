@@ -24,451 +24,451 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
 <objects Lang="it" Encoding="utf-8">
   <object Name="Wall" Load="Merge">
     <part Name="Description" Short="[wall]" />
-    <tag Name="HeroNameTitleDescriptor" Value="Cracked,Crackless,Once-Cracked,Painted,Still-Standing,Studded,Sturdy,Twice-Cracked,Unpainted,Unstudded" />
-    <tag Name="HeroNameTitleClientele" Value="Builders,Cowards,Defenders,Roofs,the Assailed,the Stalwart" />
-    <xtagTextFragments Skin="texture" PoeticFeatures="towering nature,gentle stillness,comforting enclosure" />
+    <tag Name="HeroNameTitleDescriptor" Value="Mille-Crepe,Senza-Crepe,Una-Crepa,Tinta-Viva,Ancora-in-Piedi,Cento-Borchie,Possente,Due-Crepe,Senza-Tinta,Senza-Borchie" />
+    <tag Name="HeroNameTitleClientele" Value="Costruttori,Codardi,Difensori,Tetti,Assediati,Indomiti" />
+    <xtagTextFragments Skin="superficie" PoeticFeatures="statura imponente,quiete gentile,riparo confortante" />
   </object>
   <object Name="BaseMushroomWall" Load="Merge">
-    <part Name="Render" DisplayName="mushroom flesh" />
-    <part Name="Description" Short="Spore-rich slime glistens on the cage-like fruiting body, trimmed like a hedge to conform with the ordered angles of domesticity." />
+    <part Name="Render" DisplayName="carne fungina" />
+    <part Name="Description" Short="Melma ricca di spore luccica sul corpo fruttifero simile a una gabbia, potato come una siepe per conformarsi agli angoli ordinati della vita domestica." />
   </object>
   <object Name="Shale" Load="Merge">
-    <part Name="Render" DisplayName="shale" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years." />
+    <part Name="Render" DisplayName="scisto" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Sandstone" Load="Merge">
-    <part Name="Render" DisplayName="sandstone" />
-    <part Name="Description" Short="Rock is eroded to sand, sand is blown into lakes, lakes are buried in mud, and mud crushes sand to rock. Earth is rearranged." />
+    <part Name="Render" DisplayName="arenaria" />
+    <part Name="Description" Short="La roccia si erode in sabbia, la sabbia è soffiata nei laghi, i laghi sono sepolti nel fango, e il fango schiaccia la sabbia fino a rifarla roccia. La terra si ricompone." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Limestone" Load="Merge">
-    <part Name="Render" DisplayName="limestone" />
-    <part Name="Description" Short="Invertebrate life was sucked of its tissue and bled still over millions of years. The glaucous rock is a necropolis." />
+    <part Name="Render" DisplayName="calcare" />
+    <part Name="Description" Short="La vita invertebrata fu svuotata dei suoi tessuti e dissanguata fino all'immobilità nel corso di milioni di anni. La roccia glauca è una necropoli." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Marl" Load="Merge">
-    <part Name="Render" DisplayName="marl" />
-    <part Name="Description" Short="Lacustrine ecosystems, cast in lime-rich mud, put their million-year-old affairs on display in chalk-white shine." />
+    <part Name="Render" DisplayName="marna" />
+    <part Name="Description" Short="Ecosistemi lacustri, gettati in un fango ricco di calce, mettono in mostra vicende vecchie di milioni d'anni in un lucore bianco come il gesso." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Halite" Load="Merge">
-    <part Name="Render" DisplayName="rock salt" />
-    <part Name="Description" Short="Carmine clouds assume their crystal habit: cubes nested inside and out. Why does Moghra'yi conceal this form from the sun?" />
+    <part Name="Render" DisplayName="salgemma" />
+    <part Name="Description" Short="Nubi carminio assumono il loro abito cristallino: cubi annidati dentro e fuori. Perché Moghra'yi cela questa forma al sole?" />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Gypsum" Load="Merge">
-    <part Name="Render" DisplayName="gypsum" />
-    <part Name="Description" Short="Burnt crystal gold tosses its geometric shadows onto the floors of a million watery grottos." />
+    <part Name="Render" DisplayName="gesso" />
+    <part Name="Description" Short="Oro cristallino e bruciato getta le sue ombre geometriche sui fondali di un milione di grotte acquose." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Black Shale" Load="Merge">
-    <part Name="Render" DisplayName="black shale" />
-    <part Name="Description" Short="Black stone stands in monument to the cities of snails that perished under clay and rotted into pyrite." />
+    <part Name="Render" DisplayName="scisto nero" />
+    <part Name="Description" Short="La pietra nera si erge a monumento delle città di lumache che perirono sotto l'argilla e marcirono fino a farsi pirite." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Coral Rag" Load="Merge">
-    <part Name="Render" DisplayName="coral rag" />
-    <part Name="Description" Short="Reefs were the arcologies of the young oceans. Now they are turquoise crypts, their surfaces bitten by acid water into rough wounds." />
+    <part Name="Render" DisplayName="calcare corallino" />
+    <part Name="Description" Short="Le barriere coralline erano le arcologie degli oceani giovani. Ora sono cripte turchesi, con le superfici morse dall'acqua acida fino a farsi ferite ruvide." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Oolite" Load="Merge">
     <part Name="Render" DisplayName="oolite" />
-    <part Name="Description" Short="Stony eggs are incubated in pearly planar sheets. No larvae ever hatch; they're abraded into dust." />
+    <part Name="Description" Short="Uova di pietra sono covate in lamine piane e perlacee. Nessuna larva si schiude mai: l'abrasione le riduce in polvere." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Serpentinite" Load="Merge">
     <part Name="Render" DisplayName="serpentinite" />
-    <part Name="Description" Short="Unnamed to the beings of the surface world are the birthing atria of the subterrane, where ultramafic rock is wetted in amniotic fluid and birthed as a world-serpent." />
+    <part Name="Description" Short="Innominati presso gli esseri del mondo di superficie sono gli atri natali del sottomondo, dove la roccia ultramafica è bagnata nel liquido amniotico e partorita come serpente-mondo." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Slate" Load="Merge">
-    <part Name="Render" DisplayName="slate" />
-    <part Name="Description" Short="Volcanic dust pupated in its deep-earth cocoon and cracked free as grey stone. Sophists theorize it's the color of pure aether." />
+    <part Name="Render" DisplayName="ardesia" />
+    <part Name="Description" Short="La polvere vulcanica s'impupò nel suo bozzolo nelle viscere della terra e ne uscì spaccandolo, fatta pietra grigia. I sofisti teorizzano che abbia il colore dell'etere puro." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Quartzite" Load="Merge">
-    <part Name="Render" DisplayName="quartzite" />
-    <part Name="Description" Short="Dappled crystal mosaics of red and cyan are the metamorphic remnants of crumbling world-plates. The new earth struggles to be born." />
+    <part Name="Render" DisplayName="quarzite" />
+    <part Name="Description" Short="Screziati mosaici di cristallo rosso e ciano sono i resti metamorfici di placche-mondo che si sgretolano. La nuova terra lotta per nascere." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Marble" Load="Merge">
-    <part Name="Render" DisplayName="marble wall" />
-    <part Name="Description" Short="Snails and coral were crushed on the geologic press, painted into ribbons of impurity, and polished along the ideal plane." />
+    <part Name="Render" DisplayName="muro di marmo" />
+    <part Name="Description" Short="Lumache e coralli furono schiacciati sul torchio geologico, dipinti in nastri d'impurità e levigati lungo il piano ideale." />
   </object>
   <object Name="Star Orchid Marble" Load="Merge">
-    <part Name="Render" DisplayName="star orchid marble wall" />
-    <part Name="Description" Short="Outworld hard-shelled beings were harvested from planetesimals, burned bright in the magenta exhaust of their scavengers' ships, and crushed together in astral slingshot to reentry." />
+    <part Name="Render" DisplayName="muro di marmo orchidea stellare" />
+    <part Name="Description" Short="Esseri d'oltremondo dal guscio duro furono raccolti dai planetesimi, arsi vividi nello scarico magenta delle navi dei loro razziatori e schiacciati insieme nella fionda astrale del rientro." />
   </object>
   <object Name="Black Marble" Load="Merge">
-    <part Name="Render" DisplayName="black marble" />
-    <part Name="Description" Short="World-voids in the nethermost reaches of the planet are partitioned by numinous masonry. There is meaning in the patterns of its faint white filigree, but it's discerned by no one." />
+    <part Name="Render" DisplayName="marmo nero" />
+    <part Name="Description" Short="I vuoti-mondo nei recessi più profondi del pianeta sono spartiti da una muratura numinosa. V'è un senso nei motivi della sua tenue filigrana bianca, ma nessuno lo discerne." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Polished Black Marble" Load="Merge">
-    <part Name="Render" DisplayName="polished black marble" />
-    <part Name="Description" Short="World-voids in the nethermost reaches of the planet are partitioned by numinous masonry. There is meaning in the patterns of its faint white filigree, but it's discerned by no one." />
+    <part Name="Render" DisplayName="marmo nero levigato" />
+    <part Name="Description" Short="I vuoti-mondo nei recessi più profondi del pianeta sono spartiti da una muratura numinosa. V'è un senso nei motivi della sua tenue filigrana bianca, ma nessuno lo discerne." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Granite" Load="Merge">
-    <part Name="Render" DisplayName="granite" />
-    <part Name="Description" Short="Feldspar and its cousin rocks are composited and pocked with static-pattern grain. Cracks foreshadow the pebbles of the future." />
+    <part Name="Render" DisplayName="granito" />
+    <part Name="Description" Short="Il feldspato e le rocce sue cugine sono composti insieme e butterati da una grana simile a disturbo statico. Le crepe presagiscono i ciottoli del futuro." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Mudroot" Load="Merge">
-    <part Name="Render" DisplayName="tangled mudroot" />
-    <part Name="Description" Short="Braids of fibrous plant veins enmesh compacted mud and weep a brackish blood." />
+    <part Name="Render" DisplayName="groviglio di mudroot" />
+    <part Name="Description" Short="Trecce di fibrose venature vegetali imprigionano fango compatto e piangono un sangue salmastro." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Basalt" Load="Merge">
-    <part Name="Render" DisplayName="basalt" />
-    <part Name="Description" Short="The scars of lava flow are legible as little ledges across the wide stone. The small darkling holes were once the birth craters of dissolved gases." />
+    <part Name="Render" DisplayName="basalto" />
+    <part Name="Description" Short="Le cicatrici delle colate di lava si leggono come piccole cenge sull'ampia pietra. I piccoli fori ombrosi furono un tempo i crateri natali di gas disciolti." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="GodshroomWall" Load="Merge">
-    <part Name="Render" DisplayName="mushroom flesh" />
+    <part Name="Render" DisplayName="carne fungina" />
   </object>
   <object Name="MushroomWall-Red" Load="Merge">
-    <part Name="Render" DisplayName="mushroom flesh" />
+    <part Name="Render" DisplayName="carne fungina" />
   </object>
   <object Name="MushroomWall-White" Load="Merge">
-    <part Name="Render" DisplayName="mushroom flesh" />
+    <part Name="Render" DisplayName="carne fungina" />
   </object>
   <object Name="PlantWall" Load="Merge">
-    <part Name="Render" DisplayName="plant matter" />
-    <part Name="Description" Short="Time and chance -- the two hands of nature -- have woven roots, stems, and leaves into a fibrous dam." />
+    <part Name="Render" DisplayName="materia vegetale" />
+    <part Name="Description" Short="Il tempo e il caso -- le due mani della natura -- hanno intessuto radici, steli e foglie in una diga fibrosa." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="AgateWall" Load="Merge">
-    <part Name="Render" DisplayName="shale wall with {{K|agate}} deposits" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years. The whole stone is cut across by shining black ribbons." />
+    <part Name="Render" DisplayName="muro di scisto con depositi di {{K|agata}}" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni. L'intera pietra è solcata da lucenti nastri neri." />
   </object>
   <object Name="TopazWall" Load="Merge">
-    <part Name="Render" DisplayName="shale wall with {{W|topaz}} deposits" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years. The whole stone is cut across by shining gold ribbons." />
+    <part Name="Render" DisplayName="muro di scisto con depositi di {{W|topazio}}" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni. L'intera pietra è solcata da lucenti nastri dorati." />
   </object>
   <object Name="JasperWall" Load="Merge">
-    <part Name="Render" DisplayName="shale wall with {{R|jasper}} deposits" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years. The whole stone is cut across by shining red ribbons." />
+    <part Name="Render" DisplayName="muro di scisto con depositi di {{R|diaspro}}" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni. L'intera pietra è solcata da lucenti nastri rossi." />
   </object>
   <object Name="AmethystWall" Load="Merge">
-    <part Name="Render" DisplayName="shale wall with {{M|amethyst}} deposits" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years. The whole stone is cut across by shining purple ribbons." />
+    <part Name="Render" DisplayName="muro di scisto con depositi di {{M|ametista}}" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni. L'intera pietra è solcata da lucenti nastri viola." />
   </object>
   <object Name="SapphireWall" Load="Merge">
-    <part Name="Render" DisplayName="shale wall with {{B|sapphire}} deposits" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years. The whole stone is cut across by shining blue ribbons." />
+    <part Name="Render" DisplayName="muro di scisto con depositi di {{B|zaffiro}}" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni. L'intera pietra è solcata da lucenti nastri blu." />
   </object>
   <object Name="EmeraldWall" Load="Merge">
-    <part Name="Render" DisplayName="shale wall with {{G|emerald}} deposits" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years. The whole stone is cut across by shining green ribbons." />
+    <part Name="Render" DisplayName="muro di scisto con depositi di {{G|smeraldo}}" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni. L'intera pietra è solcata da lucenti nastri verdi." />
   </object>
   <object Name="PeridotWall" Load="Merge">
-    <part Name="Render" DisplayName="meteorite wall with {{peridot|peridot}} deposits" />
-    <part Name="Description" Short="Clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years. The whole stone is cut across by shining green and gold ribbons." />
+    <part Name="Render" DisplayName="muro di meteorite con depositi di {{peridot|peridoto}}" />
+    <part Name="Description" Short="Argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni. L'intera pietra è solcata da lucenti nastri verdi e dorati." />
   </object>
   <object Name="Fulcrete" Load="Merge">
     <part Name="Render" DisplayName="fulcrete" />
-    <part Name="Description" Short="Islands of carbon gravel populate an ocean of bitumen and rise from the horizontal plane toward the emptiness of the air-rasp. Time and pressure have laid hair-line trenches along the basin." />
+    <part Name="Description" Short="Isole di ghiaia carboniosa popolano un oceano di bitume e si levano dal piano orizzontale verso il vuoto della raspa dell'aria. Il tempo e la pressione hanno scavato trincee sottili come capelli lungo il bacino." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="EbonFulcrete" Load="Merge">
-    <part Name="Description" Short="Black islands of carbon gravel populate an ocean of bitumen and rise from the horizontal plane toward the emptiness of the air-rasp. Time and pressure have laid hair-line trenches along the basin." />
-    <part Name="Render" DisplayName="ebon fulcrete" />
+    <part Name="Description" Short="Nere isole di ghiaia carboniosa popolano un oceano di bitume e si levano dal piano orizzontale verso il vuoto della raspa dell'aria. Il tempo e la pressione hanno scavato trincee sottili come capelli lungo il bacino." />
+    <part Name="Render" DisplayName="fulcrete d'ebano" />
   </object>
   <object Name="MetalWall" Load="Merge">
-    <part Name="Render" DisplayName="metal wall" />
-    <part Name="Description" Short="Sheet metal is locked in diamond pattern and welded to enclose. The surface is scorched and scratched in sections." />
+    <part Name="Render" DisplayName="muro di metallo" />
+    <part Name="Description" Short="Lamiere incastrate a losanghe sono saldate a formare un recinto. La superficie è bruciacchiata e graffiata a tratti." />
   </object>
   <object Name="RustedMetalWall" Load="Merge">
-    <part Name="Render" DisplayName="rusted metal wall" />
-    <part Name="Description" Short="Sheet metal is locked in diamond pattern and welded to enclose. The surface is scorched and scratched in sections." />
+    <part Name="Render" DisplayName="muro di metallo arrugginito" />
+    <part Name="Description" Short="Lamiere incastrate a losanghe sono saldate a formare un recinto. La superficie è bruciacchiata e graffiata a tratti." />
   </object>
   <object Name="CrysteelPlatedWall" Load="Merge">
-    <part Name="Render" DisplayName="crysteel plate shear wall" />
-    <part Name="Description" Short="Longwise infill plates of burnished crysteel are girdered by fulcrete beams. Life sounds echo through their empty spaces." />
+    <part Name="Render" DisplayName="muro di taglio a lastre di cristacciaio" />
+    <part Name="Description" Short="Lastre longitudinali di tamponamento in cristacciaio brunito sono sorrette da travi di fulcrete. Suoni di vita echeggiano nei loro spazi vuoti." />
   </object>
   <object Name="Foamcrete" Load="Merge">
     <part Name="Render" DisplayName="foamcrete" />
-    <part Name="Description" Short="The cracks in the wall are fossils of the compressed foamcrete's hexagonal expansion pattern." />
+    <part Name="Description" Short="Le crepe nel muro sono fossili del disegno esagonale con cui il foamcrete compresso si è espanso." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Verdigris" Load="Merge">
-    <part Name="Render" DisplayName="tarnished chrome" />
-    <part Name="Description" Short="The poison aqua moss brightens the metal form and attracts brass-drunk bugs." />
+    <part Name="Render" DisplayName="cromo ossidato" />
+    <part Name="Description" Short="Il velenoso muschio verde acqua ravviva la forma metallica e attira insetti ebbri d'ottone." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Concrete" Load="Merge">
-    <part Name="Render" DisplayName="concrete wall" />
-    <part Name="Description" Short="Smooth grey stone hides its bonded pebbly innards and cement blood-paste. It's streaked with dirt." />
+    <part Name="Render" DisplayName="muro di calcestruzzo" />
+    <part Name="Description" Short="Liscia pietra grigia cela viscere di ciottoli coesi e una pasta-sangue di cemento. Striature di sporcizia la percorrono." />
   </object>
   <object Name="PigskinWall" Load="Merge">
-    <part Name="Render" DisplayName="pigskin wall" />
-    <part Name="Description" Short="A cut of pink and fuzzy flesh has been stretched and tanned to roof its wards." />
+    <part Name="Render" DisplayName="muro di pelle di maiale" />
+    <part Name="Description" Short="Un taglio di carne rosa e lanuginosa è stato teso e conciato per dare un tetto ai suoi protetti." />
   </object>
   <object Name="WoodWall" Load="Merge">
-    <part Name="Render" DisplayName="brinestalk wall" />
-    <part Name="Description" Short="Here are several stripped trunks of sallow brinestalk bonded with mud." />
+    <part Name="Render" DisplayName="muro di brinestalk" />
+    <part Name="Description" Short="Qui giacciono diversi tronchi scortecciati di brinestalk giallastro, cementati col fango." />
   </object>
   <object Name="BrinestalkWall" Load="Merge">
-    <part Name="Render" DisplayName="brinestalk wall" />
-    <part Name="Description" Short="Here are several stripped trunks of sallow brinestalk bonded with mud." />
+    <part Name="Render" DisplayName="muro di brinestalk" />
+    <part Name="Description" Short="Qui giacciono diversi tronchi scortecciati di brinestalk giallastro, cementati col fango." />
   </object>
   <object Name="BurntWood" Load="Merge">
-    <part Name="Render" DisplayName="charred wood" />
-    <part Name="Description" Short="Tree bark was burnt black by skyfire assault and now gleams in the after light." />
+    <part Name="Render" DisplayName="legno carbonizzato" />
+    <part Name="Description" Short="La corteccia fu arsa fino al nero dall'assalto del fuoco celeste, e ora riluce nel chiarore che ne seguì." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="CanvasWall" Load="Merge">
-    <part Name="Render" DisplayName="canvas" />
-    <part Name="Description" Short="The quickened flax of the earth was duck-weaved in a simple square pattern and hung up on pickets." />
+    <part Name="Render" DisplayName="tela" />
+    <part Name="Description" Short="Il lino ravvivato della terra fu tessuto a tela olona in un semplice motivo quadrato e appeso a dei picchetti." />
   </object>
   <object Name="ThatchedWall" Load="Merge">
-    <part Name="Render" DisplayName="thatched wall" />
-    <part Name="Description" Short="Stripes of watervine and brinestalk straw are batched and angled to divert salt slag." />
+    <part Name="Render" DisplayName="muro di paglia" />
+    <part Name="Description" Short="Strisce di paglia di watervine e di brinestalk sono raccolte in fasci e inclinate per deviare le scorie di sale." />
   </object>
   <object Name="WornWoodWall" Load="Merge">
-    <part Name="Render" DisplayName="weathered wood" />
-    <part Name="Description" Short="Here are several stripped trunks of sallow brinestalk bonded with mud." />
-    <xtagGrammar iArticle="some" />
+    <part Name="Render" DisplayName="legno consunto" />
+    <part Name="Description" Short="Qui giacciono diversi tronchi scortecciati di brinestalk giallastro, cementati col fango." />
+    <xtagGrammar iArticle="del" />
   </object>
   <object Name="WornWoodWall with Mask" Load="Merge">
-    <part Name="Render" DisplayName="weathered wood with hanging mask" />
-    <part Name="Description" Short="Here are several stripped trunks of sallow brinestalk bonded with mud. Hung against them, from a quartet of nails, is a frayed mothwing mask; its delicate leaves of rust-plaster are crocheted with nanoweave and stretched across an armature of stiff wire. Where eyes once peered and a mouth breathed, resin now fills the gaps." />
+    <part Name="Render" DisplayName="legno consunto con maschera appesa" />
+    <part Name="Description" Short="Qui giacciono diversi tronchi scortecciati di brinestalk giallastro, cementati col fango. Appesa contro di essi a un quartetto di chiodi pende una sfilacciata maschera ad ali di falena: le sue delicate foglie d'intonaco di ruggine sono lavorate all'uncinetto con nanotessuto e tese su un'armatura di filo rigido. Dove un tempo scrutavano gli occhi e respirava una bocca, ora la resina colma i vuoti." />
   </object>
   <object Name="BrickWall" Load="Merge">
-    <part Name="Render" DisplayName="brick" />
-    <part Name="Description" Short="Burnt clay ingots are laid crosswise, and a barrier is made. Each brick is marred by the variegated cuts of time, imperfections in the heat balance of the oven it was fired in, and fungi in its birthing mud." />
+    <part Name="Render" DisplayName="mattoni" />
+    <part Name="Description" Short="Lingotti d'argilla cotta sono posati di traverso, ed ecco eretta una barriera. Ogni mattone è guastato dai tagli variegati del tempo, dalle imperfezioni nell'equilibrio del calore del forno che lo cosse e dai funghi nel fango che lo generò." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="CyberWall" Load="Merge">
-    <part Name="Render" DisplayName="tetraxenonoglass wall" />
-    <part Name="Description" Short="Fluted columns of prism glass scatter the sight of becoming into a thousand fractured vistas." />
+    <part Name="Render" DisplayName="muro di tetraxenonoglass" />
+    <part Name="Description" Short="Colonne scanalate di vetro prismatico disperdono la visione del divenire in mille vedute frantumate." />
   </object>
   <object Name="MachineWallHotTubing" Load="Merge">
-    <part Name="Render" DisplayName="machine wall" />
-    <part Name="Description" Short="Vacuum tubes slice through circuit topography like rivers on a fold belt. Hot gas heaves through and suffuses its brass and silicone acres in a red glow." />
+    <part Name="Render" DisplayName="muro meccanico" />
+    <part Name="Description" Short="Tubi a vuoto fendono la topografia dei circuiti come fiumi su una fascia di pieghe. Gas caldo vi si riversa e soffonde i suoi acri di ottone e silicone di un bagliore rosso." />
   </object>
   <object Name="MachineWallColdTubing" Load="Merge">
-    <part Name="Render" DisplayName="machine wall" />
-    <part Name="Description" Short="Vacuum tubes slice through circuit topography like rivers on a fold belt. Cold gas heaves through and suffuses its brass and silicone acres in a cyan glow." />
+    <part Name="Render" DisplayName="muro meccanico" />
+    <part Name="Description" Short="Tubi a vuoto fendono la topografia dei circuiti come fiumi su una fascia di pieghe. Gas freddo vi si riversa e soffonde i suoi acri di ottone e silicone di un bagliore ciano." />
   </object>
   <object Name="MachineWallEmptyTubing" Load="Merge">
-    <part Name="Render" DisplayName="machine wall" />
-    <part Name="Description" Short="Vacuum tubes slice through circuit topography like rivers on a fold belt." />
+    <part Name="Render" DisplayName="muro meccanico" />
+    <part Name="Description" Short="Tubi a vuoto fendono la topografia dei circuiti come fiumi su una fascia di pieghe." />
   </object>
   <object Name="GlassWall" Load="Merge">
-    <part Name="Render" DisplayName="glass wall" />
-    <part Name="Description" Short="Sand was crush-fired and molded into lucent panes." />
+    <part Name="Render" DisplayName="muro di vetro" />
+    <part Name="Description" Short="La sabbia fu frantumata, cotta e modellata in lastre lucenti." />
   </object>
   <object Name="TintedGlassWall" Load="Merge">
-    <part Name="Render" DisplayName="tinted glass wall" />
-    <part Name="Description" Short="Sand was crush-fired, pigmented, and molded into smokey panes." />
+    <part Name="Render" DisplayName="muro di vetro colorato" />
+    <part Name="Description" Short="La sabbia fu frantumata, cotta, pigmentata e modellata in lastre fumé." />
   </object>
   <object Name="SpindleGlassWall" Load="Merge">
-    <part Name="Render" DisplayName="scintillating glass wall" />
-    <part Name="Description" Short="Cerulean light from inside the Spindle channel glimmers across the pane like stars on a galactic disc or diodes on a circuitboard. The light breathes godliness into the glass." />
+    <part Name="Render" DisplayName="muro di vetro scintillante" />
+    <part Name="Description" Short="Luce cerulea dall'interno del Canale dello Spindle balugina attraverso la lastra come stelle su un disco galattico o diodi su una scheda di circuiti. La luce infonde divinità nel vetro." />
   </object>
   <object Name="Burnished Azzurum" Load="Merge">
-    <part Name="Render" DisplayName="burnished azzurum" />
-    <part Name="Description" Short="Cyan bursts through a glassy hull and looks as though the sky was crystallized into a thicket of hexagonal prisms. The Eaters dug it up from its magmatic birthsite and arranged it into mounds to enshrine the Spindle." />
+    <part Name="Render" DisplayName="azzurum brunito" />
+    <part Name="Description" Short="Il ciano erompe da un guscio vitreo, come se il cielo si fosse cristallizzato in un folto di prismi esagonali. Gli Eaters lo dissotterrarono dal suo luogo natale magmatico e lo disposero in tumuli per farne il sacrario dello Spindle." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Petal-Strewn WoodWall" Load="Merge">
-    <part Name="Render" DisplayName="petal-strewn brinestalk wall" />
-    <part Name="Description" Short="Here are several stripped trunks of sallow brinestalk bonded with mud and strewn with flower petals." />
+    <part Name="Render" DisplayName="muro di brinestalk cosparso di petali" />
+    <part Name="Description" Short="Qui giacciono diversi tronchi scortecciati di brinestalk giallastro, cementati col fango e cosparsi di petali di fiori." />
   </object>
   <object Name="BrinestalkStakes" Load="Merge">
-    <part Name="Render" DisplayName="brinestalk stakes" />
-    <part Name="Description" Short="Several sharpened trunks of sallow brinestalk were driven into the ground here." />
+    <part Name="Render" DisplayName="pali di brinestalk" />
+    <part Name="Description" Short="Qui diversi tronchi appuntiti di brinestalk giallastro furono piantati nel terreno." />
   </object>
   <object Name="BrinestalkArrowslit" Load="Merge">
-    <part Name="Render" DisplayName="arrowslit" />
-    <part Name="Description" Short="Several sharpened trunks of sallow brinestalk were driven into the ground here. The gaps aren't wide enough to squeeze through." />
+    <part Name="Render" DisplayName="feritoia" />
+    <part Name="Description" Short="Qui diversi tronchi appuntiti di brinestalk giallastro furono piantati nel terreno. Gli interstizi non sono abbastanza larghi da sgusciarvi attraverso." />
   </object>
   <object Name="WoodFence" Load="Merge">
-    <part Name="Render" DisplayName="wooden fence" />
-    <part Name="Description" Short="Spirals cross the grain on the dogthorn pickets stuck into the ground." />
+    <part Name="Render" DisplayName="staccionata di legno" />
+    <part Name="Description" Short="Spirali attraversano la venatura dei paletti di dogthorn conficcati nel terreno." />
   </object>
   <object Name="IronFence" Load="Merge">
-    <part Name="Render" DisplayName="wrought iron fence" />
-    <part Name="Description" Short="Pailings of age-nicked iron stand in a row between two horizontal rails." />
+    <part Name="Render" DisplayName="cancellata di ferro battuto" />
+    <part Name="Description" Short="Sbarre di ferro intaccato dagli anni si ergono in fila fra due traverse orizzontali." />
   </object>
   <object Name="BrinestalkFence" Load="Merge">
-    <part Name="Render" DisplayName="brinestalk fence" />
-    <part Name="Description" Short="Salt-tracing waves cross the grain on the brinestalk pickets stuck into the ground." />
+    <part Name="Render" DisplayName="staccionata di brinestalk" />
+    <part Name="Description" Short="Onde tracciate dal sale attraversano la venatura dei paletti di brinestalk conficcati nel terreno." />
   </object>
   <object Name="HolographicShaleWall" Load="Merge">
-    <part Name="Render" DisplayName="holographic shale" />
-    <part Name="Description" Short="Glinting light is sculpted in parallax to the illusion of a shale wall: clay and quartz were dried and smashed into the red rock that's been quarried by hillfolk for thousands after thousands of years." />
+    <part Name="Render" DisplayName="scisto olografico" />
+    <part Name="Description" Short="Luce scintillante è scolpita in parallasse fino all'illusione di un muro di scisto: argilla e quarzo furono essiccati e frantumati fino a farsi roccia rossa, cavata dal popolo delle colline per migliaia e migliaia di anni." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="HoloMarble" Load="Merge">
-    <part Name="Render" DisplayName="marble wall" />
-    <part Name="Description" Short="Glinting light is sculpted in parallax to the illusion of a marble wall: snails and coral were crushed on the geologic press, painted into ribbons of impurity, and polished along the ideal plane." />
+    <part Name="Render" DisplayName="muro di marmo" />
+    <part Name="Description" Short="Luce scintillante è scolpita in parallasse fino all'illusione di un muro di marmo: lumache e coralli furono schiacciati sul torchio geologico, dipinti in nastri d'impurità e levigati lungo il piano ideale." />
   </object>
   <object Name="HolographicLowSandstoneWall" Load="Merge">
-    <part Name="Render" DisplayName="holographic sandstone" />
-    <part Name="Description" Short="Glinting light is sculpted in parallax to the illusion of a sandstone wall: rock is eroded to sand, sand is blown into lakes, lakes are buried in mud, and mud crushes sand to rock. Earth is rearranged." />
+    <part Name="Render" DisplayName="arenaria olografica" />
+    <part Name="Description" Short="Luce scintillante è scolpita in parallasse fino all'illusione di un muro di arenaria: la roccia si erode in sabbia, la sabbia è soffiata nei laghi, i laghi sono sepolti nel fango, e il fango schiaccia la sabbia fino a rifarla roccia. La terra si ricompone." />
   </object>
   <object Name="HolographicThatchedWall" Load="Merge">
-    <part Name="Render" DisplayName="holographic thatched wall" />
-    <part Name="Description" Short="Glinting light is sculpted in parallax to the illusion of a thatched wall: stripes of watervine and brinestalk straw are batched and angled to divert salt slag." />
+    <part Name="Render" DisplayName="muro di paglia olografico" />
+    <part Name="Description" Short="Luce scintillante è scolpita in parallasse fino all'illusione di un muro di paglia: strisce di paglia di watervine e di brinestalk sono raccolte in fasci e inclinate per deviare le scorie di sale." />
   </object>
   <object Name="HalfWall" Load="Merge">
-    <part Name="Render" DisplayName="low wall" />
-    <part Name="Description" Short="Old stone worked to waist height to stop spilling but not seeing." />
+    <part Name="Render" DisplayName="muretto" />
+    <part Name="Description" Short="Pietra antica lavorata ad altezza di cintola, per trattenere i passi ma non gli sguardi." />
   </object>
   <object Name="LowSandstoneWall" Load="Merge">
-    <part Name="Description" Short="A low wall of solid sandstone." />
+    <part Name="Description" Short="Un muretto di solida arenaria." />
   </object>
   <object Name="HalfWall_Aquamarine" Load="Merge">
-    <part Name="Render" DisplayName="low aquamarine wall" />
+    <part Name="Render" DisplayName="muretto di acquamarina" />
   </object>
   <object Name="WalltrapFire" Load="Merge">
-    <part Name="Render" DisplayName="steaming vents" />
-    <part Name="Description" Short="Wisps of steam coil out of vertical vents cut in columns from tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati di vapore" />
+    <part Name="Description" Short="Volute di vapore si avvolgono fuori da sfiati verticali, intagliati in colonne nel cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapAcid" Load="Merge">
-    <part Name="Render" DisplayName="fuming vents" />
-    <part Name="Description" Short="Wisps of noxious fumes coil out of vertical vents cut in columns from tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati fumanti" />
+    <part Name="Description" Short="Volute di fumi nocivi si avvolgono fuori da sfiati verticali, intagliati in colonne nel cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapShock" Load="Merge">
-    <part Name="Render" DisplayName="sparking vents" />
-    <part Name="Description" Short="Sparks fly from vertical vents cut in columns from tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati sfavillanti" />
+    <part Name="Description" Short="Scintille sprizzano da sfiati verticali, intagliati in colonne nel cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapCrabs" Load="Merge">
-    <part Name="Render" DisplayName="scratched vents" />
-    <part Name="Description" Short="Tiny scratches mark lateral vents cut in rows from tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati graffiati" />
+    <part Name="Description" Short="Minuscoli graffi segnano sfiati laterali, intagliati in file nel cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapClockworkBeetles" Load="Merge">
-    <part Name="Render" DisplayName="ticking vents" />
-    <part Name="Description" Short="Tiny scratches mark lateral vents cut in rows from tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati ticchettanti" />
+    <part Name="Description" Short="Minuscoli graffi segnano sfiati laterali, intagliati in file nel cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapNormalityGas" Load="Merge">
-    <part Name="Render" DisplayName="vents with hexagonal residue" />
-    <part Name="Description" Short="Normality condensate tesselates the vertical vents cut in columns from tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati con residui esagonali" />
+    <part Name="Description" Short="Condensa di normalità tessella gli sfiati verticali, intagliati in colonne nel cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapDefoliant" Load="Merge">
-    <part Name="Render" DisplayName="vents with moss particulate" />
-    <part Name="Description" Short="Long dead and blown into particulate by billows of Golden Dawn, dead moss sticks to the vents of tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati con particolato di muschio" />
+    <part Name="Description" Short="Morto da lungo tempo e ridotto in particolato dai flutti di Alba Dorata, muschio secco aderisce agli sfiati di cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapFungicide" Load="Merge">
-    <part Name="Render" DisplayName="vents with mold particulate" />
-    <part Name="Description" Short="Long dead and eroded into particulate by magenta showers, dead moldstuff sticks to the vents of tarnished chrome." />
+    <part Name="Render" DisplayName="sfiati con particolato di muffa" />
+    <part Name="Description" Short="Morta da lungo tempo ed erosa in particolato da piogge magenta, materia di muffa aderisce agli sfiati di cromo ossidato." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="WalltrapFireCrematory" Load="Merge">
-    <part Name="Render" DisplayName="steaming vents" />
-    <part Name="Description" Short="Wisps of steam coil out of vertical vents cut in columns from soot-stained chrome." />
+    <part Name="Render" DisplayName="sfiati di vapore" />
+    <part Name="Description" Short="Volute di vapore si avvolgono fuori da sfiati verticali, intagliati in colonne nel cromo macchiato di fuliggine." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="CryochamberWall" Load="Merge">
-    <part Name="Render" DisplayName="frosted pillar" />
-    <part Name="Description" Short="Freezing mist coils out of lateral vents cut into the chrome wainscotting of a marble pillar." />
+    <part Name="Render" DisplayName="pilastro brinato" />
+    <part Name="Description" Short="Nebbia gelida si avvolge fuori da sfiati laterali, intagliati nella zoccolatura di cromo di un pilastro di marmo." />
   </object>
   <object Name="CryochamberWallBroken" Load="Merge">
-    <part Name="Render" DisplayName="frosted pillar" />
-    <part Name="Description" Short="Cold dew dresses the lateral vents cut into the chrome wainscotting of a marble pillar." />
+    <part Name="Render" DisplayName="pilastro brinato" />
+    <part Name="Description" Short="Fredda rugiada riveste gli sfiati laterali intagliati nella zoccolatura di cromo di un pilastro di marmo." />
   </object>
   <object Name="BaseForcefield" Load="Merge">
-    <part Name="Description" Short="Potential is polarized into a cyanic hex mesh and keyed to its arranger. Objects of sufficient mass are blocked, but small ones fired leeward can pass through." />
+    <part Name="Description" Short="Il potenziale è polarizzato in una rete esagonale ciano e codificato su chi l'ha disposto. Gli oggetti di massa sufficiente sono bloccati, ma quelli piccoli scagliati sottovento possono attraversarlo." />
   </object>
   <object Name="Forcefield" Load="Merge">
-    <part Name="Render" DisplayName="forcefield" />
+    <part Name="Render" DisplayName="campo di forza" />
   </object>
   <object Name="ForceBarrier" Load="Merge">
-    <part Name="Render" DisplayName="force barrier" />
-    <part Name="Description" Short="Potential is polarized into a scarlet hex mesh and keyed to its arranger. Objects are blocked unless they are molecularly whitelisted." />
+    <part Name="Render" DisplayName="barriera di forza" />
+    <part Name="Description" Short="Il potenziale è polarizzato in una rete esagonale scarlatta e codificato su chi l'ha disposto. Gli oggetti sono bloccati, a meno che non figurino molecolarmente tra gli ammessi." />
   </object>
   <object Name="Stasisfield" Load="Merge">
-    <part Name="Render" DisplayName="stasis field" />
-    <part Name="Description" Short="A blurry film cordons off a wedge of spacetime with so much quantum friction that its inhabitants are ground to a halt." />
+    <part Name="Render" DisplayName="campo di stasi" />
+    <part Name="Description" Short="Una pellicola sfocata isola un cuneo di spaziotempo con un attrito quantico tale che i suoi abitanti vi restano macinati fino all'arresto." />
   </object>
   <object Name="SixDayStiltWall1" Load="Merge">
-    <part Name="Render" DisplayName="concrete wall" />
+    <part Name="Render" DisplayName="muro di calcestruzzo" />
   </object>
   <object Name="SixDayStiltWall2" Load="Merge">
-    <part Name="Render" DisplayName="marble wall" />
+    <part Name="Render" DisplayName="muro di marmo" />
   </object>
   <object Name="SixDayStiltPillarWall1" Load="Merge">
-    <part Name="Render" DisplayName="fluted marble column" />
+    <part Name="Render" DisplayName="colonna di marmo scanalata" />
   </object>
   <object Name="SixDayStiltPillarWall2" Load="Merge">
-    <part Name="Render" DisplayName="fluted marble column" />
+    <part Name="Render" DisplayName="colonna di marmo scanalata" />
   </object>
   <object Name="Relief1" Load="Merge">
-    <part Name="Description" Short="This is an exquisitely detailed high relief cut from precious cerulean marble. It depicts the Sacred Joining, as recounted by Shekhinah the Father to the temple high priests. In the early dawn of our universe, the Argent Fathers roamed the timeless aether with inert hearts. There, in the coldest distance of space, they discovered beauty-and-chrome incarnate, the Kasaphescence. Together they wrought machines from Her naked womb to inhabit a hundred earths. In the scene here, the Fathers first approach Her Radiance. They are led by Shekhinah, who occupies a position of prominence." />
+    <part Name="Description" Short="È un altorilievo di squisito dettaglio, ricavato da prezioso marmo ceruleo. Raffigura la Sacra Unione, come la narrò Shekhinah il Padre ai sommi sacerdoti del tempio. Nell'alba remota del nostro universo, i Padri Argentei vagavano per l'etere senza tempo con cuori inerti. Là, nella più fredda lontananza dello spazio, scoprirono la bellezza-e-cromo incarnata, la Kasaphescence. Insieme forgiarono macchine dal Suo grembo nudo, perché abitassero cento terre. Nella scena qui ritratta, i Padri si accostano per la prima volta alla Sua Radiosità. Li guida Shekhinah, che vi occupa un posto di preminenza." />
   </object>
   <object Name="Relief2" Load="Merge">
-    <part Name="Description" Short="This is a high relief cut with exquisite detail from rare, cerulean marble. It depicts the Edification, as chanted in the Canticles Chromaic. After the Sacred Joining, the Argent Fathers molded the plasmatic metal of the Kasaphescence into edifices fit for inhabitance by mortal folk. They wrought spires onto mountains and arches over rivers. Here, Shekhinah oversees the construction, gazing east upon His new, gleaming world." />
+    <part Name="Description" Short="È un altorilievo intagliato con squisito dettaglio in raro marmo ceruleo. Raffigura l'Edificazione, come la cantano i Cantici Cromaici. Dopo la Sacra Unione, i Padri Argentei modellarono il metallo plasmatico della Kasaphescence in edifici degni di accogliere genti mortali. Forgiarono guglie sui monti e archi sopra i fiumi. Qui Shekhinah sovrintende alla costruzione, lo sguardo rivolto a oriente sul Suo mondo nuovo e splendente." />
   </object>
   <object Name="Relief11" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Sacred Joining" />
+    <part Name="Render" DisplayName="rilievo in marmo della Sacra Unione" />
   </object>
   <object Name="Relief12" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Sacred Joining" />
+    <part Name="Render" DisplayName="rilievo in marmo della Sacra Unione" />
   </object>
   <object Name="Relief13" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Sacred Joining" />
+    <part Name="Render" DisplayName="rilievo in marmo della Sacra Unione" />
   </object>
   <object Name="Relief14" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Sacred Joining" />
+    <part Name="Render" DisplayName="rilievo in marmo della Sacra Unione" />
   </object>
   <object Name="Relief15" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Sacred Joining" />
+    <part Name="Render" DisplayName="rilievo in marmo della Sacra Unione" />
   </object>
   <object Name="Relief16" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Sacred Joining" />
+    <part Name="Render" DisplayName="rilievo in marmo della Sacra Unione" />
   </object>
   <object Name="Relief17" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Sacred Joining" />
+    <part Name="Render" DisplayName="rilievo in marmo della Sacra Unione" />
   </object>
   <object Name="Relief21" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Edification" />
+    <part Name="Render" DisplayName="rilievo in marmo dell'Edificazione" />
   </object>
   <object Name="Relief22" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Edification" />
+    <part Name="Render" DisplayName="rilievo in marmo dell'Edificazione" />
   </object>
   <object Name="Relief23" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Edification" />
+    <part Name="Render" DisplayName="rilievo in marmo dell'Edificazione" />
   </object>
   <object Name="Relief24" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Edification" />
+    <part Name="Render" DisplayName="rilievo in marmo dell'Edificazione" />
   </object>
   <object Name="Relief25" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Edification" />
+    <part Name="Render" DisplayName="rilievo in marmo dell'Edificazione" />
   </object>
   <object Name="Relief26" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Edification" />
+    <part Name="Render" DisplayName="rilievo in marmo dell'Edificazione" />
   </object>
   <object Name="Relief27" Load="Merge">
-    <part Name="Render" DisplayName="marble relief of the Edification" />
+    <part Name="Render" DisplayName="rilievo in marmo dell'Edificazione" />
   </object>
   <object Name="FulcreteWithSquareWave" Load="Merge">
-    <part Name="Render" DisplayName="fulcrete with square wave" />
-    <part Name="Description" Short="Fulcrete dyed with integral pigments bursts into mottled color. It's been incised with regular geometry that draws the eye across the horizontal plane." />
+    <part Name="Render" DisplayName="fulcrete con onda quadra" />
+    <part Name="Description" Short="Fulcrete tinto con pigmenti integrali esplode in colori screziati. Vi sono incise geometrie regolari che conducono lo sguardo lungo il piano orizzontale." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="CatacombWall" Load="Merge">
-    <part Name="Render" DisplayName="compacted bone" />
-    <part Name="Description" Short="Bone-shapes of the human form are disarranged to tessellate properly. Round skulls require ulna knots to fill the gaps in their sequences. The boundaries of this world are rice-white and filled with presence." />
+    <part Name="Render" DisplayName="ossame compattato" />
+    <part Name="Description" Short="Forme d'osso della figura umana sono scomposte per tessellarsi a dovere. I crani rotondi esigono nodi d'ulna a colmare i vuoti delle loro sequenze. I confini di questo mondo sono bianchi come il riso e colmi di presenza." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="ColumbariumWall" Load="Merge">
-    <part Name="Render" DisplayName="ornately carved marble" />
-    <part Name="Description" Short="Whole worlds are carved in bas relief, simulacra of the motley lives of ash-dreaming Eaters. Palm leaves lift pyramids into the star-ribboned sky, and the water of life pours over the lip of an oinochoe." />
+    <part Name="Render" DisplayName="marmo riccamente intagliato" />
+    <part Name="Description" Short="Mondi interi sono scolpiti in bassorilievo, simulacri delle variegate vite degli Eaters sognatori di cenere. Foglie di palma sollevano piramidi verso il cielo intrecciato di stelle, e l'acqua della vita trabocca dall'orlo di un'oinochoe." />
   </object>
   <object Name="CryptWall" Load="Merge">
-    <part Name="Render" DisplayName="ornately filigreed marble" />
-    <part Name="Description" Short="Whole worlds are threaded in three-dimensional filigree, simulacra of the motley lives of ash-dreaming Eaters. Palm leaves lift pyramids into the star-ribboned sky, and the water of life pours over the lip of an oinochoe." />
+    <part Name="Render" DisplayName="marmo riccamente filigranato" />
+    <part Name="Description" Short="Mondi interi sono intessuti in filigrana tridimensionale, simulacri delle variegate vite degli Eaters sognatori di cenere. Foglie di palma sollevano piramidi verso il cielo intrecciato di stelle, e l'acqua della vita trabocca dall'orlo di un'oinochoe." />
   </object>
   <object Name="BaseSultanWall" Load="Merge">
     <part Name="Description" Short="sultan_wall" />
@@ -531,151 +531,151 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   </object>
   <object Name="BaseMuralWall" Load="Merge">
     <part Name="Description" Short="sultan_wall" />
-    <tag Name="HeroNameTitleDescriptor" Value="Sturdy,Studded,Unstudded,Crackless,Cracked,Once-Cracked,Twice-Cracked,Still-Standing,Painted,Unpainted" />
+    <tag Name="HeroNameTitleDescriptor" Value="Possente,Cento-Borchie,Senza-Borchie,Senza-Crepe,Mille-Crepe,Una-Crepa,Due-Crepe,Ancora-in-Piedi,Tinta-Viva,Senza-Tinta" />
   </object>
   <object Name="BaseMuralLeftend" Load="Merge">
-    <part Name="Render" DisplayName="mural endcap" />
-    <part Name="Description" Short="Stone quarried from the early earth binds the art of a life." />
+    <part Name="Render" DisplayName="testata del murale" />
+    <part Name="Description" Short="Pietra cavata dalla terra primeva rilega l'arte di una vita." />
   </object>
   <object Name="BaseMuralCenter" Load="Merge">
-    <part Name="Render" DisplayName="mural median" />
-    <part Name="Description" Short="Stone quarried from the early earth divides the art of a life." />
+    <part Name="Render" DisplayName="sezione mediana del murale" />
+    <part Name="Description" Short="Pietra cavata dalla terra primeva divide l'arte di una vita." />
   </object>
   <object Name="BaseMuralRightend" Load="Merge">
-    <part Name="Render" DisplayName="mural endcap" />
-    <part Name="Description" Short="Stone quarried from the early earth binds the art of a life." />
+    <part Name="Render" DisplayName="testata del murale" />
+    <part Name="Description" Short="Pietra cavata dalla terra primeva rilega l'arte di una vita." />
   </object>
   <object Name="Mural Leftend Period 6" Load="Merge">
-    <part Name="Description" Short="Black marble quarried from the early earth binds the art of a life." />
+    <part Name="Description" Short="Marmo nero cavato dalla terra primeva rilega l'arte di una vita." />
   </object>
   <object Name="Mural Center Period 6" Load="Merge">
-    <part Name="Description" Short="Black marble quarried from the early earth divides the art of a life." />
+    <part Name="Description" Short="Marmo nero cavato dalla terra primeva divide l'arte di una vita." />
   </object>
   <object Name="Mural Rightend Period 6" Load="Merge">
-    <part Name="Description" Short="Black marble quarried from the early earth binds the art of a life." />
+    <part Name="Description" Short="Marmo nero cavato dalla terra primeva rilega l'arte di una vita." />
   </object>
   <object Name="SultanMuralWall" Load="Merge">
-    <part Name="Description" Short="Black marble was rasped into a vaulted canvas of emptiness, and then left, inspiring wonder at what could have been." />
+    <part Name="Description" Short="Il marmo nero fu raspato in una tela a volta fatta di vuoto, e poi lasciato così, a destare meraviglia per ciò che avrebbe potuto essere." />
   </object>
   <object Name="GolemInteriorWall" Load="Merge">
-    <part Name="Render" DisplayName="electrofired clay, metal plating, and tissue" />
-    <part Name="Description" Short="A moist tissue lining stretches over electrofired clay and soldered metal plates. Underneath a translucent film, grids of undercircuitry blink their golden light." />
+    <part Name="Render" DisplayName="argilla elettrocotta, placcatura metallica e tessuto" />
+    <part Name="Description" Short="Un umido rivestimento di tessuto si tende su argilla elettrocotta e piastre di metallo saldate. Sotto una pellicola traslucida, griglie di sottocircuiti fanno ammiccare la loro luce dorata." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="GolemInteriorWall Endcap" Load="Merge">
-    <part Name="Render" DisplayName="interior" />
+    <part Name="Render" DisplayName="interno" />
   </object>
   <object Name="InteriorContainer" Load="Merge">
-    <part Name="Description" Short="A voluminous storage cabinet is worked into the geologic rib cage. Magnet-suspended shelves divide the space." />
-    <part Name="Render" DisplayName="inventory hatch" />
+    <part Name="Description" Short="Un capiente armadio di stivaggio è ricavato nella gabbia toracica geologica. Mensole sospese da magneti ne dividono lo spazio." />
+    <part Name="Render" DisplayName="portello dell'inventario" />
   </object>
   <object Name="MechInteriorContainer" Load="Merge">
-    <part Name="Description" Short="A voluminous storage cabinet is worked into the metallic rib cage. Magnet-suspended shelves divide the space." />
-    <part Name="Render" DisplayName="inventory hatch" />
+    <part Name="Description" Short="Un capiente armadio di stivaggio è ricavato nella gabbia toracica metallica. Mensole sospese da magneti ne dividono lo spazio." />
+    <part Name="Render" DisplayName="portello dell'inventario" />
   </object>
   <object Name="BaseNephilimWall" Load="Merge">
-    <part Name="Render" DisplayName="nephilim wall" />
+    <part Name="Render" DisplayName="muro dei nephilim" />
     <part Name="Description" Short="" />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="BaseNephilimWall_Agolgot" Load="Merge">
-    <part Name="Render" DisplayName="layer of resin extruded by Agolgot" />
-    <part Name="Description" Short="Mountainous streamers of oily shellac are moulded to floor contours and trace a star orchid path. The whole section is glazed with dried death sludge." />
+    <part Name="Render" DisplayName="strato di resina estrusa da Agolgot" />
+    <part Name="Description" Short="Montuosi festoni di gommalacca oleosa sono modellati sui contorni del suolo e tracciano un sentiero color orchidea stellare. L'intera sezione è smaltata di fanghiglia mortifera essiccata." />
   </object>
   <object Name="BaseNephilimWall_Bethsaida" Load="Merge">
-    <part Name="Render" DisplayName="layer of resin extruded by Bethsaida" />
-    <part Name="Description" Short="Mountainous streamers of oily shellac are moulded to floor contours and trace a star orchid path. The whole section is glazed with furcate nerves." />
+    <part Name="Render" DisplayName="strato di resina estrusa da Bethsaida" />
+    <part Name="Description" Short="Montuosi festoni di gommalacca oleosa sono modellati sui contorni del suolo e tracciano un sentiero color orchidea stellare. L'intera sezione è smaltata di nervi biforcuti." />
   </object>
   <object Name="BaseNephilimWall_Rermadon" Load="Merge">
-    <part Name="Render" DisplayName="layer of resin extruded by Rermadon" />
-    <part Name="Description" Short="Mountainous streamers of oily shellac are moulded to floor contours and trace a star orchid path. The whole section is glazed with solidified star gas." />
+    <part Name="Render" DisplayName="strato di resina estrusa da Rermadon" />
+    <part Name="Description" Short="Montuosi festoni di gommalacca oleosa sono modellati sui contorni del suolo e tracciano un sentiero color orchidea stellare. L'intera sezione è smaltata di gas stellare solidificato." />
   </object>
   <object Name="BaseNephilimWall_QasQon" Load="Merge">
-    <part Name="Render" DisplayName="layer of resin extruded by Qas and Qon" />
-    <part Name="Description" Short="Mountainous streamers of oily shellac are moulded to floor contours and trace a star orchid path. The whole section is glazed at right angles with solidified dream gas." />
+    <part Name="Render" DisplayName="strato di resina estrusa da Qas e Qon" />
+    <part Name="Description" Short="Montuosi festoni di gommalacca oleosa sono modellati sui contorni del suolo e tracciano un sentiero color orchidea stellare. L'intera sezione è smaltata ad angoli retti di gas onirico solidificato." />
   </object>
   <object Name="BaseNephilimWall_Shug'rith" Load="Merge">
-    <part Name="Render" DisplayName="layer of resin extruded by Shug'ruith" />
-    <part Name="Description" Short="Mountainous streamers of oily shellac are moulded to floor contours and trace a star orchid path. The whole section is glazed with shale chips and dust." />
+    <part Name="Render" DisplayName="strato di resina estrusa da Shug'ruith" />
+    <part Name="Description" Short="Montuosi festoni di gommalacca oleosa sono modellati sui contorni del suolo e tracciano un sentiero color orchidea stellare. L'intera sezione è smaltata di schegge e polvere di scisto." />
   </object>
   <object Name="BaseNephilimWall_Shug'rithSpawn" Load="Merge">
-    <part Name="Render" DisplayName="layer of resin extruded by Shug'ruith spawn" />
-    <part Name="Description" Short="Sloping streamers of oily shellac are moulded to floor contours and trace a star orchid path. The whole section is glazed with shale chips and dust." />
+    <part Name="Render" DisplayName="strato di resina estrusa dalla progenie di Shug'ruith" />
+    <part Name="Description" Short="Festoni digradanti di gommalacca oleosa sono modellati sui contorni del suolo e tracciano un sentiero color orchidea stellare. L'intera sezione è smaltata di schegge e polvere di scisto." />
   </object>
   <object Name="Rubble" Load="Merge">
-    <part Name="Render" DisplayName="rubble" />
-    <part Name="Description" Short="Irregular volumes of stone are heaped together. Across its surface, points of order poke sporadically through the pile of entropy: a statue's finger, the gnomon of a sundial, a parcel of circuitboard." />
+    <part Name="Render" DisplayName="macerie" />
+    <part Name="Description" Short="Volumi irregolari di pietra sono ammucchiati insieme. Sulla superficie, punti d'ordine affiorano qua e là dal cumulo d'entropia: il dito di una statua, lo gnomone di una meridiana, un lembo di scheda di circuiti." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Rubble Grey" Load="Merge">
-    <part Name="Render" DisplayName="rubble" />
+    <part Name="Render" DisplayName="macerie" />
   </object>
   <object Name="Wax Block" Load="Merge">
-    <part Name="Render" DisplayName="wax block" />
-    <part Name="Description" Short="It's a secretion of sticky palm-juice that has cooled into a big block." />
+    <part Name="Render" DisplayName="blocco di cera" />
+    <part Name="Description" Short="È una secrezione di appiccicoso succo di palma, rappresa raffreddandosi in un grosso blocco." />
   </object>
   <object Name="CrystalWall" Load="Merge">
-    <part Name="Render" DisplayName="large hexagonal crystal" />
-    <part Name="Description" Short="A quantum mess cooled and arranged itself as a towering hexagon. Bubbles of earth gas and other quirks of time are frozen in the quartz-amber, and existence is chipped off the lathe of nothingness by moonlight." />
+    <part Name="Render" DisplayName="grande cristallo esagonale" />
+    <part Name="Description" Short="Un caos quantico si raffreddò e si dispose in un esagono torreggiante. Bolle di gas terrestre e altri capricci del tempo sono congelati nell'ambra di quarzo, e al chiaro di luna l'esistenza è scheggiata via dal tornio del nulla." />
   </object>
   <object Name="SmallHexCrystal" Load="Merge">
-    <part Name="Render" DisplayName="hexagonal crystal" />
-    <part Name="Description" Short="Moss hems the little moonlit faces of speed-grown quartz. When entropy obliterates order, it reassembles at smaller scales." />
+    <part Name="Render" DisplayName="cristallo esagonale" />
+    <part Name="Description" Short="Il muschio orla le piccole facce lunari di un quarzo cresciuto in fretta. Quando l'entropia oblitera l'ordine, l'ordine si ricompone su scale più piccole." />
   </object>
   <object Name="ChavvahTrunk" Load="Merge">
-    <part Name="Render" DisplayName="crystalline trunk" />
-    <part Name="Description" Short="Quartzstuff in the radial habit crusts over a layer of softstone, and beneath that, a layer of dead crystal dripping in static resin and singing with psychic promise." />
+    <part Name="Render" DisplayName="tronco cristallino" />
+    <part Name="Description" Short="Materia di quarzo in abito radiale incrosta uno strato di pietra tenera e, sotto di esso, uno strato di cristallo morto che gocciola resina statica e canta di promessa psichica." />
     <xtagGrammar massNoun="true" />
   </object>
   <object Name="Chavvah Taproot" Load="Merge">
-    <part Name="Render" DisplayName="crystalline taproot" />
-    <part Name="Description" Short="Little crystal shoots were crushed by pure ego-weight to a girthful, stout, and equant transducer of transient thoughtsoft. Decohered emotion and memory crystallize as they shoot up the root." />
+    <part Name="Render" DisplayName="radice principale cristallina" />
+    <part Name="Description" Short="Piccoli germogli di cristallo furono schiacciati dal puro peso dell'ego in un trasduttore robusto, tozzo ed equidimensionale di materia pensante transiente. Emozioni e ricordi decoerenti si cristallizzano mentre risalgono la radice." />
   </object>
   <object Name="CryochamberPlaque" Load="Merge">
-    <part Name="Render" DisplayName="chrome plaque" />
-    <part Name="Chat" Says="CHAMBER UNOCCUPIED: AWAITING SPECIMEN" />
-    <part Name="Description" Short="The shining surface of quickchrome swims in shifting refraction patterns. As its light is focused, glyphs begin to appear." />
+    <part Name="Render" DisplayName="targa di cromo" />
+    <part Name="Chat" Says="CAMERA NON OCCUPATA: IN ATTESA DI ESEMPLARE" />
+    <part Name="Description" Short="La superficie lucente del cromovivo fluttua in mutevoli disegni di rifrazione. Quando la sua luce si mette a fuoco, cominciano ad apparire dei glifi." />
   </object>
   <object Name="CryochamberPlaqueSpider" Load="Merge">
-    <part Name="Chat" Says="SPECIMEN: PHASE SPIDER" />
+    <part Name="Chat" Says="ESEMPLARE: RAGNO DI FASE" />
   </object>
   <object Name="CryochamberPlaqueRhinox" Load="Merge">
-    <part Name="Chat" Says="SPECIMEN: RHINOX" />
+    <part Name="Chat" Says="ESEMPLARE: RHINOX" />
   </object>
   <object Name="CryochamberPlaqueSkybear" Load="Merge">
-    <part Name="Chat" Says="SPECIMEN: SAAD AMUS, THE SKY-BEAR, CHAMPION OF SALUM" />
+    <part Name="Chat" Says="ESEMPLARE: SAAD AMUS, L'ORSO CELESTE, CAMPIONE DI SALUM" />
   </object>
   <object Name="CryochamberPlaqueYempris" Load="Merge">
-    <part Name="Chat" Says="SPECIMEN: YEMPURIS PHI" />
+    <part Name="Chat" Says="ESEMPLARE: YEMPURIS PHI" />
   </object>
   <object Name="GritGate Mainframe Tape Drive" Load="Merge">
-    <part Name="Render" DisplayName="vacuum column tape drive" />
-    <part Name="Description" Short="Magnetic tape is spooled around a wheel and fed to a drive head that scribes and scries, stamping data out of the third dimension then quickening it back in." />
-    <part Name="ChargeSink" NameForStatus="StorageSystem" />
+    <part Name="Render" DisplayName="unità a nastro a colonna sottovuoto" />
+    <part Name="Description" Short="Il nastro magnetico è avvolto attorno a una bobina e condotto a una testina che scrive e scruta, imprimendo i dati fuori dalla terza dimensione per poi ridestarli al suo interno." />
+    <part Name="ChargeSink" NameForStatus="SistemaArchiviazione" />
   </object>
   <object Name="GritGate Mainframe Status Panel" Load="Merge">
-    <part Name="Render" DisplayName="mainframe status panel" />
-    <part Name="Description" Short="Across a field of brass and chrome diodes blink in gyres." />
+    <part Name="Render" DisplayName="pannello di stato mainframe" />
+    <part Name="Description" Short="Su un campo di ottone e cromo, diodi lampeggiano in vortici." />
     <part Name="ChargeSink" NameForStatus="Display" />
   </object>
   <object Name="GritGate Mainframe Monitor 1" Load="Merge">
-    <part Name="Render" DisplayName="mainframe monitor" />
-    <part Name="Description" Short="Scanlines paint the lune in cathode amber." />
+    <part Name="Render" DisplayName="monitor mainframe" />
+    <part Name="Description" Short="Le scanline dipingono la lunula d'ambra catodica." />
     <part Name="ChargeSink" NameForStatus="Display" />
   </object>
   <object Name="GritGate Mainframe Monitor 2" Load="Merge">
-    <part Name="Render" DisplayName="mainframe control panel" />
-    <part Name="Description" Short="Springfoam keys push back against fingers in the course of flirtatious coupling between machine and folk." />
+    <part Name="Render" DisplayName="pannello di controllo mainframe" />
+    <part Name="Description" Short="Tasti di schiuma elastica respingono le dita nel corso di un civettuolo accoppiamento tra macchina e genti." />
     <part Name="ChargeSink" NameForStatus="Display" />
   </object>
   <object Name="Crematory Mainframe Monitor 1" Load="Merge">
-    <part Name="Render" DisplayName="mainframe monitor" />
-    <part Name="Description" Short="Scanlines paint the lune in cathode amber." />
+    <part Name="Render" DisplayName="monitor mainframe" />
+    <part Name="Description" Short="Le scanline dipingono la lunula d'ambra catodica." />
     <part Name="ChargeSink" NameForStatus="Display" />
   </object>
   <object Name="Crematory Mainframe Status Panel" Load="Merge">
-    <part Name="Render" DisplayName="mainframe status panel" />
-    <part Name="Description" Short="Across a field of brass and chrome diodes blink in gyres." />
+    <part Name="Render" DisplayName="pannello di stato mainframe" />
+    <part Name="Description" Short="Su un campo di ottone e cromo, diodi lampeggiano in vortici." />
     <part Name="ChargeSink" NameForStatus="Display" />
   </object>
 </objects>

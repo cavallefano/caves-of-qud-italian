@@ -78,14 +78,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Una flora rigogliosa riempie il terreno con radici dense come un labirinto, e un'alta volta a corona soffoca gli ultimi raggi di luce." />
   </object>
   <object Name="TerrainFungalBase" Load="Merge">
-    <part Name="Render" DisplayName="Rainbow Wood" />
+    <part Name="Render" DisplayName="Bosco dell'Arcobaleno" />
     <part Name="Description" Short="Le spore danzano in vortici sopra berretti fungini caleidoscopici. Fiumi di zuppa primordiale, baciati dalla luce della lava, gorgogliano una melodia vivace." />
     <tag Name="IndefiniteArticle" Value="il" />
     <tag Name="DefiniteArticle" Value="il" />
     <xtagGrammar Proper="true" massNoun="false" />
   </object>
   <object Name="TerrainMoonStair" Load="Merge">
-    <part Name="Render" DisplayName="Moon Stair" />
+    <part Name="Render" DisplayName="Scala della Luna" />
     <part Name="Description" Short="Prismi esagonali erompono da letti di marmo nero, e i loro spigoli si decoerono come tepida rugiada statica. La Stair ronfa a bassa frequenza." />
     <tag Name="IndefiniteArticle" Value="la" />
     <tag Name="DefiniteArticle" Value="la" />
@@ -153,10 +153,10 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <xtagGrammar Proper="true" massNoun="false" />
   </object>
   <object Name="TerrainPalladiumReef" Load="Merge">
-    <part Name="Render" DisplayName="Palladium Reef" />
+    <part Name="Render" DisplayName="Scogliera di Palladio" />
     <part Name="Description" Short="Un'arcologia di polisi luminosi si arcua lungo il vecchio traliccio saldato, popolata da una ricca diversità di vita." />
-    <tag Name="IndefiniteArticle" Value="il" />
-    <tag Name="DefiniteArticle" Value="il" />
+    <tag Name="IndefiniteArticle" Value="la" />
+    <tag Name="DefiniteArticle" Value="la" />
     <xtagGrammar Proper="true" massNoun="false" />
   </object>
   <object Name="TerrainRuins" Load="Merge">
@@ -194,7 +194,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <xtagGrammar Proper="true" massNoun="false" />
   </object>
   <object Name="TerrainRedRock" Load="Merge">
-    <part Name="Render" DisplayName="Red Rock" />
+    <part Name="Render" DisplayName="Roccia Rossa" />
     <part Name="Description" Short="Un affioramento di pietra naturalmente arrossata sporge dalla roccia salata." />
     <xtagGrammar Proper="true" massNoun="false" />
   </object>

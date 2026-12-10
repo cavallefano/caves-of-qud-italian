@@ -2473,9 +2473,9 @@ Mi insegneresti le tue vie?
 Insegnami un segreto della mente collettiva.
   </string>
   <string Context="Conversation BaseConversation.WaterRitual.RandomMentalMutationChoice.WaterRitualRandomMutation" ID="=subject.T= =verb:grab= your hand and you close your eyes. You find =player.reflexive= in a darkling thicket. =subject.T= =verb:tug= you over roots of braided nether, until finally you stumble into a glade. Others are here. You take their hands as =subject.t= took yours.&#xA;&#xA;After a moment or an eon, you awaken knowing =mutation.name=.">
-=subject.T= =verb:grab= la tua mano e tu chiudi gli occhi. Ti ritrovi in un folto boschetto oscuro. =subject.T= =verb:tug= oltre radici di etere intrecciato, finché inciampi in una radura. Ci sono altri. Prendi le loro mani come =subject.t= ha preso le tue.
+=subject.Name= — una stretta alla tua mano, e chiudi gli occhi. Ti ritrovi in un folto boschetto oscuro. Ti senti trascinare oltre radici di etere intrecciato, finché inciampi in una radura. Ci sono altri. Prendi le loro mani, come poco prima la tua era stata presa.
 
-Dopo un attimo o un'eternità, ti risvegli conoscendo =mutation.name=.
+Dopo un attimo o un'eternità, ti risvegli con una nuova conoscenza: =mutation.name=.
   </string>
   <string Context="Conversation BaseConversation.WaterRitual.CookingRecipeChoice.Text" ID="Would you share the favorite dish of your people?">
 Vorresti condividere il piatto preferito del tuo popolo?
@@ -8480,28 +8480,28 @@ Vivi e bevi, =player.formalAddressTerm=.
 {{emote|*bruca pigramente*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text" ID="{{emote|*baa*}}">
-{{emote|*baa*}}
+{{emote|*bee*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text2" ID="{{emote|*baaa*}}">
-{{emote|*baaa*}}
+{{emote|*beee*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text3" ID="{{emote|*baaaa*}}">
-{{emote|*baaaa*}}
+{{emote|*beeee*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text4" ID="{{emote|*baaaaa*}}">
-{{emote|*baaaaa*}}
+{{emote|*beeeee*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text5" ID="{{emote|*baaaaaa*}}">
-{{emote|*baaaaaa*}}
+{{emote|*beeeeee*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text6" ID="{{emote|*baaaaaaa*}}">
-{{emote|*baaaaaaa*}}
+{{emote|*beeeeeee*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text7" ID="{{emote|*baaaaaaaa*}}">
-{{emote|*baaaaaaaa*}}
+{{emote|*beeeeeeee*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text8" ID="{{emote|*bleat*}}">
-{{emote|*bleat*}}
+{{emote|*bela*}}
   </string>
   <string Context="Conversation Goats.Start.Text.Text9" ID="{{emote|*flthpppppp*}}">
 {{emote|*flthpppppp*}}
@@ -8510,7 +8510,7 @@ Vivi e bevi, =player.formalAddressTerm=.
 Graa! Vivi e bevi.
   </string>
   <string Context="Conversation Goatfolk.Start.Text.Text2" ID="{{emote|*bleat*}}">
-{{emote|*bleat*}}
+{{emote|*bela*}}
   </string>
   <string Context="Conversation Goatfolk.Start.Text.Text3" ID="Graaah! What is it?">
 Graaa! Cosa vuoi?
@@ -11131,7 +11131,7 @@ NON SIETE DI ALCUN INTERESSE.
 Vi sto osservando, viaggiatore.
   </string>
   <string Context="Conversation PsychicThrall.Start.Text" ID="{{emote|*stares blankly*}}">
-{{emote|*stares blankly*}}
+{{emote|*fissa il vuoto*}}
   </string>
   <string Context="Conversation TemplarDomesticant.Start.Text.Text" ID="Did I do well, Newfather?">
 Ho fatto bene, Neopadre?
@@ -14462,13 +14462,13 @@ Avete notizie degli slynth?
 Ah, =name=, gli slynth sono qui, e è un processo lento per questi esseri-pianta e il popolo di =village.name= abituarsi l'uno all'altro. Per la bontà di =village.sacred= possa gli slynth trovare la loro strada qui.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthArrived.StartChoice.Text" ID="My thanks, =subject.t=.">
-Il mio grazie, =subject.t=.
+Ti ringrazio, =subject.name=.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthSettled.Text" ID="Praise =village.sacred=, the slynth learn our ways and we theirs. Some do not wholly accept the depravity of =village.profane=, but their ways are born of kindness, and so =village.name= will be kind in kind.">
 Lode a =village.sacred=, gli slynth imparano le nostre usanze e noi le loro. Alcuni non accettano del tutto la depravazione di =village.profane=, ma le loro usanze nascono dalla gentilezza, e quindi =village.name= sarà gentile con loro.
   </string>
   <string Context="Conversation DynamicVillageMayor.SlynthSettled.StartChoice.Text" ID="My thanks again, =subject.t=.">
-Il mio grazie ancora, =subject.t=.
+Ti ringrazio ancora, =subject.name=.
   </string>
   <string Context="Conversation ChavvahPrime.WelcomeNoPhysiology.Text" ID="We share the bright and now, traveler =name=.">
 Condividiamo il luminoso e il presente, viandante =name=.

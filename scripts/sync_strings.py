@@ -34,8 +34,9 @@ def elements(text):
 
 
 def value(raw):
+    """Valore esatto se è l'attributo Value (i bordi contano); il testo dell'elemento senza la formattazione attorno."""
     e = ET.fromstring(raw.strip())
-    return e.get("Value") if e.get("Value") is not None else (e.text or "")
+    return e.get("Value") if e.get("Value") is not None else (e.text or "").strip()
 
 
 def set_value(raw, new_value):
@@ -108,6 +109,9 @@ def selftest():
     assert '<string ID="Same">Uguale &amp; fermo</string>' in text and "Manuale" in text
     assert todo[0]["spunto_it"] == "Vecchio" and todo[0]["id"] == "Old one!"
     assert todo[1]["en"] == " or "  # bordi conservati
+    assert apply('<strings>\n  <string ID="x">\n    Vecchio\n  </string>\n</strings>', [{"context": "", "id": "x", "it": "Nuovo"}])[0] \
+        == '<strings>\n  <string ID="x">\n    Nuovo\n  </string>\n</strings>'
+    assert value('<string ID="x">\n    a\n  </string>') == "a"
     text, missing = apply(text, [{"context": "C", "id": "Old one!", "it": "Antico & nuovo"},
                                  {"context": "V", "id": "a\nb", "it": 'x\n"y"'}])
     assert not missing

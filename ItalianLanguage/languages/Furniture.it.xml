@@ -930,11 +930,11 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
     <part Name="Description" Short="Punte acute di cromo sono i vertici di questo pratico apparecchio luminoso. La luminosità a spettro completo esplode dai suoi bordi e illumina il mondo." />
   </object>
   <object Name="Half Candelabra" Load="Merge">
-    <part Name="Render" DisplayName="candelabra" />
+    <part Name="Render" DisplayName="candelabro" />
     <part Name="Description" Short="La cera piange dalle candele ostinate, gocciola sulle applique, forma una cascata di cera attraverso i livelli di bronzo." />
   </object>
   <object Name="Candelabra" Load="Merge">
-    <part Name="Render" DisplayName="candelabra" />
+    <part Name="Render" DisplayName="candelabro" />
     <part Name="Description" Short="La cera piange dalle candele ostinate, gocciola sulle applique, forma una cascata di cera attraverso i livelli di bronzo." />
   </object>
   <object Name="Tomb Techlight1" Load="Merge">
@@ -1416,7 +1416,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   <object Name="JoppaReshephShrine" Load="Merge">
     <part Name="Render" DisplayName="santuario di Resheph" />
     <part Name="Epithets" Primary=", l'Ultimo Sultano" />
-    <part Name="ZoneLandmarkObject" Preposition="by" />
+    <part Name="ZoneLandmarkObject" Preposition="presso" />
     <tag Name="WorshippedAs" Value="Resheph" />
   </object>
   <object Name="Eater Hologram" Load="Merge">
@@ -1782,7 +1782,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
   </object>
   <object Name="YdManyEyesSign" Load="Merge">
     <part Name="Render" DisplayName="insegna" />
-    <part Name="Chat" Says="Many Eyes" />
+    <part Name="Chat" Says="Molti Occhi" />
   </object>
   <object Name="YdSalonSign" Load="Merge">
     <part Name="Render" DisplayName="insegna" />

@@ -96,21 +96,21 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
       <title>:scegli preset:</title>
     </window>
     <pregens>
-      <pregen ID="Praetorian Prime" Name="Praetorian Prime">
+      <pregen ID="Praetorian Prime" Name="Prima Guardia Pretoriana">
         <description>
 {{c|∙}} Combattente mischia basato su Carica
 {{c|∙}} Inizia con visione notturna
 {{c|∙}} Build iniziale {{W|più resistente}}
               </description>
       </pregen>
-      <pregen ID="First Gardener" Name="First Gardener">
+      <pregen ID="First Gardener" Name="Custode del Primo Giardino">
         <description>
 {{c|∙}} Combattente ibrido mischia e distanza
 {{c|∙}} Inizia con cucina e raccolta
 {{c|∙}} Build iniziale {{W|molto resistente}}
               </description>
       </pregen>
-      <pregen ID="First Child of the Hearth" Name="First Child of the Hearth">
+      <pregen ID="First Child of the Hearth" Name="Prima Progenie del Focolare">
         <description>
 {{c|∙}} Combattente mischia e picchiatore estremo
 {{c|∙}} Inizia con ossa di mano in carbide
@@ -125,7 +125,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
 {{c|∙}} Build iniziale {{W|più resistente}}
               </description>
       </pregen>
-      <pregen ID="Dream Tortoise" Name="Dream Tortoise">
+      <pregen ID="Dream Tortoise" Name="Testuggine Onirica">
         <description>
 {{c|∙}} Combattente mischia
 {{c|∙}} Fortemente corazzato
@@ -133,7 +133,7 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
 {{c|∙}} Build iniziale {{W|molto resistente}}
               </description>
       </pregen>
-      <pregen ID="Gunwing" Name="Gunwing">
+      <pregen ID="Gunwing" Name="Ala-Fucile">
         <description>
 {{c|∙}} Combattente principalmente a distanza
 {{c|∙}} Veloce e manovrabile
@@ -141,14 +141,14 @@ Caves of Qud - Generated Localizable XML 2.0.212.32
 {{c|∙}} Build iniziale {{W|molto resistente}}
               </description>
       </pregen>
-      <pregen ID="Star-Eye Esper" Name="Star-Eye Esper">
+      <pregen ID="Star-Eye Esper" Name="Esper Occhio-di-Stella">
         <description>
 {{c|∙}} Combattente a distanza basato sulla mente
 {{c|∙}} Controllo della folla e visione della mappa efficaci
 {{c|∙}} Build iniziale {{W|mediamente resistente}}
               </description>
       </pregen>
-      <pregen ID="Firefrond" Name="Firefrond">
+      <pregen ID="Firefrond" Name="Fronda di Fuoco">
         <description>
 {{c|∙}} Combattente ibrido mischia e incantatore mentale
 {{c|∙}} Capacità di dar fuoco ai nemici
